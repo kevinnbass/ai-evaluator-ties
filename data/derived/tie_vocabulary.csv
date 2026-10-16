@@ -1,0 +1,45 @@
+# Closed vocabulary for what a figure-1 tie line is (lane TT1; PLAN A8 entry 197). Release 2: three tags added on the supervising review of TT1 (its REVIEW.md). Release 3: three tags added on audit A147a (research collaboration, compute credits, funding commitment), and the money flow covers money stated as committed or recommended as well as given. Release 4: one tag added on audit A148a (evaluations being built together). Release 5: three tags added when lanes ED109-ED117 were tagged (benchmark used by the source; uses the source's technology; member). flow: money = money or in-kind resources given, committed or recommended to the organization, as each document states; deal = an investment, contract, agreement, engagement or partnership; people = a person with roles at both. A tag applies to a row only when the row's own text states it. Release 6: three tags added and one definition widened on audit A151a (platform contribution; alliance collaboration; model access agreement; benchmark used by the source now covers hardware and software performance benchmarks). Release 7: one tag added on audit A160a (partner or client). Release 8: two tags added on audit A163a (worked with; acquisition agreement). Release 9: one tag added on audit A175a and the judgment lanes SCJ17 (payment for services: a lab's reported payment for an organization's services, which 'funding' did not describe).
+tag,flow,definition
+API credits,money,the source gave API credits or compute credits for its models
+compute credits,money,the source gave compute credits (for whose models or platform is not stated)
+compute,money,the source gave compute (not credits for its own API)
+tokens,money,the source provided model tokens
+funding,money,the source funded the organization or its work (a grant, gift, donation or stated funding)
+funding commitment,money,the source stated it will fund the organization or its work (payment is not established)
+named funder or supporter,money,the organization or the source names the source as a funder or supporter and no amount is given
+grantee,money,the source names the organization as its grantee or a grant recipient and no amount is given
+pre-deployment testing,deal,the organization tested a model of the source before its release (pre-deployment or pre-release testing or early access for testing)
+external evaluation,deal,the organization evaluated or tested a model of the source (not stated as before release)
+red-teaming,deal,the organization red-teamed a model or system of the source
+evaluations built together,deal,the organization developed or co-developed evaluations with or for the source
+evaluations being built together,deal,the source states it is working with the organization to build evaluations (not yet stated as built)
+benchmark used by the source,deal,"the source's document states that its models, systems or hardware and software performance are evaluated with the organization's benchmark or question set"
+evaluation partnership,deal,a named evaluation partnership or embedded evaluators at the source
+external review,deal,the organization reviewed a risk report or safety document of the source
+commissioned work,deal,the source commissioned work from the organization
+model access,deal,the source gave the organization privileged or employee-level access to a model or provided a model for its work
+partner,deal,the source is named as the organization's partner (a partner list or logo or a named partnership not otherwise tagged)
+research collaboration,deal,researchers at the organization and at the source collaborated on stated research or a stated project (no partnership is named)
+client,deal,the source is named as a client or user of the organization's products
+advises the source,deal,the organization advises the source
+joint pilot,deal,a pilot or exercise run jointly by the organization and the source
+project handover,deal,the source handed a project's development to the organization
+business partnership,deal,a commercial partnership: a business group or practice; deployment of the source's products; training staff on them; co-selling
+investment,deal,the source invested in the organization or holds a stake in it
+portfolio company,deal,the source lists the organization in its investment portfolio
+fiscal sponsorship,deal,the source fiscally sponsors or sponsored the organization
+public contract,deal,a government contract or award to the organization
+agreement,deal,a government agreement with the organization (a cooperative research and development agreement or a stated agreement)
+datasets and staff access,deal,the source provided datasets or access to its staff for the organization's work
+expert engagement,deal,the source engaged the organization's experts
+administrative support,deal,the source gave the organization administrative or strategic support (no money is stated)
+uses the source's technology,deal,the organization uses or builds on the source's products or technology
+member,deal,the source is a member or founding member of the organization
+named in the source's documents,deal,the source's document names the organization and the row states no role (use only when no other tag applies)
+platform contribution,deal,"the source contributes models, data or training frameworks to the organization's platform"
+alliance collaboration,deal,the source and the organization are named as members working together on a stated alliance initiative
+model access agreement,deal,the source's stated partnership or agreement includes sharing model access; delivery is not stated
+partner or client,deal,"the organization lists the source among its partners and customers without saying which"
+worked with,deal,"the organization lists the source among organizations it has worked with, without saying how"
+acquisition agreement,deal,"the source agreed to acquire the organization; the document does not state that the acquisition closed"
+payment for services,money,"the source paid the organization for its services or work, as the row states (an amount only where one is stated)"

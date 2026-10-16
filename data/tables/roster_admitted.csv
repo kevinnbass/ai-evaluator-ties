@@ -1,0 +1,21 @@
+entity_key,name,criteria,evidence_rows,in_entities,admitted_utc
+cais,Center for AI Safety,"government-programme-grantee (listed by the UK AISI-led Alignment Project, WGV076; the award funder is not identified in the list; PLAN §1 Q1 as amended by A8 entries 87 and 88)|government-consortium (NIST AI Consortium member, WGV080; supplementary, not a Q1 criterion)",WGV076 WGV080,yes,2026-09-18T21:36:12Z
+capgemini,Capgemini Consulting,government-contract,WGV059,yes,2026-09-18T21:36:12Z
+cesia,CeSIA,government-contract,WGV066,yes,2026-09-18T21:36:12Z
+deloitte,Deloitte,lab-named,WLB0389,yes,2026-09-18T21:36:12Z
+faculty,Faculty,lab-named,WLB0360 WLB0387,yes,2026-09-18T21:36:12Z
+grayswan,Gray Swan AI,lab-named,WLB0359 WLB0377,yes,2026-09-18T21:36:12Z
+haizelabs,Haize Labs,lab-named,WLB0358,yes,2026-09-18T21:36:12Z
+lne,LNE,government-contract,WGV061,yes,2026-09-18T21:36:12Z
+securebio,SecureBio,aef-member|aef1-adopter|government-consortium|government-contract|government-contract;aef-member;lab-named|government-testing-agreement|lab-named,WGV079 WGV085 WLB0373 WLB0388 WLB0395 WLB0408,yes,2026-09-18T21:36:12Z
+signaturescience,Signature Science,lab-named,WLB0390,yes,2026-09-18T21:36:12Z
+technopolis,Technopolis,government-contract,WGV067,yes,2026-09-18T21:36:12Z
+tno,TNO,government-contract,WGV069,yes,2026-09-18T21:36:12Z
+wavestone,Wavestone,government-contract,WGV060,yes,2026-09-18T21:36:12Z
+wik,WIK-Consult,government-contract,WGV068,yes,2026-09-18T21:36:12Z
+govai,GovAI,"government-evaluation-subcontractor (EU AI Office Lot 1 threat modelling, named by FAR.AI as its subcontractor, WRL0023; PLAN §1 Q1 as amended by A8 entry 87)",WGV609,yes,2026-09-19T07:15:45Z
+averi,AVERI,aef-standard co-author (own statement: we coauthored AEF-1),WEN073 WPO0088,yes,2026-09-19T07:15:45Z
+accenture,Accenture,"lab-named (Anthropic 2026-09-18 post: partnering with Accenture on independent evaluation of frontier AI, led by Faculty)",WLB0709,yes,2026-09-21T05:12:54Z
+cip,Collective Intelligence Project,aef-member (the Forum's members page; PLAN §1 Q1; Kevin 2026-09-26 after Codex A81a),WEN121,yes,2026-09-26T04:38:18Z
+meridianlabs,Meridian Labs,aef-member (the Forum's members page; PLAN §1 Q1; Kevin 2026-09-26 after Codex A81a),WEN122,yes,2026-09-26T04:38:18Z
+princetonhal,Princeton Holistic Agent Leaderboard,aef-member (the Forum's members page; PLAN §1 Q1; Kevin 2026-09-26 after Codex A81a),WEN123,yes,2026-09-26T04:38:18Z

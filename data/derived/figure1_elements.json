@@ -1,0 +1,9423 @@
+[
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "irregular",
+  "label": "2024 $6,799,999 awards",
+  "rows": [
+   "WFN2541"
+  ],
+  "counted": [
+   "WFN2541"
+  ],
+  "usd": 6799999.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "irregular",
+  "label": "2024 $2,266,667 approved for future payment",
+  "rows": [
+   "WFN2843"
+  ],
+  "counted": [
+   "WFN2843"
+  ],
+  "usd": 2266667.0,
+  "mtype": "commitment",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "irregular",
+  "label": "2024 $4,533,333 filed on the payer's returns",
+  "rows": [
+   "WFN2842"
+  ],
+  "counted": [
+   "WFN2842"
+  ],
+  "usd": 4533333.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "stanfordnlp",
+  "label": "2023 $250,000 awards",
+  "rows": [
+   "WFN928"
+  ],
+  "counted": [
+   "WFN928"
+  ],
+  "usd": 250000.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "stanfordnlp",
+  "label": "2024 $3,817,000 awards",
+  "rows": [
+   "WFN936",
+   "WFN937"
+  ],
+  "counted": [
+   "WFN936",
+   "WFN937"
+  ],
+  "usd": 3817000.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "stanfordnlp",
+  "label": "2025 $3,196,944 awards",
+  "rows": [
+   "WFN941",
+   "WFN949",
+   "WFN950"
+  ],
+  "counted": [
+   "WFN941",
+   "WFN949",
+   "WFN950"
+  ],
+  "usd": 3196944.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "stanfordnlp",
+  "label": "2024 $250,000 filed on the payer's returns",
+  "rows": [
+   "WFN2844"
+  ],
+  "counted": [
+   "WFN2844"
+  ],
+  "usd": 250000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "stanfordnlp",
+  "label": "2017 $1,362,600 recommended",
+  "rows": [
+   "WFN899",
+   "WFN900"
+  ],
+  "counted": [
+   "WFN899",
+   "WFN900"
+  ],
+  "usd": 1362600.0,
+  "mtype": "recommendation",
+  "year": "2017"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "stanfordnlp",
+  "label": "2021 $1,500,000 recommended",
+  "rows": [
+   "WFN916"
+  ],
+  "counted": [
+   "WFN916"
+  ],
+  "usd": 1500000.0,
+  "mtype": "recommendation",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "govai",
+  "label": "2020 $450,000 awards",
+  "rows": [
+   "WFN2466"
+  ],
+  "counted": [
+   "WFN2466"
+  ],
+  "usd": 450000.0,
+  "mtype": "award",
+  "year": "2020"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "govai",
+  "label": "2021 $2,537,600 awards",
+  "rows": [
+   "WFN2467"
+  ],
+  "counted": [
+   "WFN2467"
+  ],
+  "usd": 2537600.0,
+  "mtype": "award",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "govai",
+  "label": "2022 $69,732 awards",
+  "rows": [
+   "WFN2469",
+   "WFN750"
+  ],
+  "counted": [
+   "WFN750",
+   "WFN2469"
+  ],
+  "usd": 69732.0,
+  "mtype": "award",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "govai",
+  "label": "2023 $3,000,000 awards",
+  "rows": [
+   "WFN2470"
+  ],
+  "counted": [
+   "WFN2470"
+  ],
+  "usd": 3000000.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "govai",
+  "label": "2024 $3,500,000 awards",
+  "rows": [
+   "WFN2471",
+   "WFN2472",
+   "WFN2473"
+  ],
+  "counted": [
+   "WFN2471",
+   "WFN2472",
+   "WFN2473"
+  ],
+  "usd": 3500000.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "govai",
+  "label": "2025 $18.1M awards",
+  "rows": [
+   "WFN2474",
+   "WFN2475",
+   "WFN2476",
+   "WFN2477",
+   "WFN2478"
+  ],
+  "counted": [
+   "WFN2474",
+   "WFN2475",
+   "WFN2476",
+   "WFN2477",
+   "WFN2478"
+  ],
+  "usd": 18136820.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "govai",
+  "label": "2026 $19.0M awards",
+  "rows": [
+   "WFN2479",
+   "WFN2480"
+  ],
+  "counted": [
+   "WFN2479",
+   "WFN2480"
+  ],
+  "usd": 19011663.0,
+  "mtype": "award",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "govai",
+  "label": "2024 $400,000 filed on the payer's returns",
+  "rows": [
+   "WFN3060"
+  ],
+  "counted": [
+   "WFN3060"
+  ],
+  "usd": 400000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "govai",
+  "label": "2025 $3,436,820 filed on the payer's returns",
+  "rows": [
+   "WFN2258",
+   "WFN2259",
+   "WFN2483"
+  ],
+  "counted": [
+   "WFN2258",
+   "WFN2259",
+   "WFN2483"
+  ],
+  "usd": 3436820.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "govai",
+  "label": "2025 $2,000,000 filed",
+  "rows": [
+   "WFN3128"
+  ],
+  "counted": [
+   "WFN3128"
+  ],
+  "usd": 2000000.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "govai",
+  "label": "2025 $60,000 recommended, plus a $696,000 matching pledge conditional on outside funds",
+  "rows": [
+   "WFN2484"
+  ],
+  "counted": [
+   "WFN2484"
+  ],
+  "usd": 0.0,
+  "mtype": "recommendation",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "redwood",
+  "label": "2021 $9,420,000 awards",
+  "rows": [
+   "WFN2695"
+  ],
+  "counted": [
+   "WFN2695"
+  ],
+  "usd": 9420000.0,
+  "mtype": "award",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "redwood",
+  "label": "2022 $10.7M awards",
+  "rows": [
+   "WFN2696"
+  ],
+  "counted": [
+   "WFN2696"
+  ],
+  "usd": 10700000.0,
+  "mtype": "award",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "redwood",
+  "label": "2023 $5,300,000 awards",
+  "rows": [
+   "WFN2697"
+  ],
+  "counted": [
+   "WFN2697"
+  ],
+  "usd": 5300000.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "redwood",
+  "label": "2025 $37.7M awards",
+  "rows": [
+   "WFN2698",
+   "WFN2699"
+  ],
+  "counted": [
+   "WFN2698",
+   "WFN2699"
+  ],
+  "usd": 37666000.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "redwood",
+  "label": "2021 $2,630,000 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN1639",
+   "WFN3080"
+  ],
+  "counted": [
+   "WFN1639",
+   "WFN3080"
+  ],
+  "usd": 2630000.0,
+  "mtype": "filed_grant",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "redwood",
+  "label": "2022 $12.0M filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN1220",
+   "WFN1625"
+  ],
+  "counted": [
+   "WFN1220",
+   "WFN1625"
+  ],
+  "usd": 11974000.0,
+  "mtype": "filed_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "redwood",
+  "label": "2023 $6,398,000 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN1138",
+   "WFN1208",
+   "WFN1613"
+  ],
+  "counted": [
+   "WFN1138",
+   "WFN1208",
+   "WFN1613"
+  ],
+  "usd": 6398000.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "redwood",
+  "label": "2025 $1,100,000 filed",
+  "rows": [
+   "WFN1110"
+  ],
+  "counted": [
+   "WFN1110"
+  ],
+  "usd": 1100000.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "redwood",
+  "label": "2021 $627,201 filed on the payer's returns",
+  "rows": [
+   "WFN3061",
+   "WFN3062"
+  ],
+  "counted": [
+   "WFN3061",
+   "WFN3062"
+  ],
+  "usd": 627201.0,
+  "mtype": "filed_grant",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "redwood",
+  "label": "2022 $8,790,000 filed on the payer's returns",
+  "rows": [
+   "WFN1827",
+   "WFN1828"
+  ],
+  "counted": [
+   "WFN1827",
+   "WFN1828"
+  ],
+  "usd": 8790000.0,
+  "mtype": "filed_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "redwood",
+  "label": "2023 $3,000,000 filed on the payer's returns",
+  "rows": [
+   "WFN1807"
+  ],
+  "counted": [
+   "WFN1807"
+  ],
+  "usd": 3000000.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "redwood",
+  "label": "2021 $1,330,000 paid",
+  "rows": [
+   "WFN2703"
+  ],
+  "counted": [
+   "WFN2703"
+  ],
+  "usd": 1330000.0,
+  "mtype": "paid_grant",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "redwood",
+  "label": "2022 $1,274,000 paid",
+  "rows": [
+   "WFN2704"
+  ],
+  "counted": [
+   "WFN2704"
+  ],
+  "usd": 1274000.0,
+  "mtype": "paid_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "redwood",
+  "label": "2023 $598,000 paid",
+  "rows": [
+   "WFN2705"
+  ],
+  "counted": [
+   "WFN2705"
+  ],
+  "usd": 598000.0,
+  "mtype": "paid_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "redwood",
+  "label": "2026: more than $70M recommended over two years (no exact figure)",
+  "rows": [
+   "WFN961"
+  ],
+  "counted": [
+   "WFN961"
+  ],
+  "usd": 0.0,
+  "mtype": "recommendation",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "redwood",
+  "label": "2022 $1,274,000 recommended",
+  "rows": [
+   "WFN2700"
+  ],
+  "counted": [
+   "WFN2700"
+  ],
+  "usd": 1274000.0,
+  "mtype": "recommendation",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "redwood",
+  "label": "2023 $1,098,000 recommended",
+  "rows": [
+   "WFN2701"
+  ],
+  "counted": [
+   "WFN2701"
+  ],
+  "usd": 1098000.0,
+  "mtype": "recommendation",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "arc",
+  "label": "2022 $1,515,000 awards",
+  "rows": [
+   "WFN2514",
+   "WFN2515"
+  ],
+  "counted": [
+   "WFN2514",
+   "WFN2515"
+  ],
+  "usd": 1515000.0,
+  "mtype": "award",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "arc",
+  "label": "2022 $2,179,000 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN1626",
+   "WFN2586"
+  ],
+  "counted": [
+   "WFN1626"
+  ],
+  "usd": 2179000.0,
+  "mtype": "filed_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "arc",
+  "label": "2023 $3,780,348 filed",
+  "rows": [
+   "WFN1205",
+   "WFN1709",
+   "WFN1710",
+   "WFN2589",
+   "WFN2591",
+   "WFN2593",
+   "WFN2594",
+   "WFN2596",
+   "WFN2598",
+   "WFN2600",
+   "WFN3375"
+  ],
+  "counted": [
+   "WFN1205",
+   "WFN1709",
+   "WFN1710",
+   "WFN2591",
+   "WFN2596",
+   "WFN2598"
+  ],
+  "usd": 3780348.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "arc",
+  "label": "2024 $1,530,287 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN1695",
+   "WFN2588",
+   "WFN2590",
+   "WFN2592",
+   "WFN2595",
+   "WFN2597",
+   "WFN2599",
+   "WFN3380",
+   "WFN3394"
+  ],
+  "counted": [
+   "WFN1695",
+   "WFN2588",
+   "WFN2590",
+   "WFN2592",
+   "WFN2597",
+   "WFN2599"
+  ],
+  "usd": 1530287.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "arc",
+  "label": "2025 $1,500,000 filed",
+  "rows": [
+   "WFN2601"
+  ],
+  "counted": [
+   "WFN2601"
+  ],
+  "usd": 1500000.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "arc",
+  "label": "2022 $265,000 filed on the payer's returns",
+  "rows": [
+   "WFN1826",
+   "WFN2583"
+  ],
+  "counted": [
+   "WFN1826"
+  ],
+  "usd": 265000.0,
+  "mtype": "filed_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "arc",
+  "label": "2023 $1,250,000 filed on the payer's returns",
+  "rows": [
+   "WFN1801",
+   "WFN2584"
+  ],
+  "counted": [
+   "WFN1801"
+  ],
+  "usd": 1250000.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "arc",
+  "label": "2022 $2,179,000 paid",
+  "rows": [
+   "WFN2556",
+   "WFN2560"
+  ],
+  "counted": [
+   "WFN2556"
+  ],
+  "usd": 2179000.0,
+  "mtype": "paid_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "arc",
+  "label": "2024 $197,000 paid",
+  "rows": [
+   "WFN2558",
+   "WFN2559",
+   "WFN2562",
+   "WFN2563"
+  ],
+  "counted": [
+   "WFN2558",
+   "WFN2559"
+  ],
+  "usd": 197000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "arc",
+  "label": "2022 $2,179,000 recommended",
+  "rows": [
+   "WFN2543"
+  ],
+  "counted": [
+   "WFN2543"
+  ],
+  "usd": 2179000.0,
+  "mtype": "recommendation",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "arc",
+  "label": "2023 $3,247,000 recommended",
+  "rows": [
+   "WFN2544"
+  ],
+  "counted": [
+   "WFN2544"
+  ],
+  "usd": 3247000.0,
+  "mtype": "recommendation",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "arc",
+  "label": "2024 $197,000 recommended",
+  "rows": [
+   "WFN2545"
+  ],
+  "counted": [
+   "WFN2545"
+  ],
+  "usd": 197000.0,
+  "mtype": "recommendation",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "palisade",
+  "label": "2024 $1,680,000 awards",
+  "rows": [
+   "WFN2662"
+  ],
+  "counted": [
+   "WFN2662"
+  ],
+  "usd": 1680000.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "palisade",
+  "label": "2025 $2,123,463 awards",
+  "rows": [
+   "WFN2663"
+  ],
+  "counted": [
+   "WFN2663"
+  ],
+  "usd": 2123463.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "palisade",
+  "label": "2024 $1,359,528 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN1121",
+   "WFN1199",
+   "WFN1599",
+   "WFN1697",
+   "WFN3075",
+   "WFN327",
+   "WFN3393",
+   "WFN686"
+  ],
+  "counted": [
+   "WFN327",
+   "WFN1121",
+   "WFN1199",
+   "WFN1697",
+   "WFN3075",
+   "WFN3393"
+  ],
+  "usd": 1359528.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "palisade",
+  "label": "2025 $3,523,463 filed",
+  "rows": [
+   "WFN1109"
+  ],
+  "counted": [
+   "WFN1109"
+  ],
+  "usd": 3523463.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "palisade",
+  "label": "2023 $195,500 paid",
+  "rows": [
+   "WFN2664"
+  ],
+  "counted": [
+   "WFN2664"
+  ],
+  "usd": 195500.0,
+  "mtype": "paid_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "palisade",
+  "label": "2024 $806,000 paid",
+  "rows": [
+   "WFN2665",
+   "WFN2666",
+   "WFN2667",
+   "WFN2668"
+  ],
+  "counted": [
+   "WFN2665",
+   "WFN2666",
+   "WFN2667",
+   "WFN2668"
+  ],
+  "usd": 806000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "palisade",
+  "label": "2023 $401,627 recommended",
+  "rows": [
+   "WFN4990"
+  ],
+  "counted": [
+   "WFN4990"
+  ],
+  "usd": 401627.0,
+  "mtype": "recommendation",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "palisade",
+  "label": "2026 recommended, amount not held as a number",
+  "rows": [
+   "WFN4801"
+  ],
+  "counted": [
+   "WFN4801"
+  ],
+  "usd": 0.0,
+  "mtype": "recommendation",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "palisade",
+  "label": "2026 recommended, amount not held as a number",
+  "rows": [
+   "WFN4802"
+  ],
+  "counted": [
+   "WFN4802"
+  ],
+  "usd": 0.0,
+  "mtype": "recommendation",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rand",
+  "label": "2020 $30,751 awards",
+  "rows": [
+   "WFN2669"
+  ],
+  "counted": [
+   "WFN2669"
+  ],
+  "usd": 30751.0,
+  "mtype": "award",
+  "year": "2020"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rand",
+  "label": "2022 $25,000 awards",
+  "rows": [
+   "WFN2670"
+  ],
+  "counted": [
+   "WFN2670"
+  ],
+  "usd": 25000.0,
+  "mtype": "award",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rand",
+  "label": "2023 $32.5M awards",
+  "rows": [
+   "WFN2671",
+   "WFN2672",
+   "WFN2673"
+  ],
+  "counted": [
+   "WFN2671",
+   "WFN2672",
+   "WFN2673"
+  ],
+  "usd": 32500000.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rand",
+  "label": "2024 $23.4M awards",
+  "rows": [
+   "WFN2674",
+   "WFN2675",
+   "WFN2676",
+   "WFN2677",
+   "WFN2678",
+   "WFN2679"
+  ],
+  "counted": [
+   "WFN2674",
+   "WFN2675",
+   "WFN2676",
+   "WFN2677",
+   "WFN2678",
+   "WFN2679"
+  ],
+  "usd": 23350000.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rand",
+  "label": "2025 $31.1M awards",
+  "rows": [
+   "WFN2680",
+   "WFN2681",
+   "WFN2682",
+   "WFN2683",
+   "WFN2684",
+   "WFN2685"
+  ],
+  "counted": [
+   "WFN2680",
+   "WFN2681",
+   "WFN2682",
+   "WFN2683",
+   "WFN2684",
+   "WFN2685"
+  ],
+  "usd": 31050000.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rand",
+  "label": "2023 $23.8M approved for future payment",
+  "rows": [
+   "WFN1814",
+   "WFN1815",
+   "WFN1816",
+   "WFN1817",
+   "WFN1818"
+  ],
+  "counted": [
+   "WFN1814",
+   "WFN1818",
+   "WFN1815",
+   "WFN1816",
+   "WFN1817"
+  ],
+  "usd": 23833333.0,
+  "mtype": "commitment",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2013 $167,026 filed",
+  "rows": [
+   "WFN4769",
+   "WFN4774",
+   "WFN4776",
+   "WFN4791",
+   "WFN4793"
+  ],
+  "counted": [
+   "WFN4769",
+   "WFN4774",
+   "WFN4776",
+   "WFN4791",
+   "WFN4793"
+  ],
+  "usd": 167026.0,
+  "mtype": "filed_grant",
+  "year": "2013"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2014 $76,527 filed",
+  "rows": [
+   "WFN4770",
+   "WFN4775",
+   "WFN4782"
+  ],
+  "counted": [
+   "WFN4770",
+   "WFN4775",
+   "WFN4782"
+  ],
+  "usd": 76527.0,
+  "mtype": "filed_grant",
+  "year": "2014"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2015 $254,000 filed",
+  "rows": [
+   "WFN3413",
+   "WFN3415",
+   "WFN3424",
+   "WFN4771",
+   "WFN4777",
+   "WFN4792"
+  ],
+  "counted": [
+   "WFN3413",
+   "WFN3415",
+   "WFN3424",
+   "WFN4771",
+   "WFN4777",
+   "WFN4792"
+  ],
+  "usd": 254000.0,
+  "mtype": "filed_grant",
+  "year": "2015"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2016 $259,750 filed",
+  "rows": [
+   "WFN3391",
+   "WFN3410",
+   "WFN3425",
+   "WFN4778",
+   "WFN4785"
+  ],
+  "counted": [
+   "WFN3391",
+   "WFN3410",
+   "WFN3425",
+   "WFN4778",
+   "WFN4785"
+  ],
+  "usd": 259750.0,
+  "mtype": "filed_grant",
+  "year": "2016"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2017 $921,675 filed",
+  "rows": [
+   "WFN3388",
+   "WFN3404",
+   "WFN3409",
+   "WFN3416",
+   "WFN3426",
+   "WFN3435",
+   "WFN4772",
+   "WFN4779",
+   "WFN4781"
+  ],
+  "counted": [
+   "WFN3388",
+   "WFN3404",
+   "WFN3409",
+   "WFN3416",
+   "WFN3426",
+   "WFN3435",
+   "WFN4772",
+   "WFN4779",
+   "WFN4781"
+  ],
+  "usd": 921675.0,
+  "mtype": "filed_grant",
+  "year": "2017"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2018 $1,402,700 filed",
+  "rows": [
+   "WFN3389",
+   "WFN3390",
+   "WFN3405",
+   "WFN3411",
+   "WFN3428",
+   "WFN3432",
+   "WFN4045",
+   "WFN4046",
+   "WFN4047",
+   "WFN4048"
+  ],
+  "counted": [
+   "WFN3389",
+   "WFN3390",
+   "WFN3405",
+   "WFN3411",
+   "WFN3428",
+   "WFN3432",
+   "WFN4045",
+   "WFN4046",
+   "WFN4047",
+   "WFN4048"
+  ],
+  "usd": 1402700.0,
+  "mtype": "filed_grant",
+  "year": "2018"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2019 $1,501,000 filed",
+  "rows": [
+   "WFN3403",
+   "WFN3412",
+   "WFN3417",
+   "WFN3437",
+   "WFN3545",
+   "WFN4049",
+   "WFN4050",
+   "WFN4051"
+  ],
+  "counted": [
+   "WFN3403",
+   "WFN3412",
+   "WFN3417",
+   "WFN3437",
+   "WFN3545",
+   "WFN4049",
+   "WFN4050",
+   "WFN4051"
+  ],
+  "usd": 1501000.0,
+  "mtype": "filed_grant",
+  "year": "2019"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2020 $2,809,955 filed",
+  "rows": [
+   "WFN1177",
+   "WFN1247",
+   "WFN1345",
+   "WFN1443",
+   "WFN1583",
+   "WFN4019",
+   "WFN4020",
+   "WFN4021",
+   "WFN4022",
+   "WFN4023",
+   "WFN4052",
+   "WFN4053",
+   "WFN4054",
+   "WFN4055"
+  ],
+  "counted": [
+   "WFN1177",
+   "WFN1247",
+   "WFN1345",
+   "WFN1443",
+   "WFN1583",
+   "WFN4019",
+   "WFN4020",
+   "WFN4023",
+   "WFN4021",
+   "WFN4022",
+   "WFN4052",
+   "WFN4053",
+   "WFN4055",
+   "WFN4054"
+  ],
+  "usd": 2809955.0,
+  "mtype": "filed_grant",
+  "year": "2020"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2021 $2,309,362 filed",
+  "rows": [
+   "WFN1163",
+   "WFN1331",
+   "WFN1429",
+   "WFN1499",
+   "WFN1569",
+   "WFN3076",
+   "WFN4024",
+   "WFN4025",
+   "WFN4026",
+   "WFN4773",
+   "WFN4783"
+  ],
+  "counted": [
+   "WFN1163",
+   "WFN1331",
+   "WFN1429",
+   "WFN1499",
+   "WFN1569",
+   "WFN3076",
+   "WFN4024",
+   "WFN4025",
+   "WFN4026",
+   "WFN4773",
+   "WFN4783"
+  ],
+  "usd": 2309362.0,
+  "mtype": "filed_grant",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2022 $2,813,371 filed",
+  "rows": [
+   "WFN1149",
+   "WFN1303",
+   "WFN1317",
+   "WFN1401",
+   "WFN1555",
+   "WFN3077",
+   "WFN3402",
+   "WFN4027",
+   "WFN4028",
+   "WFN4029",
+   "WFN4030",
+   "WFN4031",
+   "WFN4034",
+   "WFN4056",
+   "WFN4057",
+   "WFN4058"
+  ],
+  "counted": [
+   "WFN1149",
+   "WFN1303",
+   "WFN1401",
+   "WFN1555",
+   "WFN3077",
+   "WFN3402",
+   "WFN4027",
+   "WFN4028",
+   "WFN4030",
+   "WFN4031",
+   "WFN4034",
+   "WFN4056",
+   "WFN4057",
+   "WFN4058"
+  ],
+  "usd": 2813371.0,
+  "mtype": "filed_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2023 $1,697,480 filed",
+  "rows": [
+   "WFN1137",
+   "WFN1289",
+   "WFN1387",
+   "WFN1473",
+   "WFN1541",
+   "WFN3078",
+   "WFN4032",
+   "WFN4033",
+   "WFN4035",
+   "WFN4036",
+   "WFN4037"
+  ],
+  "counted": [
+   "WFN1137",
+   "WFN1289",
+   "WFN1387",
+   "WFN1473",
+   "WFN1541",
+   "WFN3078",
+   "WFN4032",
+   "WFN4033",
+   "WFN4035",
+   "WFN4036",
+   "WFN4037"
+  ],
+  "usd": 1697480.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2024 $4,501,752 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN1200",
+   "WFN1275",
+   "WFN1373",
+   "WFN1457",
+   "WFN1527",
+   "WFN1598",
+   "WFN3079",
+   "WFN3099",
+   "WFN3401",
+   "WFN4038",
+   "WFN4039",
+   "WFN4040",
+   "WFN4041"
+  ],
+  "counted": [
+   "WFN1200",
+   "WFN1275",
+   "WFN1373",
+   "WFN1457",
+   "WFN1527",
+   "WFN1598",
+   "WFN3079",
+   "WFN3099",
+   "WFN3401",
+   "WFN4038",
+   "WFN4039",
+   "WFN4040",
+   "WFN4041"
+  ],
+  "usd": 4501752.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2025 $23.5M filed",
+  "rows": [
+   "WFN1261",
+   "WFN1359",
+   "WFN3118",
+   "WFN3408",
+   "WFN4042",
+   "WFN4043",
+   "WFN4044",
+   "WFN4780"
+  ],
+  "counted": [
+   "WFN1261",
+   "WFN1359",
+   "WFN3118",
+   "WFN3408",
+   "WFN4043",
+   "WFN4044",
+   "WFN4780"
+  ],
+  "usd": 23476532.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rand",
+  "label": "2014 $103,000 filed on the payer's returns",
+  "rows": [
+   "WFN3392"
+  ],
+  "counted": [
+   "WFN3392"
+  ],
+  "usd": 103000.0,
+  "mtype": "filed_grant",
+  "year": "2014"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rand",
+  "label": "2023 $26.7M filed on the payer's returns",
+  "rows": [
+   "WFN1809",
+   "WFN1810",
+   "WFN1811",
+   "WFN1812"
+  ],
+  "counted": [
+   "WFN1809",
+   "WFN1810",
+   "WFN1811",
+   "WFN1812"
+  ],
+  "usd": 26666667.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rand",
+  "label": "2024 $12.7M filed on the payer's returns",
+  "rows": [
+   "WFN1787",
+   "WFN1788",
+   "WFN1789",
+   "WFN1790",
+   "WFN1791"
+  ],
+  "counted": [
+   "WFN1787",
+   "WFN1791",
+   "WFN1788",
+   "WFN1789",
+   "WFN1790"
+  ],
+  "usd": 12666667.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rand",
+  "label": "2025 $5,166,667 filed on the payer's returns",
+  "rows": [
+   "WFN2251",
+   "WFN2252",
+   "WFN2253"
+  ],
+  "counted": [
+   "WFN2251",
+   "WFN2252",
+   "WFN2253"
+  ],
+  "usd": 5166667.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "schmidt_fund",
+  "to": "rand",
+  "label": "2018 $210,000 filed",
+  "rows": [
+   "WFN3400"
+  ],
+  "counted": [
+   "WFN3400"
+  ],
+  "usd": 210000.0,
+  "mtype": "filed_grant",
+  "year": "2018"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rand",
+  "label": "2026 $18,592 in_kind_estimate",
+  "rows": [
+   "WFN4784"
+  ],
+  "counted": [
+   "WFN4784"
+  ],
+  "usd": 18592.0,
+  "mtype": "in_kind_estimate",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "rand",
+  "label": "2024 $3,000,000 paid",
+  "rows": [
+   "WFN2693",
+   "WFN2694"
+  ],
+  "counted": [
+   "WFN2693",
+   "WFN2694"
+  ],
+  "usd": 3000000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "fmf_aisf",
+  "to": "securebio",
+  "label": "2025 awards, amount not held as a number",
+  "rows": [
+   "WFN305",
+   "WFN774"
+  ],
+  "counted": [
+   "WFN305"
+  ],
+  "usd": 0.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "securebio",
+  "label": "2022 $1,420,937 awards",
+  "rows": [
+   "WFN2260"
+  ],
+  "counted": [
+   "WFN2260"
+  ],
+  "usd": 1420937.0,
+  "mtype": "award",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "securebio",
+  "label": "2023 $570,000 awards",
+  "rows": [
+   "WFN2261"
+  ],
+  "counted": [
+   "WFN2261"
+  ],
+  "usd": 570000.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "securebio",
+  "label": "2024 $4,000,000 awards",
+  "rows": [
+   "WFN2262"
+  ],
+  "counted": [
+   "WFN2262"
+  ],
+  "usd": 4000000.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "securebio",
+  "label": "2025 $10.4M awards",
+  "rows": [
+   "WFN2263",
+   "WFN2264",
+   "WFN2265",
+   "WFN2266",
+   "WFN2267",
+   "WFN2268"
+  ],
+  "counted": [
+   "WFN2263",
+   "WFN2264",
+   "WFN2265",
+   "WFN2266",
+   "WFN2267",
+   "WFN2268"
+  ],
+  "usd": 10358700.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "securebio",
+  "label": "2026 $3,590,654 awards",
+  "rows": [
+   "WFN2269",
+   "WFN2270"
+  ],
+  "counted": [
+   "WFN2269",
+   "WFN2270"
+  ],
+  "usd": 3590654.0,
+  "mtype": "award",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "securebio",
+  "label": "2023 $644,922 filed",
+  "rows": [
+   "WFN1614",
+   "WFN1711",
+   "WFN3082"
+  ],
+  "counted": [
+   "WFN1614",
+   "WFN1711",
+   "WFN3082"
+  ],
+  "usd": 644922.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "securebio",
+  "label": "2024 $596,814 filed",
+  "rows": [
+   "WFN1201",
+   "WFN1601",
+   "WFN3081",
+   "WFN3083"
+  ],
+  "counted": [
+   "WFN1201",
+   "WFN1601",
+   "WFN3081",
+   "WFN3083"
+  ],
+  "usd": 596814.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "securebio",
+  "label": "2025 $66,000 filed",
+  "rows": [
+   "WFN1263"
+  ],
+  "counted": [
+   "WFN1263"
+  ],
+  "usd": 66000.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "securebio",
+  "label": "2023 $1,420,937 filed on the payer's returns",
+  "rows": [
+   "WFN1808"
+  ],
+  "counted": [
+   "WFN1808"
+  ],
+  "usd": 1420937.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "securebio",
+  "label": "2024 $507,000 filed on the payer's returns",
+  "rows": [
+   "WFN1785"
+  ],
+  "counted": [
+   "WFN1785"
+  ],
+  "usd": 507000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "securebio",
+  "label": "2025 $1,630,000 filed on the payer's returns",
+  "rows": [
+   "WFN2249",
+   "WFN2250",
+   "WFN2279"
+  ],
+  "counted": [
+   "WFN2249",
+   "WFN2250"
+  ],
+  "usd": 1630000.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "securebio",
+  "label": "2025 $754,000 recommended",
+  "rows": [
+   "WFN2303"
+  ],
+  "counted": [
+   "WFN2303"
+  ],
+  "usd": 754000.0,
+  "mtype": "recommendation",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "cip",
+  "label": "2024 $900,000 filed",
+  "rows": [
+   "WFN2948",
+   "WFN3291"
+  ],
+  "counted": [
+   "WFN2948"
+  ],
+  "usd": 900000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "cip",
+  "label": "2024 $1,000,000 paid",
+  "rows": [
+   "WFN2491",
+   "WFN2938"
+  ],
+  "counted": [
+   "WFN2491",
+   "WFN2938"
+  ],
+  "usd": 1000000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "cip",
+  "label": "2023 $300,000 recommended",
+  "rows": [
+   "WFN2935"
+  ],
+  "counted": [
+   "WFN2935"
+  ],
+  "usd": 300000.0,
+  "mtype": "recommendation",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "cip",
+  "label": "2024 $1,000,000 recommended",
+  "rows": [
+   "WFN2490",
+   "WFN2934"
+  ],
+  "counted": [
+   "WFN2490",
+   "WFN2934"
+  ],
+  "usd": 1000000.0,
+  "mtype": "recommendation",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "faculty",
+  "label": "2024 $92,597 awards",
+  "rows": [
+   "WFN2427",
+   "WFN2788"
+  ],
+  "counted": [
+   "WFN2427"
+  ],
+  "usd": 92597.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "fmf_aisf",
+  "to": "faculty",
+  "label": "2025 awards, amount not held as a number",
+  "rows": [
+   "WFN2429",
+   "WFN776"
+  ],
+  "counted": [
+   "WFN2429"
+  ],
+  "usd": 0.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "faculty",
+  "label": "2020: 50 BTC disbursed (ledger value $436,340)",
+  "rows": [
+   "WFN2428"
+  ],
+  "counted": [
+   "WFN2428"
+  ],
+  "usd": 436340.0,
+  "mtype": "paid_grant",
+  "year": "2020"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "averi",
+  "label": "2025 $5,000,000 awards",
+  "rows": [
+   "WFN2458"
+  ],
+  "counted": [
+   "WFN2458"
+  ],
+  "usd": 5000000.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "halcyon",
+  "to": "averi",
+  "label": "awards, amount not held as a number",
+  "rows": [
+   "WFN2463"
+  ],
+  "counted": [
+   "WFN2463"
+  ],
+  "usd": 0.0,
+  "mtype": "award",
+  "year": "undated"
+ },
+ {
+  "kind": "money",
+  "from": "audacious",
+  "to": "canary",
+  "label": "2024 approximately $38M committed",
+  "rows": [
+   "WFN2686"
+  ],
+  "counted": [
+   "WFN2686"
+  ],
+  "usd": 38000000.0,
+  "mtype": "commitment",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "audacious",
+  "to": "metr",
+  "label": "2024 approximately $17M: METR's stated share of the same approximately $38M Canary commitment, not more money",
+  "rows": [
+   "WFN2617"
+  ],
+  "counted": [
+   "WFN2617"
+  ],
+  "usd": 17000000.0,
+  "mtype": "commitment",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "metr",
+  "label": "2023 $1,846,000 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN1611"
+  ],
+  "counted": [
+   "WFN1611"
+  ],
+  "usd": 1846000.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "metr",
+  "label": "2024 $204,000 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN2622",
+   "WFN2623",
+   "WFN2635",
+   "WFN2636"
+  ],
+  "counted": [
+   "WFN2622",
+   "WFN2623"
+  ],
+  "usd": 204000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "metr",
+  "label": "2025 $4,000,000 filed",
+  "rows": [
+   "WFN2624",
+   "WFN2637"
+  ],
+  "counted": [
+   "WFN2624"
+  ],
+  "usd": 4000000.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "metr",
+  "label": "2023 $1,846,000 paid",
+  "rows": [
+   "WFN2557"
+  ],
+  "counted": [
+   "WFN2557"
+  ],
+  "usd": 1846000.0,
+  "mtype": "paid_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "metr",
+  "label": "2024 $204,000 paid",
+  "rows": [
+   "WFN2582",
+   "WFN2615",
+   "WFN2616",
+   "WFN2659",
+   "WFN2660",
+   "WFN2661"
+  ],
+  "counted": [
+   "WFN2615",
+   "WFN2659",
+   "WFN2616"
+  ],
+  "usd": 204000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "metr",
+  "label": "2023 EUR 128,000 paid",
+  "rows": [
+   "WFN2620"
+  ],
+  "counted": [
+   "WFN2620"
+  ],
+  "usd": 0.0,
+  "mtype": "paid_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "metr",
+  "label": "2024 $204,000 recommended",
+  "rows": [
+   "WFN2553"
+  ],
+  "counted": [
+   "WFN2553"
+  ],
+  "usd": 204000.0,
+  "mtype": "recommendation",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "metr",
+  "label": "2023 $220,000 recommended",
+  "rows": [
+   "WFN2618"
+  ],
+  "counted": [
+   "WFN2618"
+  ],
+  "usd": 220000.0,
+  "mtype": "recommendation",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "fmf_aisf",
+  "to": "farai",
+  "label": "2025 awards, amount not held as a number",
+  "rows": [
+   "WFN772"
+  ],
+  "counted": [
+   "WFN772"
+  ],
+  "usd": 0.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "farai",
+  "label": "2021 $425,800 awards",
+  "rows": [
+   "WFN2523"
+  ],
+  "counted": [
+   "WFN2523"
+  ],
+  "usd": 425800.0,
+  "mtype": "award",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "farai",
+  "label": "2022 $1,188,193 awards",
+  "rows": [
+   "WFN2524",
+   "WFN2525",
+   "WFN2526",
+   "WFN2527"
+  ],
+  "counted": [
+   "WFN2524",
+   "WFN2525",
+   "WFN2526",
+   "WFN2527"
+  ],
+  "usd": 1188193.0,
+  "mtype": "award",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "farai",
+  "label": "2023 $1,006,500 awards",
+  "rows": [
+   "WFN2528",
+   "WFN2529",
+   "WFN2530",
+   "WFN2531"
+  ],
+  "counted": [
+   "WFN2528",
+   "WFN2529",
+   "WFN2530",
+   "WFN2531"
+  ],
+  "usd": 1006500.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "farai",
+  "label": "2024 $19.0M awards",
+  "rows": [
+   "WFN2532",
+   "WFN2533",
+   "WFN2534",
+   "WFN2535",
+   "WFN2536",
+   "WFN2537"
+  ],
+  "counted": [
+   "WFN2532",
+   "WFN2533",
+   "WFN2534",
+   "WFN2535",
+   "WFN2536",
+   "WFN2537"
+  ],
+  "usd": 18981930.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "farai",
+  "label": "2025 $37.7M awards",
+  "rows": [
+   "WFN2538",
+   "WFN2539",
+   "WFN2540"
+  ],
+  "counted": [
+   "WFN2538",
+   "WFN2539",
+   "WFN2540"
+  ],
+  "usd": 37745253.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "farai",
+  "label": "2022 $1,449,000 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN1219",
+   "WFN1627",
+   "WFN3070",
+   "WFN330"
+  ],
+  "counted": [
+   "WFN330",
+   "WFN1219",
+   "WFN3070"
+  ],
+  "usd": 1449000.0,
+  "mtype": "filed_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "farai",
+  "label": "2023 $5,898,904 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN1136",
+   "WFN1207",
+   "WFN1472",
+   "WFN1612",
+   "WFN3072",
+   "WFN3098",
+   "WFN329"
+  ],
+  "counted": [
+   "WFN329",
+   "WFN1136",
+   "WFN1207",
+   "WFN1472",
+   "WFN3072",
+   "WFN3098"
+  ],
+  "usd": 5898904.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "farai",
+  "label": "2024 $7,258,640 filed",
+  "rows": [
+   "WFN1195",
+   "WFN1600",
+   "WFN1696",
+   "WFN3071",
+   "WFN3074",
+   "WFN328",
+   "WFN3395",
+   "WFN342"
+  ],
+  "counted": [
+   "WFN328",
+   "WFN342",
+   "WFN1195",
+   "WFN3071",
+   "WFN3074",
+   "WFN3395"
+  ],
+  "usd": 7258640.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "farai",
+  "label": "2025 $15.0M filed",
+  "rows": [
+   "WFN1108",
+   "WFN1360",
+   "WFN1681",
+   "WFN343"
+  ],
+  "counted": [
+   "WFN343",
+   "WFN1108",
+   "WFN1360"
+  ],
+  "usd": 14965418.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "farai",
+  "label": "2023 $49,500 filed on the payer's returns",
+  "rows": [
+   "WFN1804"
+  ],
+  "counted": [
+   "WFN1804"
+  ],
+  "usd": 49500.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "farai",
+  "label": "2024 $645,750 filed on the payer's returns",
+  "rows": [
+   "WFN1780"
+  ],
+  "counted": [
+   "WFN1780"
+  ],
+  "usd": 645750.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "farai",
+  "label": "2025 $676,180 filed on the payer's returns",
+  "rows": [
+   "WFN2247"
+  ],
+  "counted": [
+   "WFN2247"
+  ],
+  "usd": 676180.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "farai",
+  "label": "2023 $400,100 filed",
+  "rows": [
+   "WFN3086"
+  ],
+  "counted": [
+   "WFN3086"
+  ],
+  "usd": 400100.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "farai",
+  "label": "2022 $524,000 paid",
+  "rows": [
+   "WFN2566"
+  ],
+  "counted": [
+   "WFN2566"
+  ],
+  "usd": 524000.0,
+  "mtype": "paid_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "farai",
+  "label": "2023 $2,114,600 paid",
+  "rows": [
+   "WFN2567",
+   "WFN2568",
+   "WFN2569",
+   "WFN2570",
+   "WFN2571",
+   "WFN2572",
+   "WFN2573",
+   "WFN2574"
+  ],
+  "counted": [
+   "WFN2567",
+   "WFN2568",
+   "WFN2569",
+   "WFN2570",
+   "WFN2571",
+   "WFN2572",
+   "WFN2573",
+   "WFN2574"
+  ],
+  "usd": 2114600.0,
+  "mtype": "paid_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "farai",
+  "label": "2024 $523,000 paid",
+  "rows": [
+   "WFN2575",
+   "WFN2576",
+   "WFN2577",
+   "WFN2578",
+   "WFN2579",
+   "WFN2580"
+  ],
+  "counted": [
+   "WFN2575",
+   "WFN2577",
+   "WFN2578",
+   "WFN2576",
+   "WFN2579",
+   "WFN2580"
+  ],
+  "usd": 523000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "farai",
+  "label": "2022 $242,000 paid via a fiscal sponsor, to Players Philanthropy Fund, earmarked for Fund for Alignment Research",
+  "rows": [
+   "WFN2565"
+  ],
+  "counted": [
+   "WFN2565"
+  ],
+  "usd": 242000.0,
+  "mtype": "paid_sponsor",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "farai",
+  "label": "2022 $524,000 recommended",
+  "rows": [
+   "WFN2546"
+  ],
+  "counted": [
+   "WFN2546"
+  ],
+  "usd": 524000.0,
+  "mtype": "recommendation",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "farai",
+  "label": "2023 $3,555,000 recommended",
+  "rows": [
+   "WFN2547",
+   "WFN2548",
+   "WFN2549"
+  ],
+  "counted": [
+   "WFN2547",
+   "WFN2548",
+   "WFN2549"
+  ],
+  "usd": 3555000.0,
+  "mtype": "recommendation",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "farai",
+  "label": "2024 $383,000 recommended",
+  "rows": [
+   "WFN2550"
+  ],
+  "counted": [
+   "WFN2550"
+  ],
+  "usd": 383000.0,
+  "mtype": "recommendation",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "farai",
+  "label": "2025 $200,000 recommended, plus a $719,000 matching pledge conditional on outside funds",
+  "rows": [
+   "WFN2552"
+  ],
+  "counted": [
+   "WFN2552"
+  ],
+  "usd": 200000.0,
+  "mtype": "recommendation",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "farai",
+  "label": "2025 $93,808 returned by the recipient",
+  "rows": [
+   "WFN2581"
+  ],
+  "counted": [
+   "WFN2581"
+  ],
+  "usd": 93808.0,
+  "mtype": "returned:transfer",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "longview",
+  "label": "2022 $560,000 awards",
+  "rows": [
+   "WFN3633",
+   "WFN3636"
+  ],
+  "counted": [
+   "WFN3633",
+   "WFN3636"
+  ],
+  "usd": 560000.0,
+  "mtype": "award",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "longview",
+  "label": "2023 $5,134,891 awards",
+  "rows": [
+   "WFN3640",
+   "WFN3647",
+   "WFN3648",
+   "WFN3649",
+   "WFN3651",
+   "WFN3652"
+  ],
+  "counted": [
+   "WFN3640",
+   "WFN3647",
+   "WFN3648",
+   "WFN3649",
+   "WFN3651",
+   "WFN3652"
+  ],
+  "usd": 5134891.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "longview",
+  "label": "2024 $16.6M awards",
+  "rows": [
+   "WFN3657",
+   "WFN3660"
+  ],
+  "counted": [
+   "WFN3657",
+   "WFN3660"
+  ],
+  "usd": 16556699.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "longview",
+  "label": "2025 awards, amount not held as a number",
+  "rows": [
+   "WFN3663"
+  ],
+  "counted": [
+   "WFN3663"
+  ],
+  "usd": 0.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "longview",
+  "label": "2024 $8,649,494 filed",
+  "rows": [
+   "WFN3601",
+   "WFN3603",
+   "WFN3610",
+   "WFN3613",
+   "WFN3986",
+   "WFN3994"
+  ],
+  "counted": [
+   "WFN3601",
+   "WFN3603",
+   "WFN3610",
+   "WFN3613",
+   "WFN3986",
+   "WFN3994"
+  ],
+  "usd": 8649494.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "longview",
+  "label": "2025 $8,737,352 filed",
+  "rows": [
+   "WFN3616",
+   "WFN3619",
+   "WFN3621",
+   "WFN4005"
+  ],
+  "counted": [
+   "WFN3616",
+   "WFN3619",
+   "WFN3621",
+   "WFN4005"
+  ],
+  "usd": 8737352.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "longview",
+  "label": "2025 $75,000 filed on the payer's returns",
+  "rows": [
+   "WFN3623"
+  ],
+  "counted": [
+   "WFN3623"
+  ],
+  "usd": 75000.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "longview",
+  "label": "2024 $1,222,000 paid",
+  "rows": [
+   "WFN3685",
+   "WFN3687",
+   "WFN3688"
+  ],
+  "counted": [
+   "WFN3685",
+   "WFN3687",
+   "WFN3688"
+  ],
+  "usd": 1222000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "longview",
+  "label": "2023 $400,000 paid via a fiscal sponsor, to Effective Ventures Foundation (UK and US entities), earmarked for Longview Philanthropy",
+  "rows": [
+   "WFN3671",
+   "WFN3674"
+  ],
+  "counted": [
+   "WFN3671",
+   "WFN3674"
+  ],
+  "usd": 400000.0,
+  "mtype": "paid_sponsor",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "longview",
+  "label": "2022 $150,000 recommended, receiving charity Effective Ventures Foundation",
+  "rows": [
+   "WFN3702"
+  ],
+  "counted": [
+   "WFN3702"
+  ],
+  "usd": 150000.0,
+  "mtype": "recommendation",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "longview",
+  "label": "2024 $1,222,000 recommended",
+  "rows": [
+   "WFN3695",
+   "WFN3698"
+  ],
+  "counted": [
+   "WFN3695",
+   "WFN3698"
+  ],
+  "usd": 1222000.0,
+  "mtype": "recommendation",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "fmf_aisf",
+  "to": "openmined",
+  "label": "2024 awards, amount not held as a number",
+  "rows": [
+   "WFN509"
+  ],
+  "counted": [
+   "WFN509"
+  ],
+  "usd": 0.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "openmined",
+  "label": "2026 committed, amount not held as a number",
+  "rows": [
+   "WFN2910"
+  ],
+  "counted": [
+   "WFN2910"
+  ],
+  "usd": 0.0,
+  "mtype": "commitment",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "openmined",
+  "label": "2024 $1,200,000 filed",
+  "rows": [
+   "WFN1198"
+  ],
+  "counted": [
+   "WFN1198"
+  ],
+  "usd": 1200000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2019 $200,000 awards",
+  "rows": [
+   "WFN3627"
+  ],
+  "counted": [
+   "WFN3627"
+  ],
+  "usd": 200000.0,
+  "mtype": "award",
+  "year": "2019"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2020 $910,000 awards",
+  "rows": [
+   "WFN3628"
+  ],
+  "counted": [
+   "WFN3628"
+  ],
+  "usd": 910000.0,
+  "mtype": "award",
+  "year": "2020"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2021 $2,315,500 awards",
+  "rows": [
+   "WFN3631",
+   "WFN3632"
+  ],
+  "counted": [
+   "WFN3631",
+   "WFN3632"
+  ],
+  "usd": 2315500.0,
+  "mtype": "award",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2022 $3,356,323 awards",
+  "rows": [
+   "WFN3634",
+   "WFN3637",
+   "WFN3638",
+   "WFN3639"
+  ],
+  "counted": [
+   "WFN3634",
+   "WFN3637",
+   "WFN3638",
+   "WFN3639"
+  ],
+  "usd": 3356323.0,
+  "mtype": "award",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2023 $1,445,884 awards, one grant page's amount field says $154,810 and its text $154,801 (the field is used)",
+  "rows": [
+   "WFN3641",
+   "WFN3642",
+   "WFN3644",
+   "WFN3645",
+   "WFN3646",
+   "WFN3650"
+  ],
+  "counted": [
+   "WFN3641",
+   "WFN3642",
+   "WFN3644",
+   "WFN3645",
+   "WFN3646",
+   "WFN3650"
+  ],
+  "usd": 1445884.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2024 $5,619,085 awards",
+  "rows": [
+   "WFN3653",
+   "WFN3654",
+   "WFN3658",
+   "WFN3659",
+   "WFN3661",
+   "WFN3662"
+  ],
+  "counted": [
+   "WFN3653",
+   "WFN3654",
+   "WFN3658",
+   "WFN3659",
+   "WFN3661",
+   "WFN3662"
+  ],
+  "usd": 5619085.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2025 $1,500,000 awards",
+  "rows": [
+   "WFN3664",
+   "WFN3665",
+   "WFN3666",
+   "WFN3667"
+  ],
+  "counted": [
+   "WFN3664",
+   "WFN3665",
+   "WFN3666",
+   "WFN3667"
+  ],
+  "usd": 1500000.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2026 awards, amount not held as a number",
+  "rows": [
+   "WFN3028"
+  ],
+  "counted": [
+   "WFN3028"
+  ],
+  "usd": 0.0,
+  "mtype": "award",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2024 $1,391,710 approved for future payment",
+  "rows": [
+   "WFN3599"
+  ],
+  "counted": [
+   "WFN3599"
+  ],
+  "usd": 1391710.0,
+  "mtype": "commitment",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2021 $1,030,685 contract",
+  "rows": [
+   "WFN3629",
+   "WFN3630"
+  ],
+  "counted": [
+   "WFN3629",
+   "WFN3630"
+  ],
+  "usd": 1030685.0,
+  "mtype": "contract",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2022 $690,000 contract",
+  "rows": [
+   "WFN3635"
+  ],
+  "counted": [
+   "WFN3635"
+  ],
+  "usd": 690000.0,
+  "mtype": "contract",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rethink",
+  "label": "2020 $971,200 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN3566",
+   "WFN3567",
+   "WFN3915",
+   "WFN3916",
+   "WFN3920",
+   "WFN3921"
+  ],
+  "counted": [
+   "WFN3566",
+   "WFN3567",
+   "WFN3915",
+   "WFN3920",
+   "WFN3916",
+   "WFN3921"
+  ],
+  "usd": 971200.0,
+  "mtype": "filed_grant",
+  "year": "2020"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rethink",
+  "label": "2021 $1,897,169 filed",
+  "rows": [
+   "WFN3569",
+   "WFN3570",
+   "WFN3571",
+   "WFN3925",
+   "WFN3927",
+   "WFN3928"
+  ],
+  "counted": [
+   "WFN3569",
+   "WFN3570",
+   "WFN3571",
+   "WFN3925",
+   "WFN3927",
+   "WFN3928"
+  ],
+  "usd": 1897169.0,
+  "mtype": "filed_grant",
+  "year": "2021"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rethink",
+  "label": "2022 $4,722,741 filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN3572",
+   "WFN3573",
+   "WFN3574",
+   "WFN3576",
+   "WFN3577",
+   "WFN3578",
+   "WFN3930",
+   "WFN3937"
+  ],
+  "counted": [
+   "WFN3572",
+   "WFN3573",
+   "WFN3576",
+   "WFN3577",
+   "WFN3578",
+   "WFN3930",
+   "WFN3937"
+  ],
+  "usd": 4722741.0,
+  "mtype": "filed_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rethink",
+  "label": "2023 $13.0M filed, incl. a Founders Pledge line equal to Tallinn's payment via it (possibly the same money)",
+  "rows": [
+   "WFN3579",
+   "WFN3580",
+   "WFN3581",
+   "WFN3582",
+   "WFN3583",
+   "WFN3585",
+   "WFN3586",
+   "WFN3588",
+   "WFN3589",
+   "WFN3591",
+   "WFN3592",
+   "WFN3936",
+   "WFN3959"
+  ],
+  "counted": [
+   "WFN3579",
+   "WFN3580",
+   "WFN3581",
+   "WFN3582",
+   "WFN3583",
+   "WFN3585",
+   "WFN3586",
+   "WFN3588",
+   "WFN3589",
+   "WFN3591",
+   "WFN3592",
+   "WFN3936",
+   "WFN3959"
+  ],
+  "usd": 12966325.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rethink",
+  "label": "2024 $11.0M filed",
+  "rows": [
+   "WFN3600",
+   "WFN3602",
+   "WFN3604",
+   "WFN3605",
+   "WFN3606",
+   "WFN3611",
+   "WFN3614",
+   "WFN3963",
+   "WFN3965"
+  ],
+  "counted": [
+   "WFN3600",
+   "WFN3602",
+   "WFN3604",
+   "WFN3605",
+   "WFN3606",
+   "WFN3611",
+   "WFN3614",
+   "WFN3963",
+   "WFN3965"
+  ],
+  "usd": 11011573.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "rethink",
+  "label": "2025 $5,524,074 filed",
+  "rows": [
+   "WFN3617",
+   "WFN3618",
+   "WFN3620",
+   "WFN3622",
+   "WFN3998",
+   "WFN4006",
+   "WFN4014"
+  ],
+  "counted": [
+   "WFN3617",
+   "WFN3618",
+   "WFN3620",
+   "WFN3622",
+   "WFN4006",
+   "WFN4014"
+  ],
+  "usd": 5524074.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2024 $5,129,864 filed on the payer's returns",
+  "rows": [
+   "WFN3593",
+   "WFN3594",
+   "WFN3595",
+   "WFN3596",
+   "WFN3597",
+   "WFN3598",
+   "WFN3612"
+  ],
+  "counted": [
+   "WFN3593",
+   "WFN3594",
+   "WFN3595",
+   "WFN3596",
+   "WFN3597",
+   "WFN3598",
+   "WFN3612"
+  ],
+  "usd": 5129864.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "rethink",
+  "label": "2025 $1,951,929 filed on the payer's returns",
+  "rows": [
+   "WFN3624",
+   "WFN3625",
+   "WFN3626"
+  ],
+  "counted": [
+   "WFN3624",
+   "WFN3625",
+   "WFN3626"
+  ],
+  "usd": 1951929.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "longview",
+  "to": "rethink",
+  "label": "2024 $219,000 filed",
+  "rows": [
+   "WFN3607"
+  ],
+  "counted": [
+   "WFN3607"
+  ],
+  "usd": 219000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "rethink",
+  "label": "2024 $26,760 filed",
+  "rows": [
+   "WFN3608"
+  ],
+  "counted": [
+   "WFN3608"
+  ],
+  "usd": 26760.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "rethink",
+  "label": "2020 $57,000 paid",
+  "rows": [
+   "WFN3669"
+  ],
+  "counted": [
+   "WFN3669"
+  ],
+  "usd": 57000.0,
+  "mtype": "paid_grant",
+  "year": "2020"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "rethink",
+  "label": "2022 $150,000 paid",
+  "rows": [
+   "WFN3670"
+  ],
+  "counted": [
+   "WFN3670"
+  ],
+  "usd": 150000.0,
+  "mtype": "paid_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "rethink",
+  "label": "2023 $696,500 paid",
+  "rows": [
+   "WFN3673",
+   "WFN3675",
+   "WFN3676",
+   "WFN3678",
+   "WFN3679"
+  ],
+  "counted": [
+   "WFN3673",
+   "WFN3675",
+   "WFN3676",
+   "WFN3678",
+   "WFN3679"
+  ],
+  "usd": 696500.0,
+  "mtype": "paid_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "rethink",
+  "label": "2024 $139,000 paid",
+  "rows": [
+   "WFN3681",
+   "WFN3682",
+   "WFN3683",
+   "WFN3684",
+   "WFN3686"
+  ],
+  "counted": [
+   "WFN3681",
+   "WFN3682",
+   "WFN3683",
+   "WFN3684",
+   "WFN3686"
+  ],
+  "usd": 139000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "rethink",
+  "label": "2020 $57,000 recommended",
+  "rows": [
+   "WFN3704"
+  ],
+  "counted": [
+   "WFN3704"
+  ],
+  "usd": 57000.0,
+  "mtype": "recommendation",
+  "year": "2020"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "rethink",
+  "label": "2022 $150,000 recommended",
+  "rows": [
+   "WFN3703"
+  ],
+  "counted": [
+   "WFN3703"
+  ],
+  "usd": 150000.0,
+  "mtype": "recommendation",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "rethink",
+  "label": "2023 $451,000 recommended",
+  "rows": [
+   "WFN3700",
+   "WFN3701"
+  ],
+  "counted": [
+   "WFN3700",
+   "WFN3701"
+  ],
+  "usd": 451000.0,
+  "mtype": "recommendation",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "rethink",
+  "label": "2024 $344,000 recommended",
+  "rows": [
+   "WFN3694",
+   "WFN3696",
+   "WFN3697"
+  ],
+  "counted": [
+   "WFN3694",
+   "WFN3696",
+   "WFN3697"
+  ],
+  "usd": 344000.0,
+  "mtype": "recommendation",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "rethink",
+  "label": "2025 $791,000 recommended",
+  "rows": [
+   "WFN3689",
+   "WFN3690",
+   "WFN3691",
+   "WFN3692"
+  ],
+  "counted": [
+   "WFN3689",
+   "WFN3690",
+   "WFN3691",
+   "WFN3692"
+  ],
+  "usd": 791000.0,
+  "mtype": "recommendation",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "epoch",
+  "label": "2025 $200,000 awarded via Manifund, which Epoch's transparency page and Manifund's project page attribute to Leopold Aschenbrenner (Manifund is the conduit)",
+  "rows": [
+   "WFN315",
+   "WFN316",
+   "WFN3549",
+   "WFN3550"
+  ],
+  "counted": [
+   "WFN315"
+  ],
+  "usd": 200000.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "epoch",
+  "label": "2022 $1,960,000 awards",
+  "rows": [
+   "WFN2516"
+  ],
+  "counted": [
+   "WFN2516"
+  ],
+  "usd": 1960000.0,
+  "mtype": "award",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "epoch",
+  "label": "2023 $7,111,123 awards",
+  "rows": [
+   "WFN2517",
+   "WFN2518"
+  ],
+  "counted": [
+   "WFN2517",
+   "WFN2518"
+  ],
+  "usd": 7111123.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "epoch",
+  "label": "2025 $12.7M awards",
+  "rows": [
+   "WFN2519",
+   "WFN2520",
+   "WFN2521"
+  ],
+  "counted": [
+   "WFN2519",
+   "WFN2520",
+   "WFN2521"
+  ],
+  "usd": 12702488.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "epoch",
+  "label": "2026 $2,740,000 awards",
+  "rows": [
+   "WFN2522"
+  ],
+  "counted": [
+   "WFN2522"
+  ],
+  "usd": 2740000.0,
+  "mtype": "award",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "epoch",
+  "label": "2022 $1,960,000 approved for future payment, to Rethink Priorities for Epoch (fiscal sponsor)",
+  "rows": [
+   "WFN3575"
+  ],
+  "counted": [
+   "WFN3575"
+  ],
+  "usd": 1960000.0,
+  "mtype": "commitment",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "epoch",
+  "label": "2024 $600,000 filed",
+  "rows": [
+   "WFN1194"
+  ],
+  "counted": [
+   "WFN1194"
+  ],
+  "usd": 600000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "epoch",
+  "label": "2025 $4,532,488 filed",
+  "rows": [
+   "WFN1107",
+   "WFN3106"
+  ],
+  "counted": [
+   "WFN1107",
+   "WFN3106"
+  ],
+  "usd": 4532488.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "epoch",
+  "label": "2023 $1,960,000 filed on the payer's returns, to Rethink Priorities for Epoch (fiscal sponsor)",
+  "rows": [
+   "WFN3587"
+  ],
+  "counted": [
+   "WFN3587"
+  ],
+  "usd": 1960000.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "epoch",
+  "label": "2025 $70,000 filed on the payer's returns",
+  "rows": [
+   "WFN2246"
+  ],
+  "counted": [
+   "WFN2246"
+  ],
+  "usd": 70000.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "rethink",
+  "to": "epoch",
+  "label": "2024 $3,080,000 filed",
+  "rows": [
+   "WFN3069"
+  ],
+  "counted": [
+   "WFN3069"
+  ],
+  "usd": 3080000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "epoch",
+  "label": "2024 $600,000 paid",
+  "rows": [
+   "WFN2564"
+  ],
+  "counted": [
+   "WFN2564"
+  ],
+  "usd": 600000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "epoch",
+  "label": "2026 $68.0M recommended",
+  "rows": [
+   "WFN960"
+  ],
+  "counted": [
+   "WFN960"
+  ],
+  "usd": 68000000.0,
+  "mtype": "recommendation",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "epoch",
+  "label": "2024 $600,000 recommended, receiving charity Rethink Priorities",
+  "rows": [
+   "WFN3699"
+  ],
+  "counted": [
+   "WFN3699"
+  ],
+  "usd": 600000.0,
+  "mtype": "recommendation",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "epoch",
+  "label": "2025 $5,975 regranted",
+  "rows": [
+   "WFN4800"
+  ],
+  "counted": [
+   "WFN4800"
+  ],
+  "usd": 5975.0,
+  "mtype": "regrant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "manifund",
+  "label": "2022 $343,000 paid",
+  "rows": [
+   "WFN2895"
+  ],
+  "counted": [
+   "WFN2895"
+  ],
+  "usd": 343000.0,
+  "mtype": "paid_grant",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "manifund",
+  "label": "2023 $1,241,000 paid",
+  "rows": [
+   "WFN2896"
+  ],
+  "counted": [
+   "WFN2896"
+  ],
+  "usd": 1241000.0,
+  "mtype": "paid_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "manifund",
+  "label": "2024 $90,000 paid",
+  "rows": [
+   "WFN2897",
+   "WFN2898",
+   "WFN2899",
+   "WFN2900"
+  ],
+  "counted": [
+   "WFN2897",
+   "WFN2898",
+   "WFN2899",
+   "WFN2900"
+  ],
+  "usd": 90000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "manifund",
+  "label": "2024 $90,000 recommended",
+  "rows": [
+   "WFN2891"
+  ],
+  "counted": [
+   "WFN2891"
+  ],
+  "usd": 90000.0,
+  "mtype": "recommendation",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "fmf_aisf",
+  "to": "nemesys",
+  "label": "2025 awards, amount not held as a number",
+  "rows": [
+   "WFN203",
+   "WFN304",
+   "WFN773"
+  ],
+  "counted": [
+   "WFN203"
+  ],
+  "usd": 0.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "fmf_aisf",
+  "to": "apollo",
+  "label": "2025 awards, amount not held as a number",
+  "rows": [
+   "WFN302",
+   "WFN771"
+  ],
+  "counted": [
+   "WFN302"
+  ],
+  "usd": 0.0,
+  "mtype": "award",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "apollo",
+  "label": "2023 $1,535,480 awards",
+  "rows": [
+   "WFN2511"
+  ],
+  "counted": [
+   "WFN2511"
+  ],
+  "usd": 1535480.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "apollo",
+  "label": "2024 $2,178,700 awards",
+  "rows": [
+   "WFN2512"
+  ],
+  "counted": [
+   "WFN2512"
+  ],
+  "usd": 2178700.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "apollo",
+  "label": "2026 $696,000 awards",
+  "rows": [
+   "WFN2513"
+  ],
+  "counted": [
+   "WFN2513"
+  ],
+  "usd": 696000.0,
+  "mtype": "award",
+  "year": "2026"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "apollo",
+  "label": "2024 $16,000 filed, to Rethink Priorities for Apollo (fiscal sponsor)",
+  "rows": [
+   "WFN3063",
+   "WFN3615"
+  ],
+  "counted": [
+   "WFN3063"
+  ],
+  "usd": 16000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "apollo",
+  "label": "2023 $325,409 filed, to Rethink Priorities for Apollo (fiscal sponsor)",
+  "rows": [
+   "WFN3590"
+  ],
+  "counted": [
+   "WFN3590"
+  ],
+  "usd": 325409.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "apollo",
+  "label": "2024 $19,160 filed, to Rethink Priorities for Apollo (fiscal sponsor)",
+  "rows": [
+   "WFN3609"
+  ],
+  "counted": [
+   "WFN3609"
+  ],
+  "usd": 19160.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "apollo",
+  "label": "2023 $153,000 paid",
+  "rows": [
+   "WFN2554"
+  ],
+  "counted": [
+   "WFN2554"
+  ],
+  "usd": 153000.0,
+  "mtype": "paid_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "apollo",
+  "label": "2024 $241,000 paid",
+  "rows": [
+   "WFN2555"
+  ],
+  "counted": [
+   "WFN2555"
+  ],
+  "usd": 241000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "apollo",
+  "label": "2023 $729,500 paid via a fiscal sponsor, to Rethink Priorities, earmarked for Apollo Research",
+  "rows": [
+   "WFN3672",
+   "WFN3677"
+  ],
+  "counted": [
+   "WFN3672",
+   "WFN3677"
+  ],
+  "usd": 729500.0,
+  "mtype": "paid_sponsor",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "apollo",
+  "label": "2024 $10,000 paid via a fiscal sponsor, to Rethink Priorities, earmarked for Apollo Research",
+  "rows": [
+   "WFN3680"
+  ],
+  "counted": [
+   "WFN3680"
+  ],
+  "usd": 10000.0,
+  "mtype": "paid_sponsor",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "apollo",
+  "label": "2024 $251,000 recommended, receiving charity Rethink Priorities",
+  "rows": [
+   "WFN3693"
+  ],
+  "counted": [
+   "WFN3693"
+  ],
+  "usd": 251000.0,
+  "mtype": "recommendation",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "apollo",
+  "label": "2023 $339,409 regranted",
+  "rows": [
+   "WFN4798"
+  ],
+  "counted": [
+   "WFN4798"
+  ],
+  "usd": 339409.0,
+  "mtype": "regrant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "halcyon",
+  "label": "2024 $100,000 filed",
+  "rows": [
+   "WFN279"
+  ],
+  "counted": [
+   "WFN279"
+  ],
+  "usd": 100000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "halcyon",
+  "label": "2025 $310,000 filed",
+  "rows": [
+   "WFN345",
+   "WFN346"
+  ],
+  "counted": [
+   "WFN345",
+   "WFN346"
+  ],
+  "usd": 310000.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "halcyon",
+  "label": "2024 $902,880 filed on the payer's returns",
+  "rows": [
+   "WFN2585"
+  ],
+  "counted": [
+   "WFN2585"
+  ],
+  "usd": 902880.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "aistof",
+  "label": "2024: $786,994 disbursed via SFF to Vanguard Charitable for the AI Safety Tactical Opportunities Fund",
+  "rows": [
+   "WFN2901"
+  ],
+  "counted": [
+   "WFN2901"
+  ],
+  "usd": 786994.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "transluce",
+  "label": "2024 $120,000 filed",
+  "rows": [
+   "WFN1193",
+   "WFN3084"
+  ],
+  "counted": [
+   "WFN1193",
+   "WFN3084"
+  ],
+  "usd": 120000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "transluce",
+  "label": "2025 $7,011,000 filed",
+  "rows": [
+   "WFN1262",
+   "WFN1361",
+   "WFN3109"
+  ],
+  "counted": [
+   "WFN1262",
+   "WFN1361",
+   "WFN3109"
+  ],
+  "usd": 7011000.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "halcyon",
+  "to": "transluce",
+  "label": "2024 $65,000 filed",
+  "rows": [
+   "WFN3087"
+  ],
+  "counted": [
+   "WFN3087"
+  ],
+  "usd": 65000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "transluce",
+  "label": "2024 $20,000 paid",
+  "rows": [
+   "WFN2712"
+  ],
+  "counted": [
+   "WFN2712"
+  ],
+  "usd": 20000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "transluce",
+  "label": "2025 $40,250 regranted",
+  "rows": [
+   "WFN4799"
+  ],
+  "counted": [
+   "WFN4799"
+  ],
+  "usd": 40250.0,
+  "mtype": "regrant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "cais",
+  "label": "2022 $5,160,000 awards",
+  "rows": [
+   "WFN2271"
+  ],
+  "counted": [
+   "WFN2271"
+  ],
+  "usd": 5160000.0,
+  "mtype": "award",
+  "year": "2022"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "cais",
+  "label": "2023 $7,325,288 awards",
+  "rows": [
+   "WFN2272",
+   "WFN2273",
+   "WFN2274"
+  ],
+  "counted": [
+   "WFN2272",
+   "WFN2273",
+   "WFN2274"
+  ],
+  "usd": 7325288.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "cais",
+  "label": "2023 $2,636,200 filed",
+  "rows": [
+   "WFN1135",
+   "WFN1206",
+   "WFN1622",
+   "WFN3066"
+  ],
+  "counted": [
+   "WFN1135",
+   "WFN1206",
+   "WFN1622",
+   "WFN3066"
+  ],
+  "usd": 2636200.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "cais",
+  "label": "2024 $2,612,540 filed",
+  "rows": [
+   "WFN1192",
+   "WFN1597",
+   "WFN3064",
+   "WFN3065",
+   "WFN3068",
+   "WFN657"
+  ],
+  "counted": [
+   "WFN657",
+   "WFN1192",
+   "WFN3064",
+   "WFN3065",
+   "WFN3068"
+  ],
+  "usd": 2612540.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "cais",
+  "label": "2025 $1,145,500 filed",
+  "rows": [
+   "WFN1264",
+   "WFN1362",
+   "WFN3127"
+  ],
+  "counted": [
+   "WFN1264",
+   "WFN1362",
+   "WFN3127"
+  ],
+  "usd": 1145500.0,
+  "mtype": "filed_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "cais",
+  "label": "2023 $9,185,729 filed on the payer's returns",
+  "rows": [
+   "WFN1802",
+   "WFN1803"
+  ],
+  "counted": [
+   "WFN1802",
+   "WFN1803"
+  ],
+  "usd": 9185729.0,
+  "mtype": "filed_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "cais",
+  "label": "2024 $1,866,559 filed on the payer's returns",
+  "rows": [
+   "WFN1786"
+  ],
+  "counted": [
+   "WFN1786"
+  ],
+  "usd": 1866559.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "schmidt_fund",
+  "to": "cais",
+  "label": "2024 $298,000 filed",
+  "rows": [
+   "WFN2845"
+  ],
+  "counted": [
+   "WFN2845"
+  ],
+  "usd": 298000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "cais",
+  "label": "2024 $190,000 filed",
+  "rows": [
+   "WFN3085"
+  ],
+  "counted": [
+   "WFN3085"
+  ],
+  "usd": 190000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "cais",
+  "label": "2025 $289,000 recommended",
+  "rows": [
+   "WFN2302"
+  ],
+  "counted": [
+   "WFN2302"
+  ],
+  "usd": 289000.0,
+  "mtype": "recommendation",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "cais",
+  "label": "2024 $276,710 regranted",
+  "rows": [
+   "WFN4794",
+   "WFN4795"
+  ],
+  "counted": [
+   "WFN4794",
+   "WFN4795"
+  ],
+  "usd": 276710.0,
+  "mtype": "regrant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "constellation",
+  "label": "2023 $3,000,000 awards",
+  "rows": [
+   "WFN3643"
+  ],
+  "counted": [
+   "WFN3643"
+  ],
+  "usd": 3000000.0,
+  "mtype": "award",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "coefficient",
+  "to": "constellation",
+  "label": "2024 $19.9M awards",
+  "rows": [
+   "WFN3655",
+   "WFN3656"
+  ],
+  "counted": [
+   "WFN3655",
+   "WFN3656"
+  ],
+  "usd": 19950000.0,
+  "mtype": "award",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "constellation",
+  "label": "2024 $10.0M filed",
+  "rows": [
+   "WFN339"
+  ],
+  "counted": [
+   "WFN339"
+  ],
+  "usd": 10000000.0,
+  "mtype": "filed_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "saferai",
+  "label": "2023 $539,800 paid",
+  "rows": [
+   "WFN2706",
+   "WFN2707",
+   "WFN2708"
+  ],
+  "counted": [
+   "WFN2706",
+   "WFN2707",
+   "WFN2708"
+  ],
+  "usd": 539800.0,
+  "mtype": "paid_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "saferai",
+  "label": "2024 $25,000 paid",
+  "rows": [
+   "WFN2709",
+   "WFN2710"
+  ],
+  "counted": [
+   "WFN2709",
+   "WFN2710"
+  ],
+  "usd": 25000.0,
+  "mtype": "paid_grant",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "saferai",
+  "label": "2025 $70,000 paid",
+  "rows": [
+   "WFN2711"
+  ],
+  "counted": [
+   "WFN2711"
+  ],
+  "usd": 70000.0,
+  "mtype": "paid_grant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "saferai",
+  "label": "2023 paid, amount not held as a number",
+  "rows": [
+   "WFN4803"
+  ],
+  "counted": [
+   "WFN4803"
+  ],
+  "usd": 0.0,
+  "mtype": "paid_grant",
+  "year": "2023"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "saferai",
+  "label": "2025 $100,025 regranted",
+  "rows": [
+   "WFN4797"
+  ],
+  "counted": [
+   "WFN4797"
+  ],
+  "usd": 100025.0,
+  "mtype": "regrant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "dafs",
+  "to": "cesia",
+  "label": "2024 pooled-fund, amount not held as a number",
+  "rows": [
+   "WFN5034"
+  ],
+  "counted": [
+   "WFN5034"
+  ],
+  "usd": 0.0,
+  "mtype": "pooled-fund",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "tallinn_sff",
+  "to": "cesia",
+  "label": "2024 $48,000 recommended",
+  "rows": [
+   "WFN2304"
+  ],
+  "counted": [
+   "WFN2304"
+  ],
+  "usd": 48000.0,
+  "mtype": "recommendation",
+  "year": "2024"
+ },
+ {
+  "kind": "money",
+  "from": "manifund",
+  "to": "cesia",
+  "label": "2025 $21,309 regranted",
+  "rows": [
+   "WFN4796"
+  ],
+  "counted": [
+   "WFN4796"
+  ],
+  "usd": 21309.0,
+  "mtype": "regrant",
+  "year": "2025"
+ },
+ {
+  "kind": "money",
+  "from": "aistof",
+  "to": "equistamp",
+  "label": "2025: $400,000 donation to EquiStamp's Manifund project; Manifund said it was structuring the grant as a SAFE with an $8m cap",
+  "rows": [
+   "WFN2729",
+   "WFN2871"
+  ],
+  "counted": [
+   "WFN2871"
+  ],
+  "usd": 400000.0,
+  "mtype": "transfer",
+  "year": "2025"
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "ukaisi",
+  "label": "4 people with roles at both: Paul Christiano, Matt Clifford, Saffron Huang, Nitarshan Rajkumar",
+  "rows": [
+   "WPE6457",
+   "WPE6458",
+   "WPE6459",
+   "WPE6460"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "caisi",
+  "label": "4 people with roles at both: Collin Burns, Bilva Chandra, Paul Christiano, Elizabeth Kelly",
+  "rows": [
+   "WPE1753",
+   "WPE1761",
+   "WPE1906",
+   "WPE1909",
+   "WPE1912",
+   "WPE1919",
+   "WPE1929",
+   "WPE1930",
+   "WPE1931",
+   "WPE1932",
+   "WPE1958",
+   "WPE6439",
+   "WPE6440",
+   "WPE8178"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "stanfordnlp",
+  "label": "4 people with roles at both: Esin Durmus, Steven Feng, Peter Hase, Azalia Mirhoseini",
+  "rows": [
+   "WPE1959",
+   "WPE1960",
+   "WPE6441",
+   "WPE6442",
+   "WPE8167",
+   "WPE8177"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "euaio",
+  "label": "2 people with roles at both: Kamile Lukosiute, Nitarshan Rajkumar",
+  "rows": [
+   "WPE6415",
+   "WPE6516",
+   "WPE8103"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "coefficient",
+  "to": "govai",
+  "label": "5 people with roles at both: Ajeya Cotra, Ryan Fugate, Luca Righetti, Bhuvana Sudarshan, Helen Toner",
+  "rows": [
+   "WPE1365",
+   "WPE1366",
+   "WPE1367",
+   "WPE199",
+   "WPE2577",
+   "WPE327",
+   "WPE329",
+   "WPE5435",
+   "WPE5542",
+   "WPE6431",
+   "WPE6432",
+   "WPE6433",
+   "WPE7819",
+   "WPE7837",
+   "WPE8168"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "govai",
+  "label": "3 people with roles at both: Anton Korinek, Kamile Lukosiute, Anne le Roux",
+  "rows": [
+   "WPE5524",
+   "WPE6451",
+   "WPE6465",
+   "WPE8563"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "coefficient",
+  "to": "redwood",
+  "label": "4 people with roles at both: Ajeya Cotra, Lukas Finnveden, Holden Karnofsky, Claire Zabel",
+  "rows": [
+   "WPE1370",
+   "WPE1619",
+   "WPE1622",
+   "WPE1625",
+   "WPE1628",
+   "WPE1631",
+   "WPE1634",
+   "WPE1636",
+   "WPE1637",
+   "WPE1642",
+   "WPE1645",
+   "WPE1649",
+   "WPE1650",
+   "WPE1677",
+   "WPE1680",
+   "WPE1683",
+   "WPE1686",
+   "WPE1689",
+   "WPE1692",
+   "WPE1695",
+   "WPE1698",
+   "WPE1700",
+   "WPE1702",
+   "WPE1704",
+   "WPE1708",
+   "WPE1711",
+   "WPE1713",
+   "WPE1737",
+   "WPE1738",
+   "WPE1739",
+   "WPE5160",
+   "WPE6427",
+   "WPE7586",
+   "WPE7587"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "redwood",
+  "label": "5 people with roles at both: Paul Christiano, Nathan Hu, Holden Karnofsky, Fabien Roger, Daniel Ziegler",
+  "rows": [
+   "WPE1673",
+   "WPE1674",
+   "WPE1686",
+   "WPE1700",
+   "WPE1702",
+   "WPE1704",
+   "WPE1713",
+   "WPE1746",
+   "WPE1748",
+   "WPE1759",
+   "WPE2321",
+   "WPE2322",
+   "WPE2323",
+   "WPE2325",
+   "WPE2326",
+   "WPE2328",
+   "WPE2329",
+   "WPE2331",
+   "WPE6446",
+   "WPE7953",
+   "WPE8122"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "coefficient",
+  "to": "arc",
+  "label": "1 person with roles at both: Holden Karnofsky",
+  "rows": [
+   "WPE1675",
+   "WPE1678",
+   "WPE1681",
+   "WPE1684",
+   "WPE1687",
+   "WPE1690",
+   "WPE1693",
+   "WPE1696",
+   "WPE1699",
+   "WPE1701",
+   "WPE1703",
+   "WPE1706",
+   "WPE1709"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "arc",
+  "label": "2 people with roles at both: Paul Christiano, Holden Karnofsky",
+  "rows": [
+   "WPE1018",
+   "WPE1021",
+   "WPE1684",
+   "WPE1699",
+   "WPE1701",
+   "WPE1703",
+   "WPE1744",
+   "WPE1745",
+   "WPE1747",
+   "WPE1749",
+   "WPE1752",
+   "WPE1754",
+   "WPE1758",
+   "WPE1760",
+   "WPE2317",
+   "WPE2318",
+   "WPE2319",
+   "WPE2578",
+   "WPE7649"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "palisade",
+  "label": "1 person with roles at both: Jeffrey Ladish",
+  "rows": [
+   "WPE1348",
+   "WPE184"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "rand",
+  "label": "2 people with roles at both: Bilva Chandra, Jason Matheny",
+  "rows": [
+   "WPE1000",
+   "WPE1001",
+   "WPE2274",
+   "WPE2275",
+   "WPE2276",
+   "WPE2279",
+   "WPE340",
+   "WPE4475",
+   "WPE5925",
+   "WPE637",
+   "WPE998"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "securebio",
+  "label": "1 person with roles at both: Anjali Gopal",
+  "rows": [
+   "WPE7622"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "cip",
+  "label": "5 people with roles at both: Logan Graham, Zoe Hitzig, Saffron Huang, Santi Ruiz, Ed Saperia (Edward Saperia)",
+  "rows": [
+   "WPE5602",
+   "WPE6452",
+   "WPE6453",
+   "WPE6454",
+   "WPE6455",
+   "WPE8557"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "averi",
+  "label": "2 people with roles at both: David Duvenaud, Jeff Wu",
+  "rows": [
+   "WPE1404",
+   "WPE1567",
+   "WPE1568"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "coefficient",
+  "to": "metr",
+  "label": "6 people with roles at both: Rebecca Baron, Ajeya Cotra, Jasmine Dhaliwal, Holden Karnofsky, Matt Putz, Luca Righetti",
+  "rows": [
+   "WPE1375",
+   "WPE1618",
+   "WPE1621",
+   "WPE1624",
+   "WPE1627",
+   "WPE1630",
+   "WPE1633",
+   "WPE1638",
+   "WPE1639",
+   "WPE1641",
+   "WPE1644",
+   "WPE1646",
+   "WPE1648",
+   "WPE1676",
+   "WPE1679",
+   "WPE1682",
+   "WPE1685",
+   "WPE1688",
+   "WPE1691",
+   "WPE1694",
+   "WPE1697",
+   "WPE1705",
+   "WPE1707",
+   "WPE1710",
+   "WPE1722",
+   "WPE1723",
+   "WPE1742",
+   "WPE1743",
+   "WPE1763",
+   "WPE1764",
+   "WPE1766",
+   "WPE218",
+   "WPE223",
+   "WPE224",
+   "WPE225",
+   "WPE240",
+   "WPE5020",
+   "WPE7899",
+   "WPE7909"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "metr",
+  "label": "5 people with roles at both: Paul Christiano, Quentin Feuillade–Montixi, Josh Jacobson, Holden Karnofsky, Daniel Ziegler",
+  "rows": [
+   "WPE1288",
+   "WPE1375",
+   "WPE1672",
+   "WPE1685",
+   "WPE1705",
+   "WPE1750",
+   "WPE1751",
+   "WPE191",
+   "WPE207",
+   "WPE2327",
+   "WPE6461",
+   "WPE7582",
+   "WPE8121"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "farai",
+  "label": "9 people with roles at both: Scott Emmons, Josh Jacobson, Jason Koeller, Tomasz Korbak, Cameron McKinnon, Ethan Perez, Nitarshan Rajkumar, Chan Jun Shern, Alex Tamkin",
+  "rows": [
+   "WPE3146",
+   "WPE579",
+   "WPE6144",
+   "WPE6147",
+   "WPE6151",
+   "WPE6447",
+   "WPE6448",
+   "WPE6449",
+   "WPE7589",
+   "WPE7716",
+   "WPE7757",
+   "WPE7784"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "coefficient",
+  "to": "farai",
+  "label": "1 person with roles at both: Jacob Steinhardt",
+  "rows": [
+   "WPE6149",
+   "WPE7588"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "openmined",
+  "label": "4 people with roles at both: Logan Graham, Grace Han, Sandeep Mandala, Francesco Mosconi",
+  "rows": [
+   "WPE8756",
+   "WPE8757",
+   "WPE8758",
+   "WPE8759"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "coefficient",
+  "to": "epoch",
+  "label": "4 people with roles at both: Tom Adamczewski, Ajeya Cotra, Tom Davidson, Isabel Juniewicz",
+  "rows": [
+   "WPE1617",
+   "WPE1620",
+   "WPE1623",
+   "WPE1626",
+   "WPE1629",
+   "WPE1632",
+   "WPE1635",
+   "WPE1640",
+   "WPE1643",
+   "WPE1647",
+   "WPE1772",
+   "WPE1773",
+   "WPE1774",
+   "WPE1775",
+   "WPE6429",
+   "WPE6430",
+   "WPE7585"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "epoch",
+  "label": "1 person with roles at both: Daniela Amodei",
+  "rows": [
+   "WPE6450"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "coefficient",
+  "to": "apollo",
+  "label": "1 person with roles at both: Jake Mendel",
+  "rows": [
+   "WPE1718",
+   "WPE1719",
+   "WPE1720",
+   "WPE1721",
+   "WPE220",
+   "WPE221"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "apollo",
+  "label": "2 people with roles at both: David Duvenaud, Nevan Wichers",
+  "rows": [
+   "WPE6456",
+   "WPE6463"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "coefficient",
+  "to": "transluce",
+  "label": "1 person with roles at both: Jacob Steinhardt",
+  "rows": [
+   "WPE1714",
+   "WPE1715",
+   "WPE1716",
+   "WPE6428",
+   "WPE931"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "transluce",
+  "label": "1 person with roles at both: Belinda Z. Li",
+  "rows": [
+   "WPE8153"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "coefficient",
+  "to": "cais",
+  "label": "1 person with roles at both: Nick Beckstead",
+  "rows": [
+   "WPE1339"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "cais",
+  "label": "2 people with roles at both: Rune Kvist, Chan Jun Shern",
+  "rows": [
+   "WPE1961",
+   "WPE1962",
+   "WPE6462"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "saferai",
+  "label": "1 person with roles at both: Fabien Roger",
+  "rows": [
+   "WPE1509"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "cesia",
+  "label": "1 person with roles at both: Fabien Roger",
+  "rows": [
+   "WPE6464"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "scale",
+  "label": "1 person with roles at both: Christopher Kirchhoff",
+  "rows": [
+   "WPE6443"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "huggingface",
+  "label": "1 person with roles at both: Aymeric Roucher",
+  "rows": [
+   "WPE8625",
+   "WPE8751"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "grayswan",
+  "label": "1 person with roles at both: Rowan Wang",
+  "rows": [
+   "WPE6444"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "lmarena",
+  "label": "1 person with roles at both: Lisa Dunlap",
+  "rows": [
+   "WPE8775"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "mlcommons",
+  "label": "4 people with roles at both: Rohan Anil, Juhan Bae, Quentin Feuillade–Montixi, Michael J. Hsu",
+  "rows": [
+   "WPE1833",
+   "WPE7005",
+   "WPE7050",
+   "WPE7053",
+   "WPE8752"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "haizelabs",
+  "label": "1 person with roles at both: Laurens van der Maaten",
+  "rows": [
+   "WPE6445"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "princetonhal",
+  "label": "2 people with roles at both: Shayne Longpre, Hailey Schoelkopf",
+  "rows": [
+   "WPE6273",
+   "WPE6292"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "meridianlabs",
+  "label": "1 person with roles at both: Kai Fronsdal",
+  "rows": [
+   "WPE2163"
+  ]
+ },
+ {
+  "kind": "people",
+  "from": "anthropic",
+  "to": "aiuc",
+  "label": "1 person with roles at both: Rune Kvist",
+  "rows": [
+   "WPE1802"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "ukaisi",
+  "to": "irregular",
+  "label": "public contract (2 rows) via DSIT, UK AISI's parent department",
+  "rows": [
+   "WGV092",
+   "WGV093"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "lne",
+  "label": "EU Lot 2, Lot 6 contract",
+  "rows": [
+   "WGV061",
+   "WGV682",
+   "WGV693"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "ukaisi",
+  "to": "redwood",
+  "label": "named funder or supporter",
+  "rows": [
+   "WGV1143"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "technopolis",
+  "label": "EU Lot 5 contract",
+  "rows": [
+   "WGV067",
+   "WGV203",
+   "WGV689"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "wik",
+  "label": "EU Lot 5 contract",
+  "rows": [
+   "WGV068",
+   "WGV690"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "tno",
+  "label": "EU Lot 5 contract",
+  "rows": [
+   "WGV069",
+   "WGV691"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "caisi",
+  "to": "securebio",
+  "label": "public contract via NIST / Department of Commerce",
+  "rows": [
+   "WGV164"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "securebio",
+  "label": "EU Lot 1 contract",
+  "rows": [
+   "WGV678"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "ukaisi",
+  "to": "cip",
+  "label": "advises it, agreement via DSIT's Frontier AI Taskforce, UK AISI's predecessor",
+  "rows": [
+   "WGV822"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "ukaisi",
+  "to": "faculty",
+  "label": "public contract (3 rows) via BEIS, DSIT contact; DSIT's Frontier AI Taskforce, UK AISI's predecessor; DSIT, UK AISI's parent department",
+  "rows": [
+   "WGV731",
+   "WGV740",
+   "WGV741"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "metr",
+  "label": "EU Lot 3 contract",
+  "rows": [
+   "WGV275",
+   "WGV684"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "farai",
+  "label": "EU Lot 1 contract",
+  "rows": [
+   "WGV677"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "caisi",
+  "to": "openmined",
+  "label": "agreement; CRADA to enable secure AI evaluations (March 27, 2026)",
+  "rows": [
+   "WGV144"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "epoch",
+  "label": "EU Lot 3 contract",
+  "rows": [
+   "WGV064",
+   "WGV291",
+   "WGV685"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "transluce",
+  "label": "EU Lot 4 contract",
+  "rows": [
+   "WGV065",
+   "WGV687"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "ukaisi",
+  "to": "cais",
+  "label": "advises it, agreement via DSIT's Frontier AI Taskforce, UK AISI's predecessor",
+  "rows": [
+   "WGV857"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "saferai",
+  "label": "EU Lot 1 contract",
+  "rows": [
+   "WGV058",
+   "WGV679"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "cesia",
+  "label": "EU Lot 4 contract",
+  "rows": [
+   "WGV066",
+   "WGV688"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "equistamp",
+  "label": "EU Lot 3, Lot 4 contract",
+  "rows": [
+   "WGV062",
+   "WGV202",
+   "WGV299",
+   "WGV683",
+   "WGV686",
+   "WGV764"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "ukaisi",
+  "to": "scale",
+  "label": "public contract via DSIT, UK AISI's parent department",
+  "rows": [
+   "WGV094"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "ukaisi",
+  "to": "grayswan",
+  "label": "named funder or supporter",
+  "rows": [
+   "WGV1145"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "ukaisi",
+  "to": "accenture",
+  "label": "public contract (2 rows) via DSIT, UK AISI's parent department",
+  "rows": [
+   "WGV1141",
+   "WGV1142"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "ukaisi",
+  "to": "deloitte",
+  "label": "public contract via DESNZ & DSIT Group Commercial, tender run by AISI",
+  "rows": [
+   "WGV749"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "caisi",
+  "to": "deloitte",
+  "label": "agreement via NIST / Department of Commerce",
+  "rows": [
+   "WGV750"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "wavestone",
+  "label": "EU Lot 2 contract",
+  "rows": [
+   "WGV060",
+   "WGV681"
+  ]
+ },
+ {
+  "kind": "government",
+  "from": "euaio",
+  "to": "capgemini",
+  "label": "EU Lot 2 contract",
+  "rows": [
+   "WGV059",
+   "WGV680"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "sequoia",
+  "to": "irregular",
+  "label": "investor here and in Anthropic (7 rows on this organization's side, 3 on Anthropic's); co-led, with Redpoint, Irregular's $80M seed and Series A (2025); Calcalist reports Sequoia put $30M into the first of the two rounds",
+  "rows": [
+   "WEQ207",
+   "WEQ208",
+   "WEQ291",
+   "WEQ292",
+   "WEQ293",
+   "WEQ294",
+   "WEQ295",
+   "WEQ325",
+   "WEQ687",
+   "WEQ701"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:redpoint ventures",
+  "to": "irregular",
+  "label": "investor here and in Anthropic (5 rows on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ209",
+   "WEQ231",
+   "WEQ291",
+   "WEQ292",
+   "WEQ293",
+   "WEQ294"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "ukaisi",
+  "label": "named funder or supporter, pre-deployment testing, external evaluation, red-teaming (7 rows)",
+  "rows": [
+   "WGV594",
+   "WLB0030",
+   "WLB0070",
+   "WLB0381",
+   "WLB0386",
+   "WLB0806",
+   "WLB2570"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "irregular",
+  "label": "external evaluation, evaluation partnership, client; Claude Opus 4 and Claude Sonnet 4 (3 rows)",
+  "rows": [
+   "WLB0032",
+   "WLB0095",
+   "WLB0191"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "irregular",
+  "label": "external evaluation, commissioned work, client, payment for services; a press report's headline (Forbes España); no amount, paying entity or terms stated for OpenAI (11 rows)",
+  "rows": [
+   "WLB0209",
+   "WLB0261",
+   "WLB0270",
+   "WLB0271",
+   "WLB0273",
+   "WLB0363",
+   "WLB0367",
+   "WLB0370",
+   "WLB0376",
+   "WLB1951",
+   "WLB2473"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "ukaisi",
+  "label": "funding, named funder or supporter, pre-deployment testing, external evaluation (6 rows)",
+  "rows": [
+   "WGV096",
+   "WGV097",
+   "WLB0371",
+   "WLB0375",
+   "WLB0542",
+   "WLB2580"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "ukaisi",
+  "label": "external evaluation, evaluation partnership, model access agreement (2 rows)",
+  "rows": [
+   "WLB1996",
+   "WLB2006"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "irregular",
+  "label": "client",
+  "rows": [
+   "WLB2035"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "irregular",
+  "label": "pre-deployment testing, external evaluation, benchmark used by the lab, commissioned work, model access (3 rows)",
+  "rows": [
+   "WLB2058",
+   "WLB2201",
+   "WLB2478"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "nvidia",
+  "to": "irregular",
+  "label": "partner, uses the lab's technology",
+  "rows": [
+   "WLB2152"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "irregular",
+  "label": "benchmark used by the lab, client (2 rows)",
+  "rows": [
+   "WLB2251",
+   "WLB2252"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "halcyon",
+  "to": "ukaisi",
+  "label": "named as supporter, grantee or portfolio company; no amount (2 rows)",
+  "rows": [
+   "WGV018",
+   "WGV586"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "saif",
+  "to": "ukaisi",
+  "label": "named as supporter, grantee or portfolio company; no amount (2 rows)",
+  "rows": [
+   "WGV019",
+   "WGV588"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "schmidt",
+  "to": "ukaisi",
+  "label": "named as supporter, grantee or portfolio company; no amount (2 rows)",
+  "rows": [
+   "WGV020",
+   "WGV587"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "amazon",
+  "to": "ukaisi",
+  "label": "named funder or supporter",
+  "rows": [
+   "WGV097"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "microsoft",
+  "to": "ukaisi",
+  "label": "named funder or supporter",
+  "rows": [
+   "WGV097"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "caisi",
+  "label": "pre-deployment testing, external evaluation, agreement (4 rows)",
+  "rows": [
+   "WLB0043",
+   "WLB0383",
+   "WLB0385",
+   "WLB2214"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "caisi",
+  "label": "pre-deployment testing, external evaluation, model access, agreement (5 rows)",
+  "rows": [
+   "WLB0369",
+   "WLB0451",
+   "WLB0543",
+   "WLB2215",
+   "WLB2579"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "caisi",
+  "label": "agreement",
+  "rows": [
+   "WLB2216"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "microsoft",
+  "to": "caisi",
+  "label": "agreement",
+  "rows": [
+   "WLB2217"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "xai",
+  "to": "caisi",
+  "label": "agreement",
+  "rows": [
+   "WLB2218"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "stanfordnlp",
+  "label": "API credits, named funder or supporter, external evaluation (4 rows)",
+  "rows": [
+   "WFN6229",
+   "WFN693",
+   "WLB0018",
+   "WLB2407"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "microsoft",
+  "to": "stanfordnlp",
+  "label": "API credits, compute, named funder or supporter (3 rows)",
+  "rows": [
+   "WFN6228",
+   "WFN693",
+   "WLB0019"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "stanfordnlp",
+  "label": "compute, named funder or supporter, research collaboration (5 rows)",
+  "rows": [
+   "WFN6226",
+   "WFN693",
+   "WFN694",
+   "WLB0020",
+   "WLB2559"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "nvidia",
+  "to": "stanfordnlp",
+  "label": "compute; for one Stanford NLP researcher's projects; no legal awardee stated",
+  "rows": [
+   "WFN4206"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "stanfordnlp",
+  "label": "named funder or supporter (3 rows)",
+  "rows": [
+   "WFN6225",
+   "WFN6227",
+   "WFN6229"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "amazon",
+  "to": "stanfordnlp",
+  "label": "named funder or supporter",
+  "rows": [
+   "WFN6227"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "stanfordnlp",
+  "label": "API credits, model access, partner (4 rows)",
+  "rows": [
+   "WLB0017",
+   "WLB0075",
+   "WLB2573",
+   "WLB2601"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "govai",
+  "label": "expert engagement",
+  "rows": [
+   "WLB1663"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "lne",
+  "label": "partner or client",
+  "rows": [
+   "WLB1706"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "macroscopic",
+  "to": "redwood",
+  "label": "grantee; no amount",
+  "rows": [
+   "WFN2702"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "redwood",
+  "label": "model access, research collaboration, advises the lab; alignment-faking project: employee-level model access (5 rows)",
+  "rows": [
+   "WLB0058",
+   "WLB0188",
+   "WLB0189",
+   "WLB0850",
+   "WLB0863"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "redwood",
+  "label": "advises the lab (2 rows)",
+  "rows": [
+   "WLB0190",
+   "WLB0281"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "redwood",
+  "label": "external evaluation, datasets and staff access (2 rows)",
+  "rows": [
+   "WLB0379",
+   "WLB0855"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "wik",
+  "label": "commissioned work (2 rows)",
+  "rows": [
+   "WLB2336",
+   "WLB2337"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "wik",
+  "label": "commissioned work",
+  "rows": [
+   "WLB2586"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "arc",
+  "label": "external evaluation",
+  "rows": [
+   "WLB0192"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "arc",
+  "label": "pre-deployment testing, red-teaming, model access",
+  "rows": [
+   "WLB0803"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "palisade",
+  "label": "research collaboration",
+  "rows": [
+   "WLB2414"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "palisade",
+  "label": "datasets and staff access",
+  "rows": [
+   "WLB2569"
+  ]
+ },
+ {
+  "kind": "tie K3",
+  "from": "audacious",
+  "to": "rand",
+  "label": "named as funder; no award or amount stated",
+  "rows": [
+   "WFN4822"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "rand",
+  "label": "named funder or supporter, commissioned work, client (6 rows)",
+  "rows": [
+   "WFN4764",
+   "WFN4765",
+   "WFN4766",
+   "WLB2332",
+   "WLB2333",
+   "WLB2334"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "rand",
+  "label": "expert engagement (2 rows)",
+  "rows": [
+   "WLB1538",
+   "WLB1658"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "xai",
+  "to": "rand",
+  "label": "expert engagement",
+  "rows": [
+   "WLB2104"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "securebio",
+  "label": "funding, pre-deployment testing, external evaluation, benchmark used by the lab, model access (7 rows)",
+  "rows": [
+   "WFN4212",
+   "WFN4213",
+   "WLB0368",
+   "WLB0373",
+   "WLB1945",
+   "WLB2417",
+   "WPO0087"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "securebio",
+  "label": "evaluations built together, external review; February 2026 Risk Report: chemical and biological sections (6 rows)",
+  "rows": [
+   "WLB0046",
+   "WLB0050",
+   "WLB0054",
+   "WLB0067",
+   "WLB0388",
+   "WLB0395"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "xai",
+  "to": "securebio",
+  "label": "evaluations built together, expert engagement",
+  "rows": [
+   "WLB0408"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "securebio",
+  "label": "benchmark used by the lab, expert engagement, worked with (3 rows)",
+  "rows": [
+   "WLB2059",
+   "WLB2420",
+   "WLB2483"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "cip",
+  "label": "named funder or supporter, partner (2 rows)",
+  "rows": [
+   "WFN2989",
+   "WLB0571"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "cip",
+  "label": "evaluations being built together, evaluation partnership, partner, research collaboration, joint pilot (6 rows)",
+  "rows": [
+   "WLB0570",
+   "WLB1857",
+   "WLB1858",
+   "WLB1859",
+   "WLB1860",
+   "WLB1863"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "cip",
+  "label": "partner, advises the lab (2 rows)",
+  "rows": [
+   "WLB1864",
+   "WLB1865"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "microsoft",
+  "to": "cip",
+  "label": "partner; Samiksha in India, with Karya and Microsoft Research",
+  "rows": [
+   "WLB1869"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "cip",
+  "label": "partner",
+  "rows": [
+   "WLB1878"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:metaplanet",
+  "to": "faculty",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ448",
+   "WEQ793"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "faculty",
+  "label": "red-teaming, partner (2 rows)",
+  "rows": [
+   "WLB0360",
+   "WLB0434"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "faculty",
+  "label": "external evaluation, evaluations built together, evaluation partnership (8 rows)",
+  "rows": [
+   "WLB0387",
+   "WLB0710",
+   "WLB0717",
+   "WLB0718",
+   "WLB0786",
+   "WLB0787",
+   "WLB0788",
+   "WLB0789"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "faculty",
+  "label": "evaluations built together, expert engagement (2 rows)",
+  "rows": [
+   "WLB2062",
+   "WLB2482"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "averi",
+  "label": "API credits",
+  "rows": [
+   "WLB0193"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "amazon",
+  "to": "averi",
+  "label": "API credits (2 rows)",
+  "rows": [
+   "WLB0194",
+   "WLB0347"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "averi",
+  "label": "API credits, joint pilot (3 rows)",
+  "rows": [
+   "WLB0195",
+   "WLB0254",
+   "WLB0348"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "microsoft",
+  "to": "averi",
+  "label": "API credits (2 rows)",
+  "rows": [
+   "WLB0196",
+   "WLB0349"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "averi",
+  "label": "API credits (2 rows)",
+  "rows": [
+   "WLB0197",
+   "WLB0350"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "thinking_machines",
+  "to": "averi",
+  "label": "API credits",
+  "rows": [
+   "WLB0351"
+  ]
+ },
+ {
+  "kind": "tie K4",
+  "from": "longview",
+  "to": "metr",
+  "label": "named as grantee or supported organization by this regrantor; no amount",
+  "rows": [
+   "WFN2619"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "schmidt",
+  "to": "metr",
+  "label": "named funder or supporter; no amount",
+  "rows": [
+   "WFN2625"
+  ]
+ },
+ {
+  "kind": "tie K3",
+  "from": "audacious",
+  "to": "metr",
+  "label": "named as funder; no award or amount stated",
+  "rows": [
+   "WFN4805"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "metr",
+  "label": "tokens, pre-deployment testing, external evaluation, red-teaming, external review, commissioned work, model access, partner, datasets and staff access; Anthropic Insights pilot, formerly Clio (16 rows)",
+  "rows": [
+   "WLB0028",
+   "WLB0029",
+   "WLB0048",
+   "WLB0057",
+   "WLB0060",
+   "WLB0062",
+   "WLB0074",
+   "WLB1937",
+   "WLB2609",
+   "WLB2614",
+   "WLB2615",
+   "WLB2616",
+   "WLB2617",
+   "WLB2618",
+   "WLB2619",
+   "WLB2621"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "metr",
+  "label": "API credits, tokens, pre-deployment testing, external evaluation, external review, model access, research collaboration, joint pilot, datasets and staff access (20 rows)",
+  "rows": [
+   "WLB0207",
+   "WLB0208",
+   "WLB0256",
+   "WLB0258",
+   "WLB0266",
+   "WLB0296",
+   "WLB0298",
+   "WLB0378",
+   "WLB0490",
+   "WLB2103",
+   "WLB2605",
+   "WLB2607",
+   "WLB2608",
+   "WLB2610",
+   "WLB2611",
+   "WLB2612",
+   "WLB2613",
+   "WLB2620",
+   "WLB2622",
+   "WPO0008"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "amazon",
+  "to": "metr",
+  "label": "tokens, external review, model access, joint pilot (2 rows)",
+  "rows": [
+   "WLB0215",
+   "WLB0296"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "metr",
+  "label": "tokens, model access, joint pilot",
+  "rows": [
+   "WLB0296"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "metr",
+  "label": "tokens, model access, joint pilot (2 rows)",
+  "rows": [
+   "WLB0296",
+   "WLB0489"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "xai",
+  "to": "metr",
+  "label": "tokens, model access (2 rows)",
+  "rows": [
+   "WLB0298",
+   "WLB2103"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "metr",
+  "label": "model access, joint pilot",
+  "rows": [
+   "WLB0488"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "fmf_aisf",
+  "to": "farai",
+  "label": "named funder or supporter; no amount",
+  "rows": [
+   "WFN2605"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "farai",
+  "label": "API credits, external evaluation, red-teaming; 80 hours over 1 week against the OpenAI API (4 rows)",
+  "rows": [
+   "WFN4196",
+   "WLB0211",
+   "WLB0366",
+   "WLB2400"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "farai",
+  "label": "research collaboration",
+  "rows": [
+   "WLB2402"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "farai",
+  "label": "model access",
+  "rows": [
+   "WLB2562"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "openmined",
+  "label": "funding, partner (2 rows)",
+  "rows": [
+   "WFN2911",
+   "WLB2021"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "microsoft",
+  "to": "openmined",
+  "label": "funding, partner (2 rows)",
+  "rows": [
+   "WFN2912",
+   "WLB1851"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "openmined",
+  "label": "funding, partner (2 rows)",
+  "rows": [
+   "WFN2913",
+   "WLB1852"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "openmined",
+  "label": "model access, joint pilot; GPT-2 proxy model; 5-row CAMEL-bio sample (3 rows)",
+  "rows": [
+   "WLB1844",
+   "WLB1845",
+   "WLB1846"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "openmined",
+  "label": "client, joint pilot; Gemini 2.5 Flash Lite; private AILuminate benchmark corpus (3 rows)",
+  "rows": [
+   "WLB1848",
+   "WLB1849",
+   "WLB1850"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "schmidt",
+  "to": "epoch",
+  "label": "named funder or supporter; no amount",
+  "rows": [
+   "WFN298"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "epoch",
+  "label": "funding, evaluations built together, commissioned work; FrontierMath: 300 questions; 50-question holdout (4 rows)",
+  "rows": [
+   "WFN786",
+   "WLB0302",
+   "WLB0303",
+   "WLB2349"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "epoch",
+  "label": "external evaluation, commissioned work, research collaboration (2 rows)",
+  "rows": [
+   "WLB0303",
+   "WLB0835"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "xai",
+  "to": "epoch",
+  "label": "external evaluation, commissioned work (2 rows)",
+  "rows": [
+   "WLB0303",
+   "WLB0836"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "epoch",
+  "label": "pre-deployment testing, joint pilot (2 rows)",
+  "rows": [
+   "WLB0393",
+   "WLB2565"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "rethink",
+  "to": "epoch",
+  "label": "fiscal sponsorship; no amount (3 rows)",
+  "rows": [
+   "WRL0002",
+   "WRL0003",
+   "WRL0034"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "amazon",
+  "to": "nemesys",
+  "label": "external evaluation, external review (2 rows)",
+  "rows": [
+   "WLB0214",
+   "WLB0287"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "macroscopic",
+  "to": "apollo",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ296",
+   "WEQ438"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "apollo",
+  "label": "external evaluation, red-teaming, commissioned work (2 rows)",
+  "rows": [
+   "WLB0066",
+   "WLB0384"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "apollo",
+  "label": "API credits, pre-deployment testing, external evaluation, red-teaming, evaluation partnership, model access, partner (18 rows)",
+  "rows": [
+   "WLB0204",
+   "WLB0205",
+   "WLB0210",
+   "WLB0257",
+   "WLB0259",
+   "WLB0262",
+   "WLB0264",
+   "WLB0267",
+   "WLB0272",
+   "WLB0299",
+   "WLB0300",
+   "WLB0355",
+   "WLB0357",
+   "WLB0362",
+   "WLB0365",
+   "WLB0372",
+   "WLB0374",
+   "WLB2585"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "apollo",
+  "label": "external evaluation, evaluation partnership",
+  "rows": [
+   "WLB2007"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "apollo",
+  "label": "external evaluation",
+  "rows": [
+   "WLB2477"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "rethink",
+  "to": "apollo",
+  "label": "fiscal sponsorship, administrative support; no amount (5 rows)",
+  "rows": [
+   "WRL0001",
+   "WRL0004",
+   "WRL0005",
+   "WRL0032",
+   "WRL0033"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "saif",
+  "to": "apollo",
+  "label": "investment, portfolio company; no amount (3 rows)",
+  "rows": [
+   "WEQ202",
+   "WEQ203",
+   "WEQ204"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "transluce",
+  "label": "external evaluation, model access",
+  "rows": [
+   "WLB0198"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "transluce",
+  "label": "pre-deployment testing, external evaluation, model access (3 rows)",
+  "rows": [
+   "WLB0199",
+   "WLB0212",
+   "WLB0306"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "transluce",
+  "label": "external evaluation, model access",
+  "rows": [
+   "WLB0200"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "cais",
+  "label": "funding; 333,333 on the 2023 and 2024 Form 990 Schedule I (3 rows)",
+  "rows": [
+   "WFN3088",
+   "WFN3089",
+   "WFN3446"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "cais",
+  "label": "research collaboration",
+  "rows": [
+   "WLB0818"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "saferai",
+  "label": "research collaboration",
+  "rows": [
+   "WLB0309"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "manifund",
+  "to": "equistamp",
+  "label": "fiscal sponsorship; funds donated to Manifund will be invested through a SAFE; no amount",
+  "rows": [
+   "WFN2730"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:accel",
+  "to": "scale",
+  "label": "investor here and in Anthropic (2 rows on this organization's side, 3 on Anthropic's)",
+  "rows": [
+   "WEQ185",
+   "WEQ186",
+   "WEQ304",
+   "WEQ329",
+   "WEQ662"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:dragoneer",
+  "to": "scale",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 2 on Anthropic's)",
+  "rows": [
+   "WEQ303",
+   "WEQ658",
+   "WEQ699"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:coatue",
+  "to": "scale",
+  "label": "investor here and in Anthropic (2 rows on this organization's side, 3 on Anthropic's)",
+  "rows": [
+   "WEQ303",
+   "WEQ304",
+   "WEQ328",
+   "WEQ639",
+   "WEQ703"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:founders fund",
+  "to": "scale",
+  "label": "investor here and in Anthropic (2 rows on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ303",
+   "WEQ304",
+   "WEQ659"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:index ventures",
+  "to": "scale",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ304",
+   "WEQ352"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:spark capital",
+  "to": "scale",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 2 on Anthropic's)",
+  "rows": [
+   "WEQ304",
+   "WEQ330",
+   "WEQ574"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:nvidia",
+  "to": "scale",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ304",
+   "WEQ693"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:greenoaks",
+  "to": "scale",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 2 on Anthropic's)",
+  "rows": [
+   "WEQ304",
+   "WEQ675",
+   "WEQ700"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:cisco investments",
+  "to": "scale",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 2 on Anthropic's)",
+  "rows": [
+   "WEQ304",
+   "WEQ339",
+   "WEQ612"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:servicenow ventures",
+  "to": "scale",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ304",
+   "WEQ370"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:wcm investment management",
+  "to": "scale",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ304",
+   "WEQ652"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:amazon",
+  "to": "scale",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 2 on Anthropic's)",
+  "rows": [
+   "WEQ257",
+   "WEQ304",
+   "WEQ729"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:qualcomm ventures",
+  "to": "scale",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ304",
+   "WEQ373"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "scale",
+  "label": "research collaboration",
+  "rows": [
+   "WLB0002"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "xai",
+  "to": "scale",
+  "label": "external evaluation, evaluation partnership",
+  "rows": [
+   "WLB0295"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "scale",
+  "label": "external evaluation, evaluations built together, benchmark used by the lab, business partnership, investment; 2025 CNBC report: $14.3 billion investment; 49% stake (11 rows)",
+  "rows": [
+   "WEQ1059",
+   "WEQ1060",
+   "WEQ259",
+   "WEQ288",
+   "WEQ312",
+   "WEQ313",
+   "WEQ314",
+   "WLB2055",
+   "WLB2056",
+   "WLB2057",
+   "WLB2479"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "nvidia",
+  "to": "scale",
+  "label": "client, investment, uses the lab's technology (3 rows)",
+  "rows": [
+   "WEQ1250",
+   "WLB2151",
+   "WLB2302"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "scale",
+  "label": "red-teaming, evaluations built together, partner, research collaboration, client, payment for services; a press report attributed to unnamed sources (Reuters, 13 June 2025): no amount, period or paying entity stated (5 rows)",
+  "rows": [
+   "WLB2303",
+   "WLB2476",
+   "WLB2576",
+   "WLB2577",
+   "WLB2582"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "scale",
+  "label": "client, business partnership, payment for services; a press report attributed to unnamed sources (Reuters, 13 June 2025): about $150 million in 2024; no contract or paying entity stated (3 rows)",
+  "rows": [
+   "WLB2305",
+   "WLB2474",
+   "WLB2475"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "sequoia",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 3 on Anthropic's); a major participant in Hugging Face's $100M Series C (2022), led by Lux Capital; no Sequoia amount stated",
+  "rows": [
+   "WEQ300",
+   "WEQ325",
+   "WEQ687",
+   "WEQ701"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:salesforce ventures",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic (4 rows on this organization's side, 4 on Anthropic's)",
+  "rows": [
+   "WEQ192",
+   "WEQ193",
+   "WEQ216",
+   "WEQ217",
+   "WEQ301",
+   "WEQ326",
+   "WEQ576",
+   "WEQ618"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:addition",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic (2 rows on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ299",
+   "WEQ300",
+   "WEQ663"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:a capital",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic (2 rows on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ299",
+   "WEQ300",
+   "WEQ376"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:coatue",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 3 on Anthropic's)",
+  "rows": [
+   "WEQ300",
+   "WEQ328",
+   "WEQ639",
+   "WEQ703"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:sv angel",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ300",
+   "WEQ375"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:google",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 11 on Anthropic's)",
+  "rows": [
+   "WEQ302",
+   "WEQ570",
+   "WEQ571",
+   "WEQ575",
+   "WEQ586",
+   "WEQ587",
+   "WEQ591",
+   "WEQ606",
+   "WEQ607",
+   "WEQ620",
+   "WEQ621",
+   "WEQ622"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:amazon",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 2 on Anthropic's)",
+  "rows": [
+   "WEQ257",
+   "WEQ302",
+   "WEQ729"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:nvidia",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ302",
+   "WEQ693"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:sound ventures",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ302",
+   "WEQ577"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:qualcomm ventures",
+  "to": "huggingface",
+  "label": "investor here and in Anthropic",
+  "rows": [
+   "WEQ373"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "huggingface",
+  "label": "API credits, client, uses the lab's technology (3 rows)",
+  "rows": [
+   "WLB1560",
+   "WLB2566",
+   "WLB2583"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "huggingface",
+  "label": "partner, investment (2 rows)",
+  "rows": [
+   "WEQ289",
+   "WLB2014"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "nvidia",
+  "to": "huggingface",
+  "label": "business partnership, investment, uses the lab's technology, acquisition agreement (4 rows)",
+  "rows": [
+   "WEQ248",
+   "WEQ289",
+   "WLB2150",
+   "WLB2203"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "huggingface",
+  "label": "partner, research collaboration (2 rows)",
+  "rows": [
+   "WLB2202",
+   "WLB2560"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "huggingface",
+  "label": "client, business partnership (2 rows)",
+  "rows": [
+   "WLB2226",
+   "WLB2581"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "huggingface",
+  "label": "research collaboration",
+  "rows": [
+   "WLB2563"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "amazon",
+  "to": "huggingface",
+  "label": "investment (2 rows)",
+  "rows": [
+   "WEQ289",
+   "WEQ290"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "macroscopic",
+  "to": "grayswan",
+  "label": "investor here and in Anthropic",
+  "rows": [
+   "WEQ438"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "macroscopic",
+  "to": "grayswan",
+  "label": "portfolio company; no amount",
+  "rows": [
+   "WFN2430"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "grayswan",
+  "label": "named funder or supporter, external evaluation, red-teaming, model access (4 rows)",
+  "rows": [
+   "WLB0359",
+   "WLB0377",
+   "WLB0534",
+   "WLB1944"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "grayswan",
+  "label": "red-teaming (2 rows)",
+  "rows": [
+   "WLB0420",
+   "WLB0805"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "grayswan",
+  "label": "named funder or supporter, red-teaming, evaluation partnership (2 rows)",
+  "rows": [
+   "WLB0433",
+   "WLB0534"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "grayswan",
+  "label": "named funder or supporter, pre-deployment testing, red-teaming (3 rows)",
+  "rows": [
+   "WLB2063",
+   "WLB2480",
+   "WLB2567"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "xai",
+  "to": "grayswan",
+  "label": "client",
+  "rows": [
+   "WLB2200"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "amazon",
+  "to": "grayswan",
+  "label": "named funder or supporter",
+  "rows": [
+   "WLB2568"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:lightspeed venture partners",
+  "to": "lmarena",
+  "label": "investor here and in Anthropic (4 rows on this organization's side, 5 on Anthropic's)",
+  "rows": [
+   "WEQ188",
+   "WEQ189",
+   "WEQ220",
+   "WEQ306",
+   "WEQ307",
+   "WEQ327",
+   "WEQ610",
+   "WEQ681",
+   "WEQ718"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:kleiner perkins",
+  "to": "lmarena",
+  "label": "investor here and in Anthropic (2 rows on this organization's side, 1 on Anthropic's)",
+  "rows": [
+   "WEQ242",
+   "WEQ306",
+   "WEQ307"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "lmarena",
+  "label": "API credits, named funder or supporter, pre-deployment testing, research collaboration (7 rows)",
+  "rows": [
+   "WFN4100",
+   "WFN4101",
+   "WLB2257",
+   "WLB2464",
+   "WLB2465",
+   "WLB2467",
+   "WLB2468"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "lmarena",
+  "label": "API credits, research collaboration (2 rows)",
+  "rows": [
+   "WFN4102",
+   "WLB2467"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "xai",
+  "to": "lmarena",
+  "label": "external evaluation",
+  "rows": [
+   "WLB2105"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "nvidia",
+  "to": "lmarena",
+  "label": "research collaboration, uses the lab's technology",
+  "rows": [
+   "WLB2255"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "lmarena",
+  "label": "external evaluation",
+  "rows": [
+   "WLB2455"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "lmarena",
+  "label": "API credits",
+  "rows": [
+   "WLB2575"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "accenture",
+  "label": "funding commitment, evaluation partnership, partner, business partnership; non-exclusive partnership; Faculty will lead evaluation work (18 rows)",
+  "rows": [
+   "WFN2783",
+   "WLB0709",
+   "WLB0713",
+   "WLB0714",
+   "WLB0715",
+   "WLB0719",
+   "WLB0721",
+   "WLB0722",
+   "WLB0723",
+   "WLB0724",
+   "WLB0725",
+   "WLB0742",
+   "WLB0743",
+   "WLB0744",
+   "WLB0745",
+   "WLB0746",
+   "WLB0790",
+   "WLB0791"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "accenture",
+  "label": "partner, business partnership (2 rows)",
+  "rows": [
+   "WLB0747",
+   "WLB1201"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "accenture",
+  "label": "client, business partnership (3 rows)",
+  "rows": [
+   "WLB0748",
+   "WLB0750",
+   "WLB2335"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "amazon",
+  "to": "accenture",
+  "label": "business partnership (2 rows)",
+  "rows": [
+   "WLB0753",
+   "WLB1260"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "accenture",
+  "label": "partner, model access agreement (2 rows)",
+  "rows": [
+   "WLB0761",
+   "WLB1214"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "microsoft",
+  "to": "accenture",
+  "label": "business partnership (2 rows)",
+  "rows": [
+   "WLB1234",
+   "WLB1235"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "nvidia",
+  "to": "accenture",
+  "label": "business partnership, uses the lab's technology (2 rows)",
+  "rows": [
+   "WLB2157",
+   "WLB2357"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "accenture",
+  "label": "partner, client, business partnership (6 rows)",
+  "rows": [
+   "WLB2442",
+   "WLB2447",
+   "WLB2449",
+   "WLB2450",
+   "WLB2451",
+   "WLB2453"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "mlcommons",
+  "label": "named funder or supporter, member (3 rows)",
+  "rows": [
+   "WFN4097",
+   "WLB0909",
+   "WRL0080"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "mlcommons",
+  "label": "named funder or supporter, evaluations being built together, member (5 rows)",
+  "rows": [
+   "WFN4098",
+   "WLB0909",
+   "WLB2064",
+   "WPO0330",
+   "WRL0082"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "nvidia",
+  "to": "mlcommons",
+  "label": "named funder or supporter, member (2 rows)",
+  "rows": [
+   "WFN4099",
+   "WLB2158"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "mlcommons",
+  "label": "joint pilot",
+  "rows": [
+   "WLB0547"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "microsoft",
+  "to": "mlcommons",
+  "label": "member (3 rows)",
+  "rows": [
+   "WLB0909",
+   "WRL0080",
+   "WRL0081"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "mlcommons",
+  "label": "member",
+  "rows": [
+   "WLB2253"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "nvidia",
+  "to": "deloitte",
+  "label": "partner, business partnership, uses the lab's technology (5 rows)",
+  "rows": [
+   "WFN3871",
+   "WLB2153",
+   "WLB2154",
+   "WLB2155",
+   "WLB2204"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "deloitte",
+  "label": "red-teaming",
+  "rows": [
+   "WLB0389"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "gdm",
+  "to": "deloitte",
+  "label": "partner",
+  "rows": [
+   "WLB2030"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "deloitte",
+  "label": "partner",
+  "rows": [
+   "WLB2033"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "meta",
+  "to": "deloitte",
+  "label": "commissioned work, partner, business partnership, expert engagement (4 rows)",
+  "rows": [
+   "WLB2223",
+   "WLB2224",
+   "WLB2225",
+   "WLB2481"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:general catalyst",
+  "to": "haizelabs",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 4 on Anthropic's)",
+  "rows": [
+   "WEQ615",
+   "WEQ642",
+   "WEQ674",
+   "WEQ715",
+   "WEQ828"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "haizelabs",
+  "label": "red-teaming, client (2 rows)",
+  "rows": [
+   "WLB0358",
+   "WLB1980"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "haizelabs",
+  "label": "red-teaming, client (3 rows)",
+  "rows": [
+   "WLB0577",
+   "WLB0578",
+   "WLB0804"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "halcyon",
+  "to": "haizelabs",
+  "label": "named as supporter, grantee or portfolio company; no amount",
+  "rows": [
+   "WEQ1370"
+  ]
+ },
+ {
+  "kind": "tie K1",
+  "from": "coefficient",
+  "to": "princetonhal",
+  "label": "named as funder; no award or amount stated (3 rows)",
+  "rows": [
+   "WFN3026",
+   "WFN3027",
+   "WFN3031"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "schmidt",
+  "to": "princetonhal",
+  "label": "funding, named funder or supporter; no amount (3 rows)",
+  "rows": [
+   "WFN3048",
+   "WFN3049",
+   "WFN3050"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "princetonhal",
+  "label": "API credits, compute credits (5 rows)",
+  "rows": [
+   "WLB0026",
+   "WLB0027",
+   "WLB1897",
+   "WLB1898",
+   "WLB1899"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "princetonhal",
+  "label": "API credits, compute credits (4 rows)",
+  "rows": [
+   "WLB0026",
+   "WLB0027",
+   "WLB1897",
+   "WLB1898"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "wavestone",
+  "label": "partner",
+  "rows": [
+   "WLB0801"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "microsoft",
+  "to": "wavestone",
+  "label": "partner",
+  "rows": [
+   "WLB0802"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "google",
+  "to": "wavestone",
+  "label": "partner",
+  "rows": [
+   "WLB0802"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "meridianlabs",
+  "label": "pre-deployment testing, external evaluation, project handover; Petri version 3.0, an open-source alignment tool (3 rows)",
+  "rows": [
+   "WLB1884",
+   "WLB1885",
+   "WLB2198"
+  ]
+ },
+ {
+  "kind": "tie K5",
+  "from": "saif",
+  "to": "aiuc",
+  "label": "portfolio company; no amount",
+  "rows": [
+   "WEQ422"
+  ]
+ },
+ {
+  "kind": "tie K6",
+  "from": "inv:fidelity management research company",
+  "to": "capgemini",
+  "label": "investor here and in Anthropic (1 row on this organization's side, 4 on Anthropic's)",
+  "rows": [
+   "WEQ614",
+   "WEQ634",
+   "WEQ673",
+   "WEQ714",
+   "WEQ910"
+  ]
+ },
+ {
+  "kind": "tie K7",
+  "from": "anthropic",
+  "to": "signaturescience",
+  "label": "evaluations built together",
+  "rows": [
+   "WLB0390"
+  ]
+ },
+ {
+  "kind": "tie K8",
+  "from": "openai",
+  "to": "signaturescience",
+  "label": "external evaluation, expert engagement (4 rows)",
+  "rows": [
+   "WLB0426",
+   "WLB2197",
+   "WLB2435",
+   "WLB2436"
+  ]
+ },
+ {
+  "kind": "relation",
+  "from": "arc",
+  "to": "metr",
+  "label": "2024 program spin-off transfer, filed by the parent on Schedule I and N; a relationship line, not funder money",
+  "rows": [
+   "WFN2621",
+   "WFN3272"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "sequoia",
+  "label": "listed in Anthropic rounds; a Series G investor ($30B round, 2026) and a co-lead of the $65B Series H (2026); Anthropic states no amount for Sequoia",
+  "rows": [
+   "WEQ207",
+   "WEQ208",
+   "WEQ291",
+   "WEQ292",
+   "WEQ293",
+   "WEQ294",
+   "WEQ295",
+   "WEQ300",
+   "WEQ325",
+   "WEQ656",
+   "WEQ687",
+   "WEQ701"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "tallinn_sff",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ559",
+   "WEQ568"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "cerr",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ562",
+   "WEQ569"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "janestreet",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ595",
+   "WEQ616",
+   "WEQ646",
+   "WEQ678",
+   "WEQ717"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:redpoint ventures",
+  "label": "states it invested in Anthropic",
+  "rows": [
+   "WEQ209",
+   "WEQ231",
+   "WEQ291",
+   "WEQ292",
+   "WEQ293",
+   "WEQ294"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:metaplanet",
+  "label": "states it invested in Anthropic",
+  "rows": [
+   "WEQ448",
+   "WEQ793"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "macroscopic",
+  "label": "states it invested in Anthropic",
+  "rows": [
+   "WEQ296",
+   "WEQ438"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:accel",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ185",
+   "WEQ186",
+   "WEQ304",
+   "WEQ329",
+   "WEQ662"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:dragoneer",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ303",
+   "WEQ658",
+   "WEQ699"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:coatue",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ300",
+   "WEQ303",
+   "WEQ304",
+   "WEQ328",
+   "WEQ639",
+   "WEQ703"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:founders fund",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ303",
+   "WEQ304",
+   "WEQ659"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:index ventures",
+  "label": "states it invested in Anthropic",
+  "rows": [
+   "WEQ304",
+   "WEQ352"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:spark capital",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ304",
+   "WEQ330",
+   "WEQ574"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:nvidia",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ302",
+   "WEQ304",
+   "WEQ693"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:greenoaks",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ304",
+   "WEQ675",
+   "WEQ700"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:cisco investments",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ304",
+   "WEQ339",
+   "WEQ612"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:servicenow ventures",
+  "label": "states it invested in Anthropic",
+  "rows": [
+   "WEQ304",
+   "WEQ370"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:wcm investment management",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ304",
+   "WEQ652"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:amazon",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ257",
+   "WEQ302",
+   "WEQ304",
+   "WEQ729"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:qualcomm ventures",
+  "label": "states it invested in Anthropic",
+  "rows": [
+   "WEQ304",
+   "WEQ373"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:salesforce ventures",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ192",
+   "WEQ193",
+   "WEQ216",
+   "WEQ217",
+   "WEQ301",
+   "WEQ326",
+   "WEQ576",
+   "WEQ618"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:addition",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ299",
+   "WEQ300",
+   "WEQ663"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:a capital",
+  "label": "states it invested in Anthropic",
+  "rows": [
+   "WEQ299",
+   "WEQ300",
+   "WEQ376"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:sv angel",
+  "label": "states it invested in Anthropic",
+  "rows": [
+   "WEQ300",
+   "WEQ375"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:google",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ302",
+   "WEQ570",
+   "WEQ571",
+   "WEQ575",
+   "WEQ586",
+   "WEQ587",
+   "WEQ591",
+   "WEQ606",
+   "WEQ607",
+   "WEQ620",
+   "WEQ621",
+   "WEQ622"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:sound ventures",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ302",
+   "WEQ577"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:lightspeed venture partners",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ188",
+   "WEQ189",
+   "WEQ220",
+   "WEQ306",
+   "WEQ307",
+   "WEQ327",
+   "WEQ610",
+   "WEQ681",
+   "WEQ718"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:kleiner perkins",
+  "label": "states it invested in Anthropic",
+  "rows": [
+   "WEQ242",
+   "WEQ306",
+   "WEQ307"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:general catalyst",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ615",
+   "WEQ642",
+   "WEQ674",
+   "WEQ715",
+   "WEQ828"
+  ]
+ },
+ {
+  "kind": "equity",
+  "from": "anthropic",
+  "to": "inv:fidelity management research company",
+  "label": "listed in Anthropic rounds",
+  "rows": [
+   "WEQ614",
+   "WEQ634",
+   "WEQ673",
+   "WEQ714",
+   "WEQ910"
+  ]
+ },
+ {
+  "kind": "group",
+  "from": "coefficient",
+  "to": "",
+  "label": "Dustin Moskovitz and Cari Tuna Coefficient Giving LLC and Coefficient Giving Research each list Cari Tuna (chair) and Dustin Moskovitz on a four-person board. Good Ventures, in his words, is \"a funding partner of Coefficient Giving\". Moskovitz, 2025: \"I'm a board observer at Anthropic\".",
+  "rows": [
+   "WPE2336",
+   "WPE2339",
+   "WPE2340"
+  ]
+ },
+ {
+  "kind": "stake",
+  "from": "anthropic",
+  "to": "coefficient",
+  "label": "Under $7.72B at Anthropic's May 2026 valuation, if Forbes's April share still held; an estimated $500 million in November 2025 In his words, 2026: \"Our Anthropic shares are entirely in our foundation\"; \"The foundation is invested in Anthropic as well\"; Good Ventures \"is itself a beneficiary of that wave (via Anthropic and a number of other investments)\". Forbes, Nov 2025: the stake, \"worth an estimated $500 million\", was moved into a nonprofit vehicle in early 2025. Forbes, Apr 2026: \"an estimated stake of less than 0.8%\". Anthropic's post-money valuation, May 2026: $965 billion; less than 0.8% of it is less than $7.72B, and no ownership share is documented for May. No document names the legal vehicle that holds the stake: Good Ventures Foundation's return to June 2025 names no Anthropic holding, and Coefficient's Alexander Berger says it was donated \"not to us\".",
+  "rows": [
+   "WEQ1000",
+   "WEQ1003",
+   "WEQ986",
+   "WEQ988",
+   "WEQ990",
+   "WEQ994",
+   "WEQ997",
+   "WEQ998"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "coefficient",
+  "to": "",
+  "label": "Coefficient Giving",
+  "rows": [
+   "WEN046"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "tallinn_sff",
+  "to": "",
+  "label": "Jaan Tallinn / SFF",
+  "rows": [
+   "WEN049"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "audacious",
+  "to": "",
+  "label": "The Audacious Project",
+  "rows": [
+   "WEN050"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "dafs",
+  "to": "",
+  "label": "DAFs and regrantors",
+  "rows": [
+   "WEN051"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "longview",
+  "to": "",
+  "label": "Longview Philanthropy",
+  "rows": [
+   "WEN052"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "schmidt_fund",
+  "to": "",
+  "label": "The Eric and Wendy Schmidt Fund for Strategic Innovation",
+  "rows": [
+   "WFN2845"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "fmf_aisf",
+  "to": "",
+  "label": "FMF AI Safety Fund",
+  "rows": [
+   "WEN045"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "rethink",
+  "to": "",
+  "label": "Rethink Priorities",
+  "rows": [
+   "WEN056"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "macroscopic",
+  "to": "",
+  "label": "Macroscopic Ventures",
+  "rows": [
+   "WEN140"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "manifund",
+  "to": "",
+  "label": "Manifund (Manifold for Charity Inc)",
+  "rows": [
+   "WFN2882",
+   "WFN2891",
+   "WFN2892",
+   "WFN2893",
+   "WFN2895",
+   "WFN2896",
+   "WFN2897",
+   "WFN2898",
+   "WFN2899",
+   "WFN2900"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "halcyon",
+  "to": "",
+  "label": "Halcyon Futures",
+  "rows": [
+   "WEN021"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "schmidt",
+  "to": "",
+  "label": "Schmidt Sciences",
+  "rows": [
+   "WEN055"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "aistof",
+  "to": "",
+  "label": "AI Safety Tactical Opportunities Fund",
+  "rows": [
+   "WFN2870",
+   "WFN2871",
+   "WFN2872",
+   "WFN2874",
+   "WFN2901"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "saif",
+  "to": "",
+  "label": "SAIF (Safe AI Fund)",
+  "rows": [
+   "WEN057"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "constellation",
+  "to": "",
+  "label": "Constellation",
+  "rows": [
+   "WEN053"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "cerr",
+  "to": "",
+  "label": "CERR",
+  "rows": [
+   "WEN054"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:redpoint ventures",
+  "to": "",
+  "label": "Redpoint Ventures",
+  "rows": [
+   "WEQ209"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:metaplanet",
+  "to": "",
+  "label": "Metaplanet Holdings OÜ",
+  "rows": [
+   "WEQ793"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "sequoia",
+  "to": "",
+  "label": "Sequoia Capital",
+  "rows": [
+   "WEN058"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:accel",
+  "to": "",
+  "label": "Accel",
+  "rows": [
+   "WEQ185"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:dragoneer",
+  "to": "",
+  "label": "Dragoneer",
+  "rows": [
+   "WEQ303"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:founders fund",
+  "to": "",
+  "label": "Founders Fund",
+  "rows": [
+   "WEQ303"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:index ventures",
+  "to": "",
+  "label": "Index Ventures",
+  "rows": [
+   "WEQ304"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:spark capital",
+  "to": "",
+  "label": "Spark Capital",
+  "rows": [
+   "WEQ304"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:greenoaks",
+  "to": "",
+  "label": "Greenoaks",
+  "rows": [
+   "WEQ304"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:cisco investments",
+  "to": "",
+  "label": "Cisco Investments",
+  "rows": [
+   "WEQ304"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:servicenow ventures",
+  "to": "",
+  "label": "ServiceNow Ventures",
+  "rows": [
+   "WEQ304"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:wcm investment management",
+  "to": "",
+  "label": "WCM",
+  "rows": [
+   "WEQ304"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:coatue",
+  "to": "",
+  "label": "Coatue",
+  "rows": [
+   "WEQ300"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:amazon",
+  "to": "",
+  "label": "Amazon",
+  "rows": [
+   "WEQ302"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:nvidia",
+  "to": "",
+  "label": "Nvidia",
+  "rows": [
+   "WEQ302"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:qualcomm ventures",
+  "to": "",
+  "label": "Qualcomm Ventures",
+  "rows": [
+   "WEQ304"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:salesforce ventures",
+  "to": "",
+  "label": "Salesforce Ventures",
+  "rows": [
+   "WEQ192"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:addition",
+  "to": "",
+  "label": "Addition",
+  "rows": [
+   "WEQ299"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:a capital",
+  "to": "",
+  "label": "A.Capital",
+  "rows": [
+   "WEQ299"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:sv angel",
+  "to": "",
+  "label": "SV Angel",
+  "rows": [
+   "WEQ300"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:google",
+  "to": "",
+  "label": "Google",
+  "rows": [
+   "WEQ302"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:sound ventures",
+  "to": "",
+  "label": "Sound Ventures",
+  "rows": [
+   "WEQ302"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:lightspeed venture partners",
+  "to": "",
+  "label": "Lightspeed Venture Partners",
+  "rows": [
+   "WEQ188"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:kleiner perkins",
+  "to": "",
+  "label": "Kleiner Perkins",
+  "rows": [
+   "WEQ306"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:general catalyst",
+  "to": "",
+  "label": "General Catalyst",
+  "rows": [
+   "WEQ828"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "inv:fidelity management research company",
+  "to": "",
+  "label": "Fidelity Management & Research Company",
+  "rows": [
+   "WEQ910"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "janestreet",
+  "to": "",
+  "label": "Jane Street",
+  "rows": [
+   "WEN059"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "irregular",
+  "to": "",
+  "label": "Irregular (ex-Pattern Labs)",
+  "rows": [
+   "WEN007",
+   "WPO0255"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "stanfordnlp",
+  "to": "",
+  "label": "Stanford NLP",
+  "rows": [
+   "WEN014"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "govai",
+  "to": "",
+  "label": "GovAI",
+  "rows": [
+   "WEN029",
+   "WPO0241"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "redwood",
+  "to": "",
+  "label": "Redwood Research",
+  "rows": [
+   "WEN005"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "arc",
+  "to": "",
+  "label": "ARC",
+  "rows": [
+   "WEN020",
+   "WPO0259"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "palisade",
+  "to": "",
+  "label": "Palisade Research",
+  "rows": [
+   "WEN019",
+   "WPO0253"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "rand",
+  "to": "",
+  "label": "RAND (Canary)",
+  "rows": [
+   "WEN018"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "securebio",
+  "to": "",
+  "label": "SecureBio",
+  "rows": [
+   "WEN025",
+   "WPO0247"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "cip",
+  "to": "",
+  "label": "Collective Intelligence Project",
+  "rows": [
+   "WEN121"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "faculty",
+  "to": "",
+  "label": "Faculty",
+  "rows": [
+   "WEN088",
+   "WPO0268"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "averi",
+  "to": "",
+  "label": "AVERI",
+  "rows": [
+   "WEN024"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "canary",
+  "to": "",
+  "label": "Canary (joint RAND and METR project)",
+  "rows": [
+   "WFN2617",
+   "WFN2686"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "metr",
+  "to": "",
+  "label": "METR",
+  "rows": [
+   "WEN001",
+   "WLB0584",
+   "WLB0585",
+   "WLB0594"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "farai",
+  "to": "",
+  "label": "FAR.AI",
+  "rows": [
+   "WEN009"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "openmined",
+  "to": "",
+  "label": "OpenMined",
+  "rows": [
+   "WEN027"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "epoch",
+  "to": "",
+  "label": "Epoch AI",
+  "rows": [
+   "WEN003",
+   "WPO0246"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "nemesys",
+  "to": "",
+  "label": "Nemesys Insights",
+  "rows": [
+   "WEN008",
+   "WPO0272"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "apollo",
+  "to": "",
+  "label": "Apollo Research",
+  "rows": [
+   "WEN002",
+   "WPO0252"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "transluce",
+  "to": "",
+  "label": "Transluce",
+  "rows": [
+   "WEN006"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "cais",
+  "to": "",
+  "label": "Center for AI Safety",
+  "rows": [
+   "WEN028",
+   "WPO0258"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "saferai",
+  "to": "",
+  "label": "SaferAI",
+  "rows": [
+   "WEN010",
+   "WPO0240"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "cesia",
+  "to": "",
+  "label": "CeSIA",
+  "rows": [
+   "WEN031",
+   "WPO0242"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "equistamp",
+  "to": "",
+  "label": "EquiStamp",
+  "rows": [
+   "WEN004",
+   "WPO0254"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "scale",
+  "to": "",
+  "label": "Scale AI / SEAL",
+  "rows": [
+   "WEN016"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "huggingface",
+  "to": "",
+  "label": "Hugging Face Open Alignment",
+  "rows": [
+   "WEN015",
+   "WPO0260"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "grayswan",
+  "to": "",
+  "label": "Gray Swan AI",
+  "rows": [
+   "WEN089",
+   "WPO0269"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "lmarena",
+  "to": "",
+  "label": "LMArena",
+  "rows": [
+   "WEN023"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "accenture",
+  "to": "",
+  "label": "Accenture",
+  "rows": [
+   "WEN130",
+   "WPO0283"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "mlcommons",
+  "to": "",
+  "label": "MLCommons",
+  "rows": [
+   "WEN017",
+   "WPO0256"
+  ]
+ },
+ {
+  "kind": "engaged-only box",
+  "from": "deloitte",
+  "to": "",
+  "label": "Deloitte",
+  "rows": [
+   "WEN087",
+   "WEQ409",
+   "WFN2282",
+   "WFN2305",
+   "WFN2321",
+   "WFN2821",
+   "WFN3137",
+   "WFN3871",
+   "WFN4839",
+   "WFN4870",
+   "WFN4892",
+   "WFN4922",
+   "WFN4977",
+   "WFN5023",
+   "WFN6054",
+   "WGV749",
+   "WGV750",
+   "WLB0389",
+   "WLB2030",
+   "WLB2033",
+   "WLB2153",
+   "WLB2154",
+   "WLB2155",
+   "WLB2204",
+   "WLB2223",
+   "WLB2224",
+   "WLB2225",
+   "WLB2481",
+   "WPE4697",
+   "WPE4699",
+   "WPE4701",
+   "WPE4703",
+   "WPE4705",
+   "WPE4707",
+   "WPE4709",
+   "WPE4711",
+   "WPE4713",
+   "WPE4715",
+   "WPE4717",
+   "WPE4719",
+   "WPE4721",
+   "WPE4723",
+   "WPE4725",
+   "WPE4727",
+   "WPE4729",
+   "WPE4731",
+   "WPE4733",
+   "WPE4735",
+   "WPE4737",
+   "WPE4739",
+   "WPE4741",
+   "WPE4743",
+   "WPE4745",
+   "WPE4747",
+   "WPE4750",
+   "WPE4752",
+   "WPE4754",
+   "WPE4756",
+   "WPE4758",
+   "WPE4760",
+   "WPE4762",
+   "WPE4764",
+   "WPE4766",
+   "WPE4768",
+   "WPE4770",
+   "WPE4772",
+   "WPE4774",
+   "WPE4778",
+   "WPE4780",
+   "WPE4783",
+   "WPE4786",
+   "WPE4788",
+   "WPE4791",
+   "WPE4793",
+   "WPE4795",
+   "WPE4797",
+   "WPO0267"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "haizelabs",
+  "to": "",
+  "label": "Haize Labs",
+  "rows": [
+   "WEN090"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "princetonhal",
+  "to": "",
+  "label": "Princeton Holistic Agent Leaderboard",
+  "rows": [
+   "WEN123"
+  ]
+ },
+ {
+  "kind": "engaged-only box",
+  "from": "wavestone",
+  "to": "",
+  "label": "Wavestone",
+  "rows": [
+   "WEN033",
+   "WEQ1378",
+   "WEQ1383",
+   "WEQ1384",
+   "WFN234",
+   "WFN235",
+   "WFN2826",
+   "WFN4834",
+   "WFN4865",
+   "WFN4887",
+   "WFN4917",
+   "WFN4972",
+   "WFN5018",
+   "WFN5277",
+   "WFN5289",
+   "WFN5301",
+   "WFN5313",
+   "WFN5325",
+   "WFN5337",
+   "WFN5349",
+   "WFN5361",
+   "WFN5373",
+   "WFN5385",
+   "WFN5397",
+   "WFN5409",
+   "WFN5421",
+   "WFN5433",
+   "WFN5445",
+   "WFN5457",
+   "WFN5469",
+   "WFN5481",
+   "WFN5517",
+   "WFN5529",
+   "WFN5565",
+   "WFN5577",
+   "WFN5589",
+   "WFN5601",
+   "WFN5613",
+   "WFN5625",
+   "WFN5637",
+   "WFN5649",
+   "WFN5661",
+   "WFN5673",
+   "WFN5685",
+   "WFN5917",
+   "WFN5928",
+   "WFN5939",
+   "WFN5950",
+   "WFN5961",
+   "WFN5973",
+   "WFN6049",
+   "WGV060",
+   "WGV681",
+   "WLB0801",
+   "WLB0802",
+   "WPE8933",
+   "WPE8934",
+   "WPE8935",
+   "WPE8936",
+   "WPE8937",
+   "WPE8938",
+   "WPE8939",
+   "WPE8940",
+   "WPE8941",
+   "WPE8942",
+   "WPE8943",
+   "WPE8944",
+   "WPE8945",
+   "WPE8946",
+   "WPE8947",
+   "WPE8948",
+   "WPE8949",
+   "WPE8950",
+   "WPE8951",
+   "WPE8952",
+   "WPE8953",
+   "WPE8954",
+   "WPE8955",
+   "WPE8956",
+   "WPE8957",
+   "WPE8958",
+   "WPE8973",
+   "WPE8975",
+   "WPO0296"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "meridianlabs",
+  "to": "",
+  "label": "Meridian Labs",
+  "rows": [
+   "WEN122"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "aiuc",
+  "to": "",
+  "label": "AIUC",
+  "rows": [
+   "WEN022"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "capgemini",
+  "to": "",
+  "label": "Capgemini Consulting",
+  "rows": [
+   "WEN032",
+   "WPO0263"
+  ]
+ },
+ {
+  "kind": "engaged-only box",
+  "from": "signaturescience",
+  "to": "",
+  "label": "Signature Science",
+  "rows": [
+   "WEN091",
+   "WEQ413",
+   "WFN2285",
+   "WFN2308",
+   "WFN2325",
+   "WFN2822",
+   "WFN3141",
+   "WFN4843",
+   "WFN4871",
+   "WFN4893",
+   "WFN4923",
+   "WFN4978",
+   "WFN5024",
+   "WFN6055",
+   "WGV530",
+   "WLB0390",
+   "WLB0426",
+   "WLB2197",
+   "WLB2435",
+   "WLB2436",
+   "WPE8929",
+   "WPE8930",
+   "WPE8931",
+   "WPE8932",
+   "WPO0271"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "ukaisi",
+  "to": "",
+  "label": "UK AI Security Institute",
+  "rows": [
+   "WEN011"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "caisi",
+  "to": "",
+  "label": "US CAISI",
+  "rows": [
+   "WEN012"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "euaio",
+  "to": "",
+  "label": "EU AI Office",
+  "rows": [
+   "WEN013"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "anthropic",
+  "to": "",
+  "label": "Anthropic",
+  "rows": [
+   "WEN038"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "openai",
+  "to": "",
+  "label": "OpenAI",
+  "rows": [
+   "WEN039"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "gdm",
+  "to": "",
+  "label": "Google DeepMind",
+  "rows": [
+   "WEN040"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "meta",
+  "to": "",
+  "label": "Meta",
+  "rows": [
+   "WEN041"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "amazon",
+  "to": "",
+  "label": "Amazon",
+  "rows": [
+   "WEN042"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "microsoft",
+  "to": "",
+  "label": "Microsoft",
+  "rows": [
+   "WEN043"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "xai",
+  "to": "",
+  "label": "xAI",
+  "rows": [
+   "WEN044"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "google",
+  "to": "",
+  "label": "Google (Alphabet)",
+  "rows": [
+   "WEQ289",
+   "WFN694",
+   "WLB0020"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "thinking_machines",
+  "to": "",
+  "label": "Thinking Machines Lab",
+  "rows": [
+   "WLB0351"
+  ]
+ },
+ {
+  "kind": "node",
+  "from": "nvidia",
+  "to": "",
+  "label": "Nvidia",
+  "rows": [
+   "WLB2150",
+   "WPO0302"
+  ]
+ },
+ {
+  "kind": "white box",
+  "from": "lne",
+  "to": "",
+  "label": "LNE",
+  "rows": [
+   "WEN034",
+   "WEQ196",
+   "WFN239",
+   "WFN240",
+   "WFN2815",
+   "WFN4835",
+   "WFN4866",
+   "WFN4888",
+   "WFN4918",
+   "WFN4973",
+   "WFN5019",
+   "WFN5278",
+   "WFN5290",
+   "WFN5302",
+   "WFN5314",
+   "WFN5326",
+   "WFN5338",
+   "WFN5350",
+   "WFN5362",
+   "WFN5374",
+   "WFN5386",
+   "WFN5398",
+   "WFN5410",
+   "WFN5422",
+   "WFN5434",
+   "WFN5446",
+   "WFN5458",
+   "WFN5470",
+   "WFN5482",
+   "WFN5518",
+   "WFN5530",
+   "WFN5566",
+   "WFN5578",
+   "WFN5590",
+   "WFN5602",
+   "WFN5614",
+   "WFN5626",
+   "WFN5638",
+   "WFN5650",
+   "WFN5662",
+   "WFN5674",
+   "WFN5686",
+   "WFN5918",
+   "WFN5929",
+   "WFN5940",
+   "WFN5951",
+   "WFN5962",
+   "WFN5974",
+   "WFN6050",
+   "WGV061",
+   "WGV682",
+   "WGV693",
+   "WLB1032",
+   "WLB1038",
+   "WLB1044",
+   "WLB1050",
+   "WLB1056",
+   "WLB1062",
+   "WLB1068",
+   "WLB1074",
+   "WLB1080",
+   "WLB1086",
+   "WLB1092",
+   "WLB1098",
+   "WLB1104",
+   "WLB1110",
+   "WLB1116",
+   "WLB1122",
+   "WLB1128",
+   "WLB1134",
+   "WLB1140",
+   "WLB1706",
+   "WPE8977",
+   "WPE8978",
+   "WPE8979",
+   "WPE8980",
+   "WPE8981",
+   "WPE8982",
+   "WPE8983",
+   "WPE8984",
+   "WPE8985",
+   "WPE8987",
+   "WPE8988",
+   "WPE8989",
+   "WPE8990",
+   "WPE8991",
+   "WPE8992",
+   "WPE8993",
+   "WPE8994",
+   "WPE8997",
+   "WPE9003",
+   "WPE9009",
+   "WPE9012",
+   "WPE9021",
+   "WPE9028",
+   "WPE9030"
+  ]
+ },
+ {
+  "kind": "white box",
+  "from": "technopolis",
+  "to": "",
+  "label": "Technopolis",
+  "rows": [
+   "WEN035",
+   "WEQ1050",
+   "WEQ1121",
+   "WEQ1181",
+   "WEQ1190",
+   "WEQ1213",
+   "WEQ1218",
+   "WEQ1223",
+   "WEQ1228",
+   "WEQ1233",
+   "WEQ968",
+   "WFN244",
+   "WFN245",
+   "WFN2816",
+   "WFN3739",
+   "WFN3777",
+   "WFN3903",
+   "WFN4244",
+   "WFN4256",
+   "WFN4268",
+   "WFN4280",
+   "WFN4292",
+   "WFN4304",
+   "WFN4328",
+   "WFN4340",
+   "WFN4352",
+   "WFN4364",
+   "WFN4376",
+   "WFN4393",
+   "WFN4410",
+   "WFN4427",
+   "WFN4444",
+   "WFN4495",
+   "WFN4512",
+   "WFN4529",
+   "WFN4546",
+   "WFN4563",
+   "WFN4580",
+   "WFN4597",
+   "WFN4612",
+   "WFN4626",
+   "WFN4640",
+   "WFN4654",
+   "WFN4668",
+   "WFN4836",
+   "WFN4867",
+   "WFN4889",
+   "WFN4919",
+   "WFN4974",
+   "WFN5020",
+   "WFN5279",
+   "WFN5291",
+   "WFN5303",
+   "WFN5315",
+   "WFN5327",
+   "WFN5339",
+   "WFN5351",
+   "WFN5363",
+   "WFN5375",
+   "WFN5387",
+   "WFN5399",
+   "WFN5411",
+   "WFN5423",
+   "WFN5435",
+   "WFN5447",
+   "WFN5459",
+   "WFN5471",
+   "WFN5483",
+   "WFN5519",
+   "WFN5531",
+   "WFN5567",
+   "WFN5579",
+   "WFN5591",
+   "WFN5603",
+   "WFN5615",
+   "WFN5627",
+   "WFN5639",
+   "WFN5651",
+   "WFN5663",
+   "WFN5675",
+   "WFN5687",
+   "WFN5919",
+   "WFN5930",
+   "WFN5941",
+   "WFN5952",
+   "WFN5963",
+   "WFN5975",
+   "WFN6051",
+   "WGV067",
+   "WGV203",
+   "WGV689",
+   "WLB1033",
+   "WLB1039",
+   "WLB1045",
+   "WLB1051",
+   "WLB1057",
+   "WLB1063",
+   "WLB1069",
+   "WLB1075",
+   "WLB1081",
+   "WLB1087",
+   "WLB1093",
+   "WLB1099",
+   "WLB1105",
+   "WLB1111",
+   "WLB1117",
+   "WLB1123",
+   "WLB1129",
+   "WLB1135",
+   "WLB1141",
+   "WLB1674",
+   "WLB1680",
+   "WLB1686",
+   "WLB1692",
+   "WLB1975",
+   "WLB2048",
+   "WLB2186",
+   "WLB2259",
+   "WLB2264",
+   "WLB2270",
+   "WLB2274",
+   "WLB2280",
+   "WPE8899",
+   "WPE8900",
+   "WPE8901",
+   "WPE8902",
+   "WPE8904",
+   "WPE8905",
+   "WPE8906",
+   "WPE8907",
+   "WPE8909",
+   "WPO0265",
+   "WPO0297"
+  ]
+ },
+ {
+  "kind": "white box",
+  "from": "wik",
+  "to": "",
+  "label": "WIK-Consult",
+  "rows": [
+   "WEN036",
+   "WEQ848",
+   "WFN249",
+   "WFN250",
+   "WFN2817",
+   "WFN4837",
+   "WFN4868",
+   "WFN4890",
+   "WFN4920",
+   "WFN4975",
+   "WFN5021",
+   "WFN5280",
+   "WFN5292",
+   "WFN5304",
+   "WFN5316",
+   "WFN5328",
+   "WFN5340",
+   "WFN5352",
+   "WFN5364",
+   "WFN5376",
+   "WFN5388",
+   "WFN5400",
+   "WFN5412",
+   "WFN5424",
+   "WFN5436",
+   "WFN5448",
+   "WFN5460",
+   "WFN5472",
+   "WFN5484",
+   "WFN5520",
+   "WFN5532",
+   "WFN5568",
+   "WFN5580",
+   "WFN5592",
+   "WFN5604",
+   "WFN5616",
+   "WFN5628",
+   "WFN5640",
+   "WFN5652",
+   "WFN5664",
+   "WFN5676",
+   "WFN5688",
+   "WFN5920",
+   "WFN5931",
+   "WFN5942",
+   "WFN5953",
+   "WFN5964",
+   "WFN5976",
+   "WFN6052",
+   "WGV068",
+   "WGV690",
+   "WLB1034",
+   "WLB1040",
+   "WLB1046",
+   "WLB1052",
+   "WLB1058",
+   "WLB1064",
+   "WLB1070",
+   "WLB1076",
+   "WLB1082",
+   "WLB1088",
+   "WLB1094",
+   "WLB1100",
+   "WLB1106",
+   "WLB1112",
+   "WLB1118",
+   "WLB1124",
+   "WLB1130",
+   "WLB1136",
+   "WLB1142",
+   "WLB2336",
+   "WLB2337",
+   "WLB2586",
+   "WPE8184",
+   "WPE8186",
+   "WPE8190",
+   "WPE8192",
+   "WPE8194",
+   "WPE8196",
+   "WPE8198",
+   "WPE8208",
+   "WPE8234",
+   "WPE8240",
+   "WPE8244",
+   "WPE8250",
+   "WPE8266",
+   "WPE8278",
+   "WPE8282",
+   "WPE8292",
+   "WPE8294",
+   "WPE8298",
+   "WPE8306",
+   "WPE8314",
+   "WPE8326",
+   "WPE8328",
+   "WPE8331",
+   "WPE8333",
+   "WPE8335",
+   "WPE8338",
+   "WPE8340",
+   "WPE8342",
+   "WPE8344",
+   "WPE8346",
+   "WPE8348",
+   "WPE8350",
+   "WPE8352",
+   "WPE8354",
+   "WPE8356",
+   "WPE8358",
+   "WPE8360",
+   "WPE8362",
+   "WPE8364",
+   "WPE8366",
+   "WPE8368",
+   "WPE8370",
+   "WPE8372",
+   "WPE8376",
+   "WPE8378",
+   "WPE8380",
+   "WPE8382",
+   "WPE8384",
+   "WPE8386",
+   "WPE8388",
+   "WPE8391",
+   "WPE8393",
+   "WPE8395",
+   "WPE8397",
+   "WPE8479",
+   "WPE8485",
+   "WPE8490",
+   "WPE8494",
+   "WPE8496",
+   "WPE8499",
+   "WPE8501",
+   "WPE8503",
+   "WPE8504",
+   "WPE8506",
+   "WPE8512",
+   "WPE8515",
+   "WPE8520",
+   "WPE8522",
+   "WPE8524",
+   "WPE8527",
+   "WPE8545",
+   "WPE8549",
+   "WPE8551",
+   "WPE8803",
+   "WPE8810",
+   "WPE8811",
+   "WPO0266",
+   "WPO0298"
+  ]
+ },
+ {
+  "kind": "white box",
+  "from": "tno",
+  "to": "",
+  "label": "TNO",
+  "rows": [
+   "WEN037",
+   "WEQ1029",
+   "WEQ1123",
+   "WEQ199",
+   "WFN254",
+   "WFN255",
+   "WFN2818",
+   "WFN3741",
+   "WFN3779",
+   "WFN3905",
+   "WFN4225",
+   "WFN4226",
+   "WFN4227",
+   "WFN4228",
+   "WFN4229",
+   "WFN4245",
+   "WFN4257",
+   "WFN4269",
+   "WFN4281",
+   "WFN4293",
+   "WFN4305",
+   "WFN4329",
+   "WFN4341",
+   "WFN4353",
+   "WFN4365",
+   "WFN4377",
+   "WFN4394",
+   "WFN4411",
+   "WFN4428",
+   "WFN4445",
+   "WFN4496",
+   "WFN4513",
+   "WFN4530",
+   "WFN4547",
+   "WFN4564",
+   "WFN4581",
+   "WFN4598",
+   "WFN4838",
+   "WFN4869",
+   "WFN4891",
+   "WFN4921",
+   "WFN4976",
+   "WFN5022",
+   "WFN5281",
+   "WFN5293",
+   "WFN5305",
+   "WFN5317",
+   "WFN5329",
+   "WFN5341",
+   "WFN5353",
+   "WFN5365",
+   "WFN5377",
+   "WFN5389",
+   "WFN5401",
+   "WFN5413",
+   "WFN5425",
+   "WFN5437",
+   "WFN5449",
+   "WFN5461",
+   "WFN5473",
+   "WFN5485",
+   "WFN5521",
+   "WFN5533",
+   "WFN5569",
+   "WFN5581",
+   "WFN5593",
+   "WFN5605",
+   "WFN5617",
+   "WFN5629",
+   "WFN5641",
+   "WFN5653",
+   "WFN5665",
+   "WFN5677",
+   "WFN5689",
+   "WFN5921",
+   "WFN5932",
+   "WFN5943",
+   "WFN5954",
+   "WFN5965",
+   "WFN5977",
+   "WFN6053",
+   "WGV069",
+   "WGV691",
+   "WLB1035",
+   "WLB1041",
+   "WLB1047",
+   "WLB1053",
+   "WLB1059",
+   "WLB1065",
+   "WLB1071",
+   "WLB1077",
+   "WLB1083",
+   "WLB1089",
+   "WLB1095",
+   "WLB1101",
+   "WLB1107",
+   "WLB1113",
+   "WLB1119",
+   "WLB1125",
+   "WLB1131",
+   "WLB1137",
+   "WLB1143",
+   "WLB1676",
+   "WLB1682",
+   "WLB1688",
+   "WLB1694",
+   "WLB1977",
+   "WLB2050",
+   "WLB2188",
+   "WLB2430",
+   "WLB2431",
+   "WLB2432",
+   "WLB2433",
+   "WLB2434",
+   "WPE8912",
+   "WPE8913",
+   "WPE8914",
+   "WPE8917",
+   "WPE8922",
+   "WPE8923",
+   "WPE8924",
+   "WPE8926",
+   "WPE8927",
+   "WPO0243"
+  ]
+ }
+]

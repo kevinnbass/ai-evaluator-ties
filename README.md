@@ -1,0 +1,44 @@
+# Who could audit the AI labs?
+
+On 29 September 2026, Google, Anthropic, Meta, OpenAI, xAI and Nvidia signed the White House Accord on Super Intelligence. Its safety promise rests on each company partnering with an "independent external auditor or evaluator" that the company picks itself; the accord defines no test of independence. This repository maps the field they would pick from: 43 organizations (37 evaluator candidates, three government bodies and three adjacent organizations) and their documented ties to the six signatories and to the funders and investors around Anthropic.
+
+**A tie is a fact about the field, not a finding about any evaluation.** Nothing here shows that any evaluation was influenced. Where a search found nothing, the record says which sources were read and when; for some organizations the records that could show a tie are not published.
+
+## Browse
+
+- [`index.html`](index.html): the index of every image, with previews, what each shows and how to read it, and a table to find any organization. Download the repository and open it in a browser, or turn on GitHub Pages for this repository (Settings, Pages, deploy from the `main` branch) to browse it at `https://kevinnbass.github.io/ai-evaluator-ties/`.
+- [`INDEX.md`](INDEX.md): the same index as text.
+- Full-size PNGs and the 8k PNGs of the views are in the release [`v1.0`](https://github.com/kevinnbass/ai-evaluator-ties/releases/tag/v1.0), one file per image and as two zips; the index links to each.
+
+## The ten main figures
+
+| # | File | Headline, as printed |
+|---|---|---|
+| 1 | [`ev1-field`](ev1-field.jpg) | 43 drawn organizations (37 evaluator candidates, 3 adjacent, 3 government bodies): 36 with a funding, conduit, shared-investor or personnel tie, 3 whose only tie in the eight isolation-set classes is to Anthropic itself, 0 isolated in those classes, 4 with no tie found and classes not public |
+| 2 | [`ev2-matrix`](ev2-matrix.jpg) | 43 drawn organizations (37 evaluator candidates, 3 adjacent, 3 government bodies) by ten kinds of tie: 36 have a funding, conduit, shared-investor or personnel tie, 3 have their only tie in the eight isolation-set classes to Anthropic itself, 0 isolated in those classes, 4 have no tie found and classes not public |
+| 3 | [`ev3-shared-investors`](ev3-shared-investors.jpg) | 27 investors are documented both in a drawn organization and as investors in Anthropic; 9 company-type drawn organizations share at least one |
+| 4 | [`ev4-people`](ev4-people.jpg) | 54 people are documented with a role at a drawn organization and a role at Anthropic or Coefficient Giving: 75 person-and-organization lines across 24 drawn organizations |
+| 5 | [`ev5-government`](ev5-government.jpg) | 24 drawn organizations have held a contract, grant or agreement with, or name as a funder, one of three government bodies |
+| 6 | [`ev6-isolated`](ev6-isolated.jpg) | The eight isolation-set classes: 0 isolated organizations, 4 with no tie found, and 3 whose only such tie is to Anthropic itself; 7 have classes not public |
+| 7 | [`ev7-findings-and-funding`](ev7-findings-and-funding.jpg) | 58 published findings about named labs' models, and 8 developer ratings or methodology statements, by 21 drawn organizations, beside each one's dated funding: a sequence, not an attribution |
+| 8 | [`ev8-tiers`](ev8-tiers.jpg) | Ranked by entanglement with Anthropic: 21 drawn organizations are tied to it through three or four separate channels, 5 through none |
+| 9 | [`ev9-who-could-audit`](ev9-who-could-audit.jpg) | 27 of the 43 drawn organizations have documented ties to at least four of the six companies that signed the accord; 8 to all six, 4 to none |
+| 10 | [`ev10-boards`](ev10-boards.jpg) | 45 people have held seats on the boards, safety committee and trust that oversee OpenAI and Anthropic, in the documents read; 8 have a documented role at a drawn organization and 4 a stated role at Coefficient Giving / Open Philanthropy |
+
+177 pages in all: the ten figures and 167 views of figure 1 in `social/`. Every view is drawn by figure 1's own code. Most show only some of its lines, in three ways: by where (the whole figure, a 12-part thread, and a 29-part thread with one to a few organizations per page), by kind of line (money, deals, people), and by source (one page for each of the six signatories, and one for each funder and conduit), and each signatory's page again by kind of line (its deals, people and money, three pages each); the pages for the five signatories other than Anthropic also add the documented people lines for that signatory, which figure 1 does not draw, and Anthropic's money page adds the money into the 43 organizations from the funders tied to Anthropic that figure 8 counts in its Money channel (Coefficient Giving / Good Ventures, Jaan Tallinn / SFF, Macroscopic Ventures and the FMF AI Safety Fund). Each page comes as `.html` (the page itself; every line and box carries the ids of the rows behind it in a hidden comment) and `.jpg`; the `.png` and `-8k.png` files are in the release.
+
+## Data
+
+`data/tables/` holds 22,650 rows across eight tables, and a roster of admitted organizations (entities 313, equity_edges 1,387, funding_edges 6,249, government 1,844, lab_engagements 2,627, org_relations 221, people_edges 9,291, policies 718, roster_admitted 20). By kind: 9,542 context, 7,625 negative, 4,238 evidence, 689 route failure, 503 seed, 53 n/a. Figure 1's lines and boxes cite 2,236 of them. Every evidence row a figure draws, or the project's own write-up cites, has been checked against a saved copy of its source document by an independent audit: 2,635 of 2,635. Rows carry their source URL, the date the source was read and a quoted excerpt where these were recorded; some of these fields are blank. See [`data/README.md`](data/README.md) for the columns, the kinds of row and the kinds of tie.
+
+## How it was built
+
+Rows were collected from public sources (organizations' own pages, tax returns, government contract registers, company announcements, archived web captures and the press) by AI research agents, each row with a saved copy of its source. Separate agents reviewed each new batch of rows against those saved copies before it was added; rows carried over from earlier work were checked later by the audits. Independent automated audits then checked every row the figures draw, every figure element by element, and every count and claim. A correction never overwrites: the earlier row is archived and the correction noted on the row. Searches that found nothing are recorded as negative rows, bounded by the sources and dates they name. Sources were read through mid-October 2026; the signatory columns of figure 9 are as of 9 October 2026.
+
+## Licence
+
+[CC BY 4.0](LICENSE): reuse the figures and data with credit. The quotations in the data (`quote_300`) are short excerpts from their publishers, kept so each row can be checked against its source.
+
+## Corrections
+
+Open an issue naming the `row_id` and the source.

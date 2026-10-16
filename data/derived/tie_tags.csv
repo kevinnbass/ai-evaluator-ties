@@ -1,0 +1,527 @@
+# What each figure-1 tie line is, one tag per (line, cited row) from [pack file]; words are the row's own (lane TT1, with its supervising review's three changes audit A147a's and A148a's dispositions and TT2's tags for the lanes ED109-ED117 rows and TT3's changes on audit A151a and TT4's, TT5's and TT6's tags for the signatories' ties (FL1, SCJ2), REVIEW.md; PLAN A8 entry 197; TT12's tags for lane ED205's METR rows, [pack file], PLAN A8 entry 229).
+kind,source,target,row_id,tag,words
+government,ukaisi,irregular,WGV092,public contract,DSIT awarded a contract
+government,ukaisi,irregular,WGV093,public contract,DSIT awarded a contract
+government,ukaisi,cip,WGV822,agreement,further agreements with The Center for AI Safety and The Collective Intelligence Project
+government,ukaisi,cip,WGV822,advises the source,advising on areas of AI development and risks
+government,ukaisi,faculty,WGV731,public contract,"new contracts with Advai, Gryphon Scientific and Faculty AI"
+government,ukaisi,faculty,WGV740,public contract,"value of contract is printed as £1,054,475"
+government,ukaisi,faculty,WGV741,public contract,"the awarded total is £298,630"
+government,caisi,securebio,WGV164,public contract,USAspending contract SECUREBIO INC 1333ND26FNB100001
+government,caisi,openmined,WGV144,agreement,has signed a collaborative research and development agreement (CRADA) with OpenMined
+government,ukaisi,cais,WGV857,agreement,further agreements with The Center for AI Safety and The Collective Intelligence Project
+government,ukaisi,cais,WGV857,advises the source,advising on areas of AI development and risks
+government,ukaisi,scale,WGV094,public contract,DSIT awarded a contract
+government,ukaisi,deloitte,WGV749,public contract,records a services contract
+government,caisi,deloitte,WGV750,agreement,USAspending award profile for PIID 1333ND25GNB100002
+tie K8,openai,stanfordnlp,WFN693,named funder or supporter,who supported CRFM’s work
+tie K8,openai,stanfordnlp,WLB0018,API credits,OpenAI with API credits
+tie K8,microsoft,stanfordnlp,WFN693,named funder or supporter,who supported CRFM’s work
+tie K8,microsoft,stanfordnlp,WLB0019,API credits,Microsoft with API credits
+tie K8,microsoft,stanfordnlp,WLB0019,compute,API credits and compute
+tie K8,google,stanfordnlp,WFN693,named funder or supporter,who supported CRFM’s work
+tie K8,google,stanfordnlp,WFN694,named funder or supporter,lists Google among Supporters
+tie K8,google,stanfordnlp,WLB0020,compute,lists Google with compute
+tie K7,anthropic,stanfordnlp,WLB0017,API credits,Anthropic with API credits
+tie K7,anthropic,ukaisi,WLB0030,external evaluation,UK AISI in its testing of Claude Mythos 5
+tie K7,anthropic,ukaisi,WLB0070,external evaluation,testing an Anthropic model
+tie K7,anthropic,ukaisi,WLB0386,pre-deployment testing,UK AISI for pre-deployment testing of Claude Opus 4
+tie K7,anthropic,ukaisi,WLB0806,red-teaming,the UK AI Safety Institute for red teaming
+tie K8,openai,ukaisi,WLB0371,pre-deployment testing,UK AISI on pre-deployment testing
+tie K8,openai,ukaisi,WLB0375,external evaluation,External Evaluations for Alignment – UK AISI
+tie K7,anthropic,caisi,WLB0043,external evaluation,model was conducted by the US AI Safety Institute
+tie K7,anthropic,caisi,WLB0383,pre-deployment testing,Pre-deployment testing of new Claude 3.5 Sonnet was conducted by US AISI
+tie K7,anthropic,caisi,WLB0385,pre-deployment testing,Pre-deployment testing of Claude Opus 4 was conducted by the US AI Safety Institute
+tie K8,openai,caisi,WLB0369,pre-deployment testing,CAISI on pre-deployment testing
+tie K8,openai,caisi,WLB0451,pre-deployment testing,early access to gpt-5-thinking
+tie K8,openai,caisi,WLB0451,model access,provided early access to gpt-5-thinking
+tie K8,openai,caisi,WLB0451,agreement,"newly signed, updated agreement"
+tie K7,anthropic,irregular,WLB0191,evaluation partnership,partnered with Pattern Labs on cybersecurity evaluations
+tie K7,anthropic,irregular,WLB0191,external evaluation,cybersecurity evaluations of Claude Opus 4 and Claude Sonnet 4
+tie K8,openai,irregular,WLB0209,external evaluation,evaluated OpenAI o3 and o4-mini
+tie K8,openai,irregular,WLB0261,external evaluation,evaluating o3 and o4-mini on cyberoffensive challenges
+tie K8,openai,irregular,WLB0270,external evaluation,External evaluations by Irregular
+tie K8,openai,irregular,WLB0271,external evaluation,Irregular evaluated the model on cyberoffensive challenges
+tie K8,openai,irregular,WLB0273,external evaluation,third-party testing with Irregular
+tie K8,openai,irregular,WLB0363,external evaluation,Pattern Labs evaluated o3 and o4-mini
+tie K8,openai,irregular,WLB0367,external evaluation,Pattern Labs evaluated gpt-5-thinking
+tie K8,openai,irregular,WLB0370,external evaluation,External Evaluations for Cyber Capabilities - Irregular
+tie K8,openai,irregular,WLB0376,external evaluation,Irregular evaluated Astra
+tie K5,macroscopic,redwood,WFN2702,grantee,Macroscopic Ventures grants list: Redwood Research
+tie K7,anthropic,redwood,WLB0188,model access,Anthropic provided employee-level model access
+tie K7,anthropic,redwood,WLB0189,advises the source,advises AI companies including Google DeepMind and Anthropic
+tie K8,openai,redwood,WLB0855,datasets and staff access,OpenAI facilitated conversations with staff and provided datasets
+tie K7,anthropic,arc,WLB0192,external evaluation,ARC's safety audits of Anthropic models
+tie K8,openai,arc,WLB0803,pre-deployment testing,early access to multiple versions of the GPT-4 model
+tie K8,openai,arc,WLB0803,model access,granted the Alignment Research Center (ARC) early access
+tie K8,openai,arc,WLB0803,red-teaming,as part of its expert red teaming
+tie K7,anthropic,cip,WLB0570,partner,Funders and Partners page Partners section
+tie K7,anthropic,cip,WLB1857,evaluations being built together,working with Karya and the Collective Intelligence Project to build evaluations
+tie K7,anthropic,cip,WLB1858,partner,"Our partners include OpenAI, Anthropic"
+tie K7,anthropic,cip,WLB1859,research collaboration,our CCAI project with Anthropic
+tie K7,anthropic,cip,WLB1860,evaluation partnership,"in partnership with Anthropic and Karya, the Collective Intelligence Project will launch a multilingual evaluation"
+tie K7,anthropic,cip,WLB1863,joint pilot,"The Weval pilot page states Analysis by The Collective Intelligence Project and prints February 2026; it links to https://cip.org/, and its In partnership with line prints Karya and an Anthropic logo"
+tie K8,openai,cip,WLB1864,partner,partners include OpenAI
+tie K8,openai,cip,WLB1864,advises the source,supported and advised on the creation of OpenAI’s Democratic Inputs to AI grant program
+tie K8,openai,cip,WLB1865,partner,organizational-partners list includes the line OpenAI
+tie K8,microsoft,cip,WLB1869,partner,in partnership with Karya and Microsoft Research
+tie K8,meta,cip,WLB1878,partner,partners including Meta
+tie K8,openai,faculty,WLB0360,red-teaming,Faculty among red-teaming organizations
+tie K7,anthropic,faculty,WLB0387,evaluations built together,worked with Faculty.ai to develop evaluations
+tie K7,anthropic,faculty,WLB0710,evaluation partnership,The partnership will be led by Faculty
+tie K7,anthropic,faculty,WLB0717,evaluation partnership,its partnership with Anthropic to build a team of embedded evaluators at Anthropic
+tie K7,anthropic,faculty,WLB0718,evaluation partnership,Faculty is joining forces with Anthropic as embedded evaluators
+tie K7,anthropic,faculty,WLB0786,evaluations built together,worked with Faculty.ai to develop several evaluations
+tie K7,anthropic,faculty,WLB0787,evaluations built together,worked with to develop short-horizon computational biology evaluations
+tie K7,anthropic,faculty,WLB0788,external evaluation,Faculty.ai evaluations testing multi-step pathogen analysis/engineering tasks
+tie K7,anthropic,faculty,WLB0789,evaluation partnership,partnership with Accenture on independent evaluation of frontier AI will be led by Faculty
+tie K5,schmidt,epoch,WFN298,named funder or supporter,lists Schmidt Sciences for a FrontierMath: Open Problems pilot
+tie K8,openai,epoch,WFN786,funding,provided both the necessary funding and technical expertise
+tie K8,openai,epoch,WFN786,evaluations built together,"partnered with OpenAI, who provided both the necessary funding and technical expertise to develop the FrontierMath benchmark"
+tie K8,openai,epoch,WLB0302,commissioned work,OpenAI commissioned Epoch AI to produce 300 math questions
+tie K8,openai,epoch,WLB0302,funding,OpenAI provided the necessary funding
+tie K8,openai,epoch,WLB0302,evaluations built together,OpenAI provided the necessary funding and technical expertise
+tie K7,anthropic,epoch,WLB0393,pre-deployment testing,Epoch AI tested Claude Mythos Preview prior to release
+tie K8,gdm,epoch,WLB0835,commissioned work,Google DeepMind commissioned an in-depth evaluation
+tie K8,gdm,epoch,WLB0835,external evaluation,evaluation of the math capabilities of Gemini Deep Think
+tie K8,xai,epoch,WLB0836,commissioned work,xAI commissioned an in-depth evaluation
+tie K8,xai,epoch,WLB0836,external evaluation,evaluation of the math capabilities of Grok 4
+tie K5,rethink,epoch,WRL0002,fiscal sponsorship,its Special Projects team fiscally sponsored seven projects
+tie K5,rethink,epoch,WRL0003,fiscal sponsorship,continuing to fiscally sponsor
+tie K5,rethink,epoch,WRL0034,fiscal sponsorship,RP is continuing to fiscally sponsor
+tie K5,schmidt,metr,WFN2625,named funder or supporter,lists Schmidt Sciences among supporters
+tie K7,anthropic,metr,WLB0057,partner,partnered with three research groups including METR
+tie K7,anthropic,metr,WLB0060,red-teaming,METR has independently red-teamed
+tie K7,anthropic,metr,WLB0074,partner,We partnered with three research groups
+tie K7,anthropic,metr,WLB1937,tokens,"OpenAI, Anthropic, and xAI have provided access and tokens"
+tie K7,anthropic,metr,WLB1937,model access,"OpenAI, Anthropic, and xAI have provided access"
+tie K8,amazon,metr,WLB0215,external review,Model Evaluation & Threat Research (METR) for Automated AI R&D) reviewed results
+tie K8,openai,metr,WLB0298,tokens,"OpenAI, Anthropic, and xAI have provided access and tokens"
+tie K8,openai,metr,WLB0298,model access,"OpenAI, Anthropic, and xAI have provided access"
+tie K8,xai,metr,WLB0298,tokens,"OpenAI, Anthropic, and xAI have provided access and tokens"
+tie K8,xai,metr,WLB0298,model access,"OpenAI, Anthropic, and xAI have provided access"
+tie K7,anthropic,securebio,WLB0046,evaluations built together,task-based agentic evaluations were developed with SecureBio
+tie K7,anthropic,securebio,WLB0050,external review,pilot external reviews with SecureBio
+tie K7,anthropic,securebio,WLB0054,evaluations built together,long-form virology tasks developed with SecureBio
+tie K7,anthropic,securebio,WLB0067,external review,external review of the chemical and biological risk sections of Anthropic’s Risk Report: February 2026
+tie K7,anthropic,securebio,WLB0388,evaluations built together,Task-based agentic evaluations developed with SecureBio
+tie K7,anthropic,securebio,WLB0395,external review,pilot external reviewer of the chemical and biological risk sections
+tie K8,openai,securebio,WLB0373,pre-deployment testing,SecureBio evaluated pre-release capability
+tie K8,openai,securebio,WPO0087,pre-deployment testing,SecureBio biosecurity pre-release assessment of OpenAI GPT-6 Astra
+tie K5,fmf_aisf,farai,WFN2605,named funder or supporter,"the AI Safety Fund (AISF), supported by the Frontier Model Forum"
+tie K8,openai,farai,WLB0211,red-teaming,FAR.AI conducted 80 hours of red-teaming
+tie K8,openai,farai,WLB0366,red-teaming,FAR.AI conducted 80 hours of red-teaming
+tie K8,google,openmined,WFN2911,funding,"Google, Microsoft, Twitter/X, and Meta/PyTorch for their early funding"
+tie K8,microsoft,openmined,WFN2912,funding,"Google, Microsoft, Twitter/X, and Meta/PyTorch for their early funding"
+tie K8,microsoft,openmined,WLB1851,partner,partnership with Microsoft as part of the Christchurch Call Initiative on Algorithmic Outcomes
+tie K8,meta,openmined,WFN2913,funding,"Google, Microsoft, Twitter/X, and Meta/PyTorch for their early funding"
+tie K8,meta,openmined,WLB1852,partner,partnering with Udacity and OpenMined to create a course
+tie K7,anthropic,openmined,WLB1844,joint pilot,ran a pilot in partnership with staff from the UK AI Safety Institute and Anthropic
+tie K7,anthropic,openmined,WLB1844,model access,an open-source model (provided by Anthropic as a proxy for their models)
+tie K7,anthropic,openmined,WLB1845,joint pilot,OpenMined partnered with the UK AI Safety Institute and Anthropic
+tie K7,anthropic,openmined,WLB1845,model access,Anthropic provided the AI model
+tie K7,anthropic,openmined,WLB1846,joint pilot,in 2024 OpenMined pilot tested the PySyft Datasite architecture with the UK AI Safety Institute and Anthropic
+tie K8,gdm,openmined,WLB1848,joint pilot,double-blind pilot with OpenMined
+tie K8,gdm,openmined,WLB1849,joint pilot,Gemini 2.5 Flash Lite pilot using PySyft
+tie K8,gdm,openmined,WLB1850,client,PySyft has been used by Google DeepMind
+tie K7,anthropic,transluce,WLB0198,model access,"privileged access from OpenAI, Anthropic, and Google DeepMind"
+tie K8,openai,transluce,WLB0199,model access,"privileged access from OpenAI, Anthropic, and Google DeepMind"
+tie K8,openai,transluce,WLB0212,pre-deployment testing,During pre-release testing
+tie K8,openai,transluce,WLB0306,pre-deployment testing,During pre-release testing
+tie K8,gdm,transluce,WLB0200,model access,"privileged access from OpenAI, Anthropic, and Google DeepMind"
+tie K7,anthropic,apollo,WLB0066,red-teaming,pilot red-teaming campaign against Anthropic’s auto mode
+tie K7,anthropic,apollo,WLB0384,commissioned work,Anthropic contracted with Apollo Research to assess
+tie K7,anthropic,apollo,WLB0384,external evaluation,assess an early Claude Opus 4 snapshot
+tie K8,openai,apollo,WLB0204,external evaluation,evaluated scheming capabilities in o1 models
+tie K8,openai,apollo,WLB0205,pre-deployment testing,test the o1 model before public deployment
+tie K8,openai,apollo,WLB0205,evaluation partnership,partnered with OpenAI to test the o1 model
+tie K8,openai,apollo,WLB0210,external evaluation,Apollo Research evaluated o3 and o4-mini
+tie K8,openai,apollo,WLB0257,external evaluation,Apollo Research to add an additional layer of validation for key risks
+tie K8,openai,apollo,WLB0259,external evaluation,Apollo Research evaluated scheming capabilities in o1 models
+tie K8,openai,apollo,WLB0262,external evaluation,Apollo Research evaluated those models
+tie K8,openai,apollo,WLB0264,external evaluation,Apollo Research evaluated GPT-4.5
+tie K8,openai,apollo,WLB0267,external evaluation,External Evaluations by Apollo Research
+tie K8,openai,apollo,WLB0272,external evaluation,Apollo Research conducted a full evaluation of gpt-5.2-thinking
+tie K8,openai,apollo,WLB0299,pre-deployment testing,test their o1 model before public deployment
+tie K8,openai,apollo,WLB0299,evaluation partnership,partnered with OpenAI to test their o1 model
+tie K8,openai,apollo,WLB0300,partner,partnered with OpenAI to study anti-scheming interventions
+tie K8,openai,apollo,WLB0355,external evaluation,to add an additional layer of validation for key risks
+tie K8,openai,apollo,WLB0357,red-teaming,lists Apollo Research among red-teaming organizations
+tie K8,openai,apollo,WLB0362,external evaluation,Apollo Research evaluated o3 and o4-mini
+tie K8,openai,apollo,WLB0365,external evaluation,External Evaluations by Apollo Research
+tie K8,openai,apollo,WLB0372,external evaluation,External Evaluations for Sandbagging - Apollo Research
+tie K8,openai,apollo,WLB0374,external evaluation,External Evaluations for Alignment - Apollo Research
+tie K5,rethink,apollo,WRL0001,fiscal sponsorship,in 2023 we fiscally sponsored
+tie K5,rethink,apollo,WRL0004,administrative support,provided administrative and strategic support to nine early-stage initiatives such as Apollo Research
+tie K5,rethink,apollo,WRL0005,fiscal sponsorship,Apollo Research as a previously sponsored project
+tie K5,rethink,apollo,WRL0032,fiscal sponsorship,a fiscally sponsored project of Rethink Priorities
+tie K5,rethink,apollo,WRL0033,fiscal sponsorship,in 2023 it fiscally sponsored
+tie K5,saif,apollo,WEQ202,investment,"further investments from Juniper Ventures, Macroscopic Ventures, Common Metal, SAIF"
+tie K5,saif,apollo,WEQ203,portfolio company,lists Apollo Research in the portfolio
+tie K5,saif,apollo,WEQ204,investment,names SAIF among further investments in its seed round
+tie K8,amazon,nemesys,WLB0214,external review,independent auditor for CBRN
+tie K8,openai,cais,WFN3088,funding,"prints 333,333 to Center for AI Safety Inc"
+tie K8,openai,cais,WFN3089,funding,"prints 333,333 to Center for AI Safety Inc"
+tie K8,openai,cais,WFN3446,funding,"prints 333,333 to Center for AI Safety Inc"
+tie K5,manifund,equistamp,WFN2730,fiscal sponsorship,making this a fiscal sponsorship arrangement
+tie K7,anthropic,scale,WLB0002,research collaboration,"a collaboration between researchers at Anthropic, Scale AI"
+tie K8,xai,scale,WLB0295,external evaluation,evaluations conducted by Scale AI
+tie K8,xai,scale,WLB0295,evaluation partnership,lists Scale AI among evaluation partners
+tie K8,meta,scale,WEQ259,investment,significant new investment from Meta Platforms
+tie K8,meta,scale,WEQ288,investment,Meta is pumping $14.3 billion into Scale AI as part of the deal
+tie K8,meta,scale,WEQ312,investment,"a significant new investment from Meta Platforms, Inc."
+tie K8,meta,scale,WEQ313,investment,Meta will hold a 49% stake
+tie K8,meta,scale,WEQ314,investment,Meta invested about $14.3 billion for a 49% stake
+tie K8,amazon,huggingface,WEQ289,investment,"Series D with participation from Google, Amazon"
+tie K8,amazon,huggingface,WEQ290,investment,names Amazon among participants in the $235 million Series D
+tie K8,google,huggingface,WEQ289,investment,"Series D with participation from Google, Amazon"
+tie K7,anthropic,averi,WLB0193,API credits,"API credits as donations or compensation from Amazon, Anthropic"
+tie K8,amazon,averi,WLB0194,API credits,API credits as donations or compensation from named labs including Amazon
+tie K8,amazon,averi,WLB0347,API credits,API credits from Amazon
+tie K8,gdm,averi,WLB0195,API credits,API credits as donations or compensation from named labs including Google DeepMind
+tie K8,gdm,averi,WLB0254,joint pilot,"double-blind evaluation proof of concept with Google DeepMind, OpenMined, and AVERI"
+tie K8,gdm,averi,WLB0348,API credits,API credits from Google DeepMind
+tie K8,microsoft,averi,WLB0196,API credits,API credits as donations or compensation from named labs including Microsoft
+tie K8,microsoft,averi,WLB0349,API credits,API credits from Microsoft
+tie K8,openai,averi,WLB0197,API credits,API credits as donations or compensation from named labs including OpenAI
+tie K8,openai,averi,WLB0350,API credits,API credits from OpenAI
+tie K8,thinking_machines,averi,WLB0351,API credits,Thinking Machines Lab among companies from which it has received API credits
+tie K5,macroscopic,grayswan,WFN2430,portfolio company,Impact Investments section names Gray Swan
+tie K8,openai,grayswan,WLB0359,red-teaming,Gray Swan AI as a red-teaming organization
+tie K8,openai,grayswan,WLB0377,external evaluation,Gray Swan evaluated Astra’s susceptibility to indirect prompt injection
+tie K7,anthropic,grayswan,WLB0420,red-teaming,Gray Swan ran an automated attacker
+tie K7,anthropic,grayswan,WLB0805,red-teaming,thanks Gray Swan for red teaming
+tie K8,gdm,grayswan,WLB0433,red-teaming,partnered with Gray Swan to conduct an Automated Cyber Red Teaming Evaluation
+tie K8,gdm,grayswan,WLB0433,evaluation partnership,GDM partnered with Gray Swan to conduct
+tie K7,anthropic,deloitte,WLB0389,red-teaming,Expert red-teaming conducted by Deloitte
+tie K5,schmidt,princetonhal,WFN3048,named funder or supporter,Funding section names Schmidt Sciences among the funders
+tie K5,schmidt,princetonhal,WFN3049,named funder or supporter,work is supported by Schmidt Sciences
+tie K5,schmidt,princetonhal,WFN3050,funding,acknowledges funding from Schmidt Sciences
+tie K8,openai,princetonhal,WLB0026,API credits,OpenAI and Google for providing API credits
+tie K8,openai,princetonhal,WLB0027,compute credits,OpenAI and Google for providing compute credits
+tie K8,openai,princetonhal,WLB1897,API credits,OpenAI and Google for providing API credits
+tie K8,openai,princetonhal,WLB1898,compute credits,OpenAI and Google for providing compute credits
+tie K8,openai,princetonhal,WLB1899,API credits,OpenAI for providing API credits
+tie K8,google,princetonhal,WLB0026,API credits,OpenAI and Google for providing API credits
+tie K8,google,princetonhal,WLB0027,compute credits,OpenAI and Google for providing compute credits
+tie K8,google,princetonhal,WLB1897,API credits,OpenAI and Google for providing API credits
+tie K8,google,princetonhal,WLB1898,compute credits,OpenAI and Google for providing compute credits
+tie K8,openai,haizelabs,WLB0358,red-teaming,Haize Labs as a red-teaming organization
+tie K7,anthropic,haizelabs,WLB0577,client,list of clients Anthropic
+tie K7,anthropic,haizelabs,WLB0578,client,systems are used by the likes of Anthropic
+tie K7,anthropic,haizelabs,WLB0804,red-teaming,thanks Haize Labs for red teaming
+tie K7,anthropic,accenture,WFN2783,funding commitment,Anthropic will fund Accenture's work directly
+tie K7,anthropic,accenture,WLB0709,evaluation partnership,partnering with Accenture on independent evaluation of frontier AI
+tie K7,anthropic,accenture,WLB0713,funding commitment,Anthropic will fund Accenture's work directly
+tie K7,anthropic,accenture,WLB0714,partner,Our partnership is non-exclusive
+tie K7,anthropic,accenture,WLB0715,evaluation partnership,partnering to establish a team of embedded evaluators
+tie K7,anthropic,accenture,WLB0719,evaluation partnership,partnering to establish a team of embedded evaluators
+tie K7,anthropic,accenture,WLB0721,business partnership,forming the Accenture Anthropic Business Group
+tie K7,anthropic,accenture,WLB0722,business partnership,forming the Accenture Anthropic Business Group
+tie K7,anthropic,accenture,WLB0723,business partnership,co-invest in the launch of a Claude Center of Excellence inside Accenture
+tie K7,anthropic,accenture,WLB0724,business partnership,"a new solution powered by Claude, Anthropic's AI model"
+tie K7,anthropic,accenture,WLB0725,business partnership,practitioners trained to deploy and deliver Claude-powered solutions
+tie K7,anthropic,accenture,WLB0742,evaluation partnership,Anthropic embedded evaluation partnership
+tie K7,anthropic,accenture,WLB0743,business partnership,forming the Accenture Anthropic Business Group
+tie K7,anthropic,accenture,WLB0744,business partnership,Accenture developers will be using Claude Code
+tie K7,anthropic,accenture,WLB0745,business partnership,"the co-selling support, the shared investment"
+tie K7,anthropic,accenture,WLB0746,business partnership,Accenture engineers will be trained as specialists in using Anthropic's models on AWS
+tie K7,anthropic,accenture,WLB0790,evaluation partnership,partnering with Accenture on independent evaluation of frontier AI
+tie K7,anthropic,accenture,WLB0790,funding commitment,Anthropic will fund Accenture's work directly
+tie K7,anthropic,accenture,WLB0791,evaluation partnership,partnering to establish a team of embedded evaluators
+tie K8,microsoft,accenture,WLB1234,business partnership,support the joint Accenture–Avanade Copilot practice
+tie K8,amazon,accenture,WLB1260,business partnership,AWS provides advanced AI and cloud services as well as dedicated resources to help Accenture build and deploy differentiated solutions
+tie K5,saif,aiuc,WEQ422,portfolio company,lists Artificial Intelligence Underwriting Company as a portfolio company
+tie K7,anthropic,wavestone,WLB0801,partner,A strong partnership with leading AI vendors
+tie K7,anthropic,signaturescience,WLB0390,evaluations built together,"agentic evaluations developed with SecureBio, Deloitte, and Signature Science"
+tie K8,openai,signaturescience,WLB0426,expert engagement,OpenAI engaged biosecurity and chemistry experts from Signature Science
+tie K7,anthropic,meridianlabs,WLB1884,project handover,Anthropic has handed over Petri's development to Meridian Labs
+tie K7,anthropic,meridianlabs,WLB1885,external evaluation,Petri alignment audits are included in recent Anthropic model cards
+tie K7,anthropic,transluce,WLB0198,external evaluation,Transluce mental-health evaluation
+tie K8,openai,transluce,WLB0199,external evaluation,Transluce mental-health evaluation
+tie K8,gdm,transluce,WLB0200,external evaluation,Transluce mental-health evaluation
+tie K8,openai,metr,WLB2103,tokens,provided access and tokens
+tie K8,openai,metr,WLB2103,model access,have provided access
+tie K8,xai,metr,WLB2103,tokens,provided access and tokens
+tie K8,xai,metr,WLB2103,model access,have provided access
+tie K8,openai,securebio,WLB1945,benchmark used by the source,350 virology troubleshooting questions from SecureBio
+tie K8,meta,scale,WLB2055,business partnership,expand Scale and Meta's commercial relationship
+tie K8,meta,scale,WLB2056,evaluations built together,collaborated with Scale AI to create SAVE-Bench Multi-Turn
+tie K8,meta,scale,WLB2056,benchmark used by the source,FORTRESS as a private benchmark from Scale AI
+tie K8,google,huggingface,WLB2014,partner,strategic partnership with Google Cloud
+tie K8,openai,grayswan,WLB1944,red-teaming,available for jailbreaking in the Gray Swan Arena
+tie K8,openai,grayswan,WLB1944,model access,make the o3-mini-near-final-checkpoint model available
+tie K7,anthropic,meridianlabs,WLB2198,pre-deployment testing,Conducting pre-deployment testing using our tools
+tie K8,openai,signaturescience,WLB2197,expert engagement,OpenAI engaged biosecurity and chemistry experts from Signature Science
+tie K8,openai,signaturescience,WLB2197,external evaluation,the experts designed scenarios and assessed model interactions
+tie K8,gdm,ukaisi,WLB1996,model access agreement,Sharing access to our proprietary models
+tie K8,gdm,ukaisi,WLB2006,evaluation partnership,partnered with the UK AISI since its inception in November 2023 to test our most capable models
+tie K8,gdm,ukaisi,WLB2006,external evaluation,to test our most capable models
+tie K8,meta,faculty,WLB2062,evaluations built together,developed by Meta in collaboration with Faculty
+tie K8,gdm,apollo,WLB2007,evaluation partnership,partner with other external experts like Apollo Research
+tie K8,gdm,apollo,WLB2007,external evaluation,to conduct extensive testing and evaluation of our models
+tie K8,google,deloitte,WLB2033,partner,Deloitte's homepage alliances list names Google
+tie K8,xai,lmarena,WLB2105,external evaluation,privately battle-testing on the Search and Text Arenas
+tie K8,nvidia,irregular,WLB2152,uses the source's technology,names Irregular among organizations working with Open Agent Safety Platform technologies
+tie K8,nvidia,scale,WLB2151,uses the source's technology,working with NVIDIA to incorporate NVIDIA Open Agent Safety Platform technologies
+tie K8,nvidia,huggingface,WLB2150,uses the source's technology,lists Hugging Face among organizations working with NVIDIA Open Agent Safety Platform technologies
+tie K8,nvidia,deloitte,WFN3871,partner,NVIDIA's 2025 Consulting Partner of the Year for EMEA
+tie K8,nvidia,deloitte,WLB2153,uses the source's technology,names Deloitte among organizations working with NVIDIA Open Agent Safety Platform technologies
+tie K8,nvidia,deloitte,WLB2154,business partnership,activating a next-generation AI supercomputing platform in collaboration with NVIDIA
+tie K8,nvidia,deloitte,WLB2155,business partnership,Deloitte collaborates with NVIDIA on the NVIDIA Enterprise AI Factory validated design
+tie K8,nvidia,accenture,WLB2157,uses the source's technology,among the over 100 organizations working with NVIDIA Open Agent Safety Platform technologies
+tie K8,nvidia,mlcommons,WLB2158,member,calls NVIDIA a founding member of MLCommons
+tie K8,meta,scale,WLB2057,benchmark used by the source,FORTRESS is a private benchmark from Scale AI
+tie K8,meta,irregular,WLB2058,benchmark used by the source,a set of atomic challenges developed by Irregular test isolated offensive skills
+tie K8,meta,securebio,WLB2059,benchmark used by the source,evaluations developed by SecureBio and the Center for AI Safety are part of the biosecurity suite
+tie K8,meta,grayswan,WLB2063,red-teaming,GraySwan ran prompt-injection attacks using their private Agent Red Teaming benchmark
+tie K8,meta,grayswan,WLB2063,pre-deployment testing,before the Muse Spark 1.1 launch
+tie K8,amazon,metr,WLB0296,joint pilot,"partnered with OpenAI, Anthropic, Google DeepMind, Meta and Amazon to pilot frontier risk assessments"
+tie K8,amazon,metr,WLB0296,model access,these companies have also provided access
+tie K8,amazon,metr,WLB0296,tokens,these companies have also provided access and tokens
+tie K8,gdm,accenture,WLB0761,model access agreement,"Google DeepMind will provide early access to its frontier models, including the Gemini family, to Accenture in the Gemini Enterprise Acceleration Program"
+tie K8,gdm,accenture,WLB1214,model access agreement,"those partners will receive early access to its frontier models, including the Gemini family"
+tie K8,gdm,accenture,WLB1214,partner,"names Accenture with Bain & Company, BCG, Deloitte, and McKinsey as the consultancies it is partnering with"
+tie K8,gdm,cais,WLB0818,research collaboration,"work on bypassing safety guardrails was done in collaboration with researchers from Carnegie Mellon University, Bosch Center for AI, and Google DeepMind"
+tie K8,gdm,deloitte,WLB2030,partner,names Deloitte among the consultancies Google DeepMind is joining forces with
+tie K8,gdm,epoch,WLB0303,external evaluation,Google DeepMind (2026 Evaluating the AI co-mathematician on FrontierMath
+tie K8,gdm,epoch,WLB0303,research collaboration,2024/25 Joint report
+tie K8,gdm,metr,WLB0296,joint pilot,"partnered with OpenAI, Anthropic, Google DeepMind, Meta and Amazon to pilot frontier risk assessments"
+tie K8,gdm,metr,WLB0296,model access,these companies have also provided access
+tie K8,gdm,metr,WLB0296,tokens,these companies have also provided access and tokens
+tie K8,gdm,mlcommons,WLB0547,joint pilot,"participated in a first double-blind evaluation proof of concept with Google DeepMind, OpenMined, and AVERI of a closed-weight model using AILuminate"
+tie K8,gdm,redwood,WLB0190,advises the source,advises AI companies including Google DeepMind and Anthropic on practices for assessing and mitigating risks from misaligned AI agents
+tie K8,gdm,redwood,WLB0281,advises the source,Gemini 3.7 Flash FSF report names Redwood Research (with UK AISI) as external advisors
+tie K8,gdm,saferai,WLB0309,research collaboration,partnered with Google DeepMind researchers on goal-directedness evaluations
+tie K8,google,accenture,WLB0748,business partnership,Accenture and Google Cloud launched the Accenture Gemini Enterprise Business Group
+tie K8,google,accenture,WLB0750,business partnership,Accenture and Google Cloud Launch Joint Generative AI Center of Excellence
+tie K8,google,cip,WFN2989,named funder or supporter,lists Google.org under the heading To our funding partners
+tie K8,google,cip,WLB0571,named funder or supporter,CIP's Funders section includes a google.org.png image linking to https://google.org/
+tie K8,google,cip,WLB0571,partner,Its Partners section includes a Jigsaw logo linking to https://jigsaw.google.com
+tie K8,google,metr,WLB0488,joint pilot,"METR conducted a pilot exercise to assess misalignment risks from AI agents used inside frontier AI developers, with participation from Anthropic, Google, Meta, and OpenAI"
+tie K8,google,metr,WLB0488,model access,each participant provided access to their most capable internal model(s)
+tie K8,google,mlcommons,WLB0909,member,"founding members include Google LLC, Facebook AI, and Microsoft"
+tie K8,google,openmined,WLB2021,partner,Partnering with Google to make differential privacy more widely accessible
+tie K8,google,wavestone,WLB0802,partner,Wavestone's strong partnership with leading AI vendors
+tie K8,meta,lne,WLB1706,partner or client,"the spectrum of LNE's partners and customers includes industrial players Thales, Dassault, Airbus, Facebook, and Numalis"
+tie K8,meta,metr,WLB0296,joint pilot,"partnered with OpenAI, Anthropic, Google DeepMind, Meta and Amazon to pilot frontier risk assessments"
+tie K8,meta,metr,WLB0296,model access,these companies have also provided access
+tie K8,meta,metr,WLB0296,tokens,these companies have also provided access and tokens
+tie K8,meta,metr,WLB0489,joint pilot,"METR conducted a pilot exercise to assess misalignment risks from AI agents used inside frontier AI developers, with participation from Anthropic, Google, Meta, and OpenAI"
+tie K8,meta,metr,WLB0489,model access,each participant provided access to their most capable internal model(s)
+tie K8,meta,mlcommons,WLB0909,member,"founding members include Google LLC, Facebook AI, and Microsoft"
+tie K8,meta,mlcommons,WLB2064,member,Meta is an active member of open consortiums including MLCommons
+tie K8,meta,mlcommons,WPO0330,evaluations being built together,"through its ongoing collaboration with MLCommons it is working alongside researchers, security experts, and industry peers to create a set of third-party tools for evaluating and mitigating a wide-range of possible risks"
+tie K8,meta,mlcommons,WRL0082,member,"lists Facebook, Menlo Park, CA among MLCommons Association members"
+tie K8,microsoft,mlcommons,WLB0909,member,"founding members include Google LLC, Facebook AI, and Microsoft"
+tie K8,microsoft,wavestone,WLB0802,partner,Wavestone's strong partnership with leading AI vendors
+tie K8,openai,accenture,WLB0747,business partnership,Accenture and OpenAI are collaborating to help enterprises bring agentic AI capabilities into the core of their business
+tie K8,openai,accenture,WLB1201,partner,Frontier Alliances partners including Accenture
+tie K8,openai,haizelabs,WLB1980,client,Haize Labs' homepage lists OpenAI among companies that rely on Haize Labs
+tie K8,openai,metr,WLB0296,joint pilot,"partnered with OpenAI, Anthropic, Google DeepMind, Meta and Amazon to pilot frontier risk assessments"
+tie K8,openai,metr,WLB0296,model access,these companies have also provided access
+tie K8,openai,metr,WLB0296,tokens,these companies have also provided access and tokens
+tie K8,xai,epoch,WLB0303,external evaluation,xAI 2025 Model Evaluations
+tie K8,xai,rand,WLB2104,expert engagement,"the listed biosecurity steps were identified in close collaboration with domain matter experts at SecureBio, NIST, RAND, and EBRC"
+tie K8,xai,securebio,WLB0408,evaluations built together,xAI developed an internal benchmark of benign and restricted biology and chemistry related queries in collaboration with SecureBio
+tie K8,xai,securebio,WLB0408,expert engagement,"xAI identified biosecurity steps in close collaboration with domain matter experts at SecureBio, NIST, RAND, and EBRC"
+tie K8,meta,irregular,WLB2201,commissioned work,Meta contracted with Irregular to conduct cybersecurity evaluations of pre-released models
+tie K8,meta,irregular,WLB2201,pre-deployment testing,asked Irregular to test a pre-released version of Muse Spark 1.1
+tie K8,meta,irregular,WLB2201,model access,Meta provides model access via API
+tie K8,meta,huggingface,WLB2202,partner,Meta has joined forces with Hugging Face and Scaleway to launch the AI Startup Program at STATION F
+tie K8,nvidia,huggingface,WLB2203,business partnership,NVIDIA and Hugging Face announced a partnership
+tie K8,xai,grayswan,WLB2200,client,shows the words TRUSTED BY: followed by a strip of logo images. One image file in that strip is named XAI-Logo.svg
+tie K8,nvidia,deloitte,WLB2204,business partnership,announces the Adopt 100 programme with NVIDIA
+tie K7,anthropic,caisi,WLB2214,agreement,announced agreements that enable formal collaboration on AI safety research
+tie K8,openai,caisi,WLB2215,agreement,announced agreements that enable formal collaboration on AI safety research
+tie K8,gdm,caisi,WLB2216,agreement,"announced new agreements with Google DeepMind, Microsoft and xAI"
+tie K8,microsoft,caisi,WLB2217,agreement,"announced new agreements with Google DeepMind, Microsoft and xAI"
+tie K8,xai,caisi,WLB2218,agreement,"announced new agreements with Google DeepMind, Microsoft and xAI"
+tie K8,nvidia,irregular,WLB2152,partner,names Irregular among NVIDIA partners offering AI infrastructure solutions
+tie K8,openai,epoch,WLB0303,evaluations built together,OpenAI (2026 FrontierMath Data Audit; 2026 FrontierMath: Open Problems Verifier; 2024/25 Developing the FrontierMath benchmark)
+tie K8,openai,epoch,WLB2349,commissioned work,commissioned by OpenAI
+tie K8,openai,epoch,WLB2349,evaluations built together,"completed and delivered FrontierMath Tier 4, a new tier of difficulty for its math benchmark"
+tie K8,openai,faculty,WLB0434,partner,have been a partner contributing to red teaming
+tie K8,openai,faculty,WLB0434,red-teaming,contributing to red teaming
+tie K8,openai,farai,WLB2400,external evaluation,FAR.AI conducted 40 hours of testing over 2 weeks
+tie K8,openai,farai,WFN4196,API credits,thanks OpenAI for providing API credits to support the research
+tie K8,openai,grayswan,WLB0534,named funder or supporter,"co-sponsorship from OpenAI, Anthropic, Google DeepMind and other labs helped boost the total prize pool to $171,800"
+tie K8,gdm,grayswan,WLB0534,named funder or supporter,"co-sponsorship from OpenAI, Anthropic, Google DeepMind and other labs helped boost the total prize pool to $171,800"
+tie K8,openai,huggingface,WLB2226,business partnership,"partnered ahead of launch with leading deployment platforms such as Azure, Hugging Face"
+tie K8,openai,lmarena,WFN4102,API credits,providing API credits to serve their models on Chatbot Arena
+tie K8,openai,metr,WLB0256,external evaluation,OpenAI worked with independent third party labs METR and Apollo Research to add validation for key risks from general autonomous capabilities
+tie K8,openai,metr,WLB0258,external evaluation,METR evaluated o1-preview/o1-mini for autonomous capabilities
+tie K8,openai,metr,WLB0258,model access,with access to o1-preview-early on 26 August
+tie K8,openai,metr,WLB0266,external evaluation,METR evaluated gpt-5-thinking for risks from autonomy over 3 weeks
+tie K8,openai,metr,WLB0266,model access,providing access to reasoning traces in some assessments
+tie K8,openai,metr,WLB0378,external evaluation,OpenAI worked with METR and Redwood Research to conduct a third-party assessment of model behavior during the incident
+tie K8,openai,metr,WLB0207,model access,OpenAI provided access to the final checkpoint and a railfree version via API
+tie K8,openai,metr,WLB0490,joint pilot,names OpenAI among participating labs
+tie K8,openai,mlcommons,WLB2253,member,OpenAI listed among MLCommons Members
+tie K8,openai,redwood,WLB0379,external evaluation,OpenAI also facilitated an independent review of model behavior conducted by METR and Redwood Research
+tie K8,openai,scale,WLB2303,red-teaming,OpenAI worked with external red teamers from its Red Teaming Network and Scale AI to test 4o image generation
+tie K8,openai,scale,WLB2303,partner,Scale partnered with OpenAI on early RLHF experiments
+tie K8,openai,scale,WLB2303,client,serves OpenAI
+tie K8,openai,securebio,WLB0368,external evaluation,External Evaluation for Bio Capabilities - SecureBio
+tie K8,openai,securebio,WLB2417,pre-deployment testing,independent pre-release assessment of OpenAI's GPT-5.6 Sol
+tie K8,openai,securebio,WLB2417,model access,"including a helpful-only railfree variant, with OpenAI's system-level biological risk content filters disabled for about 9 business days"
+tie K8,openai,securebio,WFN4212,funding,received compensation from OpenAI limited to covering the costs of the assessment
+tie K8,openai,securebio,WFN4213,funding,received compensation from OpenAI limited to the costs of this assessment
+tie K8,openai,signaturescience,WLB2435,expert engagement,OpenAI engaged biosecurity and chemistry experts from Signature Science
+tie K8,openai,signaturescience,WLB2436,external evaluation,biosecurity experts from Signature Science probed the pre-mitigation deep research model
+tie K8,openai,stanfordnlp,WLB2407,external evaluation,"for the access, support and/or credits required to evaluate their models"
+tie K8,openai,ukaisi,WLB0542,pre-deployment testing,UK/US AISI joint pre-deployment evaluation of OpenAI o1
+tie K8,google,accenture,WLB2335,client,it builds on momentum with clients such as YouTube
+tie K8,google,accenture,WLB2335,business partnership,YouTube partnered with Accenture and Google Cloud to deploy a Gemini Enterprise agent
+tie K8,gdm,farai,WLB2402,research collaboration,DeepMind took part in the organization's own programme by evaluating the submitted tasks on its models
+tie K8,gdm,irregular,WLB2251,benchmark used by the source,its evaluation set includes 50 non-public CTFs and environments sourced from Pattern Labs
+tie K8,gdm,irregular,WLB2251,client,"thanks Pattern Labs (Dan Lahav, Omer Nevo, Ofir Ohad, Saar Tochner) for access to their evaluation platform and library"
+tie K8,gdm,irregular,WLB2252,client,Google DeepMind researchers cited Irregular in their paper on emerging AI cyberattack capabilities and used its platform in it
+tie K8,google,lmarena,WFN4101,API credits,"providing API credits to serve their models on Chatbot Arena (graduated): Alibaba, Anthropic, Cohere, Databricks, Google"
+tie K8,google,lmarena,WFN4100,named funder or supporter,"This project is also partly supported by Accenture, AMD, Google, IBM, Intel, Microsoft"
+tie K8,google,mlcommons,WFN4097,named funder or supporter,"The AILuminate benchmarks would not be possible without our generous sponsors:"", followed by five logos: Google"
+tie K8,google,rand,WLB2332,client,"RAND's own list of clients and grantors, as updated April 6, 2021, names Google under the heading Industry"
+tie K8,google,rand,WLB2332,commissioned work,"commissioned one or more projects that were active in 2020 and that totaled at least $100,000"
+tie K8,google,rand,WLB2333,client,"RAND's own list of clients and grantors, as updated April 11, 2022, names Google under the heading Industry"
+tie K8,google,rand,WLB2333,commissioned work,"commissioned one or more projects that were active in 2021 and that totaled at least $100,000"
+tie K8,google,scale,WLB2305,client,"Meta's big investment in Scale AI may be giving some of the startup's customers pause, and that Google had planned to pay Scale AI $200 million this year"
+tie K8,meta,deloitte,WLB2223,business partnership,Meta is partnering with companies including Deloitte to bring Llama to government agencies
+tie K8,meta,deloitte,WLB2224,partner,"lists, in its A-to-Z list of alliance relationships, 'Meta Llama' and 'Meta Platforms, Inc.'"
+tie K8,meta,deloitte,WLB2225,commissioned work,the reports were commissioned by Meta and produced by Deloitte
+tie K8,meta,palisade,WLB2414,research collaboration,"shared code and data about guardrail stripping with collaborators, including Meta’s safety team"
+tie K8,meta,securebio,WLB2420,worked with,"under the heading 'Who We’ve Worked With', shows eight logos in this order: OpenAI, Anthropic, xAI, Meta"
+tie K8,meta,wik,WLB2336,commissioned work,reads 'WIK-Consult Report' and 'Study for Facebook'
+tie K8,meta,wik,WLB2337,commissioned work,"the client (Auftraggeber) as Facebook, the entity as WIK-Consult"
+tie K8,meta,mlcommons,WFN4098,named funder or supporter,"The AILuminate benchmarks would not be possible without our generous sponsors:"", followed by five logos: Google, Microsoft, Meta, NVIDIA and Qualcomm"
+tie K8,nvidia,accenture,WLB2357,business partnership,"Accenture and NVIDIA announced an expanded partnership, including Accenture's formation of a new NVIDIA Business Group"
+tie K8,nvidia,huggingface,WEQ248,acquisition agreement,"definitive agreement to acquire Hugging Face, Inc."
+tie K8,nvidia,huggingface,WEQ289,investment,"Series D with participation from Google, Amazon, Nvidia"
+tie K8,nvidia,lmarena,WLB2255,research collaboration,NVIDIA early-access collaboration with LMArena on GB200 NVL72
+tie K8,nvidia,lmarena,WLB2255,uses the source's technology,LMArena worked with NVIDIA DGX Cloud and Nebius AI Cloud to deploy its Prompt-to-Leaderboard model on NVIDIA GB200 NVL72
+tie K8,nvidia,mlcommons,WFN4099,named funder or supporter,sponsor of the AILuminate benchmarks
+tie K8,nvidia,scale,WLB2302,client,"Scale's homepage logo strip includes NVIDIA (alt 'NVIDIA, Enterprise')"
+tie K8,nvidia,scale,WEQ1250,investment,lists NVIDIA among existing investors participating
+tie K8,nvidia,stanfordnlp,WFN4206,compute,his research projects received NVIDIA Academic Compute Grants
+tie K8,google,rand,WLB2334,commissioned work,names Google under Industry among those that commissioned one or more projects active in 2020
+tie K8,meta,scale,WEQ1059,investment,names Meta among new investors
+tie K8,meta,scale,WEQ1060,investment,Meta completed an investment in Scale AI by acquiring a non-voting minority of its outstanding equity
+tie K8,meta,accenture,WLB2442,business partnership,"to bring Llama-based solutions to US allies, Meta's partners include Accenture"
+tie K8,meta,accenture,WLB2449,partner,"it developed partnerships with global partners like Accenture, Cognizant and Genpact"
+tie K8,meta,accenture,WLB2450,partner,is partnering with Accenture and the Association for Enterprise Opportunity to get these grants to the businesses
+tie K8,meta,accenture,WLB2451,partner,"in partnership with Accenture, Meta launched a report called Unlocking the Potential of SMBs in Climate Action"
+tie K8,meta,accenture,WLB2453,partner,Emirates Airline and Accenture served as the challenge's strategic partners
+tie K8,meta,accenture,WLB2447,client,together Droga5 and Accenture Interactive have created brand experiences for brands including Facebook
+tie K8,meta,lmarena,WLB2455,external evaluation,"Meta should have made it clearer that 'Llama-4-Maverick-03-26-Experimental' was a customized model to optimize for human preference, that LMArena is releasing 2,000+ head-to-head battle results for public review"
+tie K8,google,lmarena,WLB2464,pre-deployment testing,'nano-banana' was the codename used on LMArena for Google's newest image model during pre-release testing
+tie K8,google,lmarena,WLB2465,pre-deployment testing,the team introduced Nano Banana on LMArena in early August before the model officially launched
+tie K8,google,lmarena,WLB2468,pre-deployment testing,"an anonymous image model appeared on Arena on August 12, 2025 and became the most-voted model in Arena's history, and that it was built on Google Gemini and publicly released on August 26, 2025"
+tie K8,google,lmarena,WLB2467,research collaboration,citation styles were updated and standardized in collaboration with providers
+tie K8,openai,lmarena,WLB2467,research collaboration,citation styles were updated and standardized in collaboration with providers
+tie K8,openai,caisi,WLB0543,pre-deployment testing,US AISI joint pre-deployment evaluation of OpenAI o1
+tie K8,openai,irregular,WLB2473,commissioned work,"OpenAI hired Pattern Labs, now Irregular, to stress-test its models"
+tie K8,openai,irregular,WLB2473,payment for services,Anthropic and OpenAI pay the startup
+tie K8,google,scale,WLB2474,business partnership,"Scale and Google Cloud are publishing a joint reference architecture for running the Scale GenAI Portfolio (SGP) on Google Cloud, integrated with Gemini Enterprise"
+tie K8,google,scale,WLB2475,payment for services,Google spent some $150 million on Scale AI's services
+tie K8,google,scale,WLB2475,client,"Google, Scale AI's largest customer"
+tie K8,openai,scale,WLB2476,payment for services,it spends far less money than Google
+tie K8,openai,scale,WLB2476,client,"will continue to work with Scale AI, as one of its many data vendors"
+tie K8,meta,apollo,WLB2477,external evaluation,Apollo Research conducted third-party evaluations to assess whether Muse Spark spontaneously engages in covert actions
+tie K8,meta,irregular,WLB2478,external evaluation,Irregular independently evaluated Muse Spark using a set of private atomic challenges
+tie K8,meta,scale,WLB2479,external evaluation,ScaleAI independently evaluated Muse Spark on the private sets of FORTRESS
+tie K8,meta,grayswan,WLB2480,red-teaming,additionally ran prompt injection attacks using their private Agent Red Teaming (ART) benchmark
+tie K8,meta,grayswan,WLB2480,pre-deployment testing,before the Muse Spark launch
+tie K8,meta,deloitte,WLB2481,expert engagement,"Those engaged in this process included Deloitte, Faculty, Frontier Design, and SecureBio."
+tie K8,meta,faculty,WLB2482,evaluations built together,The BioDesign Tools evaluation was developed by Meta in collaboration with Faculty
+tie K8,meta,faculty,WLB2482,expert engagement,"Those engaged in this process included Deloitte, Faculty, Frontier Design, and SecureBio."
+tie K8,meta,securebio,WLB2483,expert engagement,"Those engaged in this process included Deloitte, Faculty, Frontier Design, and SecureBio"
+tie K8,meta,securebio,WLB2483,benchmark used by the source,The Agentic Bio-Capabilities Benchmark (ABC Bench) was developed by SecureBio
+tie K8,openai,ukaisi,WGV096,funding,including £5.6m from OpenAI
+tie K8,openai,ukaisi,WGV097,named funder or supporter,names funders including
+tie K8,amazon,ukaisi,WGV097,named funder or supporter,names funders including
+tie K8,microsoft,ukaisi,WGV097,named funder or supporter,names funders including
+tie K8,google,stanfordnlp,WLB2559,research collaboration,This research was a collaborative effort between Google and Stanford
+tie K8,meta,huggingface,WLB2560,research collaboration,We’ve collaborated with Meta to ensure the best integration into the Hugging Face ecosystem
+tie K8,openai,metr,WLB0208,API credits,OpenAI provided free API credits for GPT-5.6 Sol
+tie K7,anthropic,farai,WLB2562,model access,Anthropic provided private models to check the tasks of the Inverse Scaling Prize
+tie K8,gdm,huggingface,WLB2563,research collaboration,Google DeepMind and Hugging Face are excited to launch SynthID Text in Transformers v4.46.0
+tie K8,amazon,accenture,WLB0753,business partnership,through the Accenture AWS Business Group
+tie K7,anthropic,epoch,WLB2565,joint pilot,Small pilot for new benchmark
+tie K7,anthropic,irregular,WLB0032,evaluation partnership,one of its third-party evaluation partners
+tie K7,anthropic,irregular,WLB0095,client,Trusted by the world’s leading AI labs
+tie K7,anthropic,metr,WLB0028,commissioned work,signed an agreement with METR for an independent investigation
+tie K7,anthropic,metr,WLB0029,datasets and staff access,transcripts beyond the incident window; employees may share confidential information
+tie K7,anthropic,metr,WLB0062,commissioned work,reached an agreement with Anthropic to investigate agent incidents
+tie K7,anthropic,redwood,WLB0058,research collaboration,This work was done in collaboration with Anthropic.
+tie K7,anthropic,redwood,WLB0850,research collaboration,a collaboration between Anthropic’s Alignment Science team and Redwood Research
+tie K7,anthropic,redwood,WLB0863,research collaboration,conducted by Redwood Research in collaboration with Anthropic
+tie K7,anthropic,ukaisi,WGV594,named funder or supporter,names funders including
+tie K8,microsoft,accenture,WLB1235,business partnership,rolling out Copilot across its workforce
+tie K8,openai,irregular,WLB1951,client,Trusted by the world’s leading AI labs
+tie K8,openai,metr,WPO0008,API credits,OpenAI provided free API credits for GPT-5.6 Sol
+tie K7,anthropic,govai,WLB1663,expert engagement,DC Economic Futures Symposium awardees and speakers
+tie K7,anthropic,rand,WLB1658,expert engagement,DC Economic Futures Symposium awardees and speakers
+tie K7,anthropic,huggingface,WLB1560,uses the source's technology,"adding MHS support in LeRobot, their robotics library"
+tie K7,anthropic,huggingface,WLB2566,client,Join the most forward-thinking AI organizations
+tie K8,google,irregular,WLB2035,client,Trusted by the world’s leading AI labs
+tie K8,openai,huggingface,WLB2581,client,Hugging Face Inference Providers infrastructure powers OpenAI's official gpt-oss demo
+tie K8,openai,caisi,WLB2579,external evaluation,existing frontier-model testing process includes collaboration with the U.S. AI Safety Institute
+tie K8,openai,ukaisi,WLB2580,external evaluation,existing frontier-model testing process includes collaboration with the UK AI Safety Institute
+tie K8,openai,scale,WLB2576,red-teaming,"""ScaleAI, Lysios LLC"" under ""Red Teaming Organizations"""
+tie K8,openai,scale,WLB2577,research collaboration,the team at Scale and the many data-labelers who created PRM800K
+tie K8,openai,scale,WLB2582,evaluations built together,Scale collected the human red-teaming evaluation
+tie K8,openai,scale,WLB2582,red-teaming,human red-teaming evaluation used in jailbreak tests
+tie K8,openai,palisade,WLB2569,datasets and staff access,OpenAI supplied chain-of-thought samples to Palisade Research
+tie K7,anthropic,lmarena,WLB2575,API credits,thanks Anthropic among companies providing API credits to serve their models on Chatbot Arena (graduated)
+tie K7,anthropic,ukaisi,WLB2570,named funder or supporter,"names Anthropic as a government, industry or philanthropic funder supporting this UK AISI programme"
+tie K8,google,lmarena,WLB2257,research collaboration,"a named collaboration with Kaggle, which joined Google Cloud in 2017"
+tie K8,google,rand,WFN4764,named funder or supporter,"lists ""Google"" under ""$25,000–$49,999"" in its Tomorrow Demands Today campaign donor list"
+tie K8,google,rand,WFN4765,named funder or supporter,"lists ""Google"" under ""$50,000–$99,999"" in its Tomorrow Demands Today Campaign Contributors list"
+tie K8,google,rand,WFN4766,named funder or supporter,"lists ""Google Matching Gifts Program"" in the ""Up to $4,999"" tier of donors to Pardee RAND’s Be the Answer campaign"
+tie K8,amazon,nemesys,WLB0287,external evaluation,"conduct further evaluations with third-party assessors (e.g., Nemesys Insights, METR)"
+tie K7,anthropic,huggingface,WLB2583,API credits,Anthropic credits granted through Anthropic's External Researcher Access Program
+tie K7,anthropic,metr,WLB0048,external review,a pilot external review from METR
+tie K7,anthropic,rand,WLB1538,expert engagement,developed in consultation with the authors of a forthcoming RAND report on securing AI weights
+tie K7,anthropic,stanfordnlp,WLB2573,model access,the model owner provided access for the closed Anthropic-LM v4-s3 model
+tie K7,anthropic,ukaisi,WLB0381,external evaluation,worked with UK AISI to independently assess Claude 3.5 Sonnet
+tie K8,google,wik,WLB2586,commissioned work,WIK's newsletter calls the 2014 Internet-traffic study a study on behalf of Google
+tie K8,openai,apollo,WLB2585,API credits,thanks OpenAI for providing API credits
+tie K8,openai,apollo,WLB2585,model access,access to gpt-4-32k and gpt-4-base to support the work
+tie K8,google,mlcommons,WRL0080,member,"lists Google LLC, Mountain View, CA and Microsoft, Redmond, WA among the identities of the members of MLCommons Association"
+tie K8,microsoft,mlcommons,WRL0080,member,"lists Google LLC, Mountain View, CA and Microsoft, Redmond, WA among the identities of the members of MLCommons Association"
+tie K8,microsoft,mlcommons,WRL0081,member,"lists Microsoft, Redmond, WA among MLCommons Association members"
+tie K8,meta,grayswan,WLB2567,named funder or supporter,"name Meta among its ""Frontier Lab sponsors"""
+tie K8,amazon,grayswan,WLB2568,named funder or supporter,"name Amazon among its ""Frontier Lab sponsors"""
+tie K8,meta,stanfordnlp,WFN6225,named funder or supporter,acknowledges a Meta grant to DY
+tie K8,meta,stanfordnlp,WFN6227,named funder or supporter,gifts from Meta and Amazon among its named work supporters
+tie K8,google,stanfordnlp,WFN6226,named funder or supporter,a grant from Google and ONR to DY
+tie K8,openai,stanfordnlp,WFN6229,API credits,OpenAI credits partially funded through the OpenAI Researcher Access Program
+tie K8,amazon,stanfordnlp,WFN6227,named funder or supporter,gifts from Meta and Amazon among its named work supporters
+tie K8,microsoft,stanfordnlp,WFN6228,named funder or supporter,names Microsoft AARI support to this work
+tie K7,anthropic,stanfordnlp,WLB0075,partner,We partnered with three research groups
+tie K7,anthropic,stanfordnlp,WLB2601,API credits,Claude credits partially funded through the Anthropic External Researcher Access Program
+tie K8,meta,stanfordnlp,WFN6229,named funder or supporter,partially supported by grants from ONR and Meta
+tie K8,openai,metr,WLB2605,API credits,free API credits for GPT-5.6 Sol for analysis
+tie K8,openai,metr,WLB2605,datasets and staff access,OpenAI provided us with the dump of ~1.2 million entries from the main message board and the dataset of ~1300 transcripts
+tie K8,openai,metr,WLB2607,pre-deployment testing,METR received access to an earlier checkpoint of GPT-4.5 from OpenAI a week prior to model release
+tie K8,openai,metr,WLB2608,pre-deployment testing,METR received access to earlier checkpoints of o3 and o4-mini from OpenAI three weeks prior to model release
+tie K7,anthropic,metr,WLB2609,pre-deployment testing,access to a pre-deployment version of the model
+tie K8,openai,metr,WLB2610,external evaluation,This evaluation was conducted under a standard NDA
+tie K8,openai,metr,WLB2611,external evaluation,METR received access to an early checkpoint of GPT-5.1-Codex-Max
+tie K8,openai,metr,WLB2612,external evaluation,We conducted an independent external evaluation of GPT-5.6 Sol
+tie K8,openai,metr,WLB2613,external review,METR focused on the methodology OpenAI used to evaluate whether gpt-oss-120b could be adversarially finetuned
+tie K7,anthropic,metr,WLB2614,external review,how we worked with Anthropic to review its Sabotage Risk Report
+tie K7,anthropic,metr,WLB2615,external review,how we worked with Anthropic to review its Sabotage Risk Report
+tie K7,anthropic,metr,WLB2616,external review,how we worked with Anthropic to review the report
+tie K7,anthropic,metr,WLB2617,external review,how we worked with Anthropic to review the report
+tie K7,anthropic,metr,WLB2618,external review,how we worked with Anthropic to review its Sabotage Risk Report
+tie K7,anthropic,metr,WLB2619,red-teaming,This kind of adversarial testing by external researchers
+tie K7,anthropic,metr,WLB2619,datasets and staff access,made staff available to answer questions and provide feedback throughout the exercise
+tie K8,openai,metr,WLB2620,API credits,we accepted free API credits to conduct our experiments
+tie K8,openai,metr,WLB2620,external evaluation,to attempt to form an independent understanding of model behavior
+tie K7,anthropic,metr,WLB2621,external evaluation,This evaluation was conducted under an unpaid agreement for AI R&D assessment
+tie K8,openai,metr,WLB2622,research collaboration,This work was done in collaboration with OpenAI
+tie K8,openai,metr,WLB2622,model access,who provided us access to reasoning traces for some of their models
+government,ukaisi,grayswan,WGV1145,named funder or supporter,They provided funding
+government,ukaisi,redwood,WGV1143,named funder or supporter,We thank the UK AISI for initial funding.
+government,ukaisi,accenture,WGV1141,public contract,instrument an awarded service contract
+government,ukaisi,accenture,WGV1142,public contract,instrument an awarded service contract
