@@ -4,7 +4,7 @@ This is the converged set: the pack's convergence check reported 'Converged: yes
 
 Each page comes as .html (the audited page; every element carries its row citations in a hidden comment), .jpg (for posting) and .png (lossless; in the repository's release v1.0). Every view's JPG is under 5 MB; the JPGs of figures 1, 4 and 6, the largest main figures, are larger. The 167 views also have an -8k.png copy for zooming, also in the release. The by-kind threads keep the full thread's part numbers, so their numbers skip where an organization has no line of that kind. index.html, INDEX.md and the index-previews folder were added after the copy; they are a guide, not figures.
 
-Open `index.html` in this folder for the same index with previews.
+Open `index.html` in this folder for the same pages and notes with previews, grouped by theme rather than in the order below.
 
 ## Are all the image concepts here?
 
