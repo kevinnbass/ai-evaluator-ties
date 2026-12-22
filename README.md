@@ -42,3 +42,22 @@ Rows were collected from public sources (organizations' own pages, tax returns, 
 ## Corrections
 
 Open an issue naming the `row_id` and the source.
+
+### Two entries on the people pages rest on a publication credit (added 22 December 2026)
+
+The people pages count a person when the documents name that person at the organization or on one of its publications, and at the company. [Figure 4](ev4-people.jpg) is stricter: it draws a person only when the documents held under that organization state both roles. That is why the page [`social/ev9-auditor-anthropic-people`](social/ev9-auditor-anthropic-people.jpg) counts 30 of the 43 organizations and figure 4 counts 24, although figure 4 also takes roles at Coefficient Giving.
+
+An AI model, Claude, read the evidence rows behind all 30 on 22 December 2026. For the statement "somebody there has also had a role at Anthropic":
+
+| Organizations | Count | What the documents show |
+|---|---|---|
+| The 24 in figure 4 | 24 | a role at the organization and a role at Anthropic, trustees, advisers, fellows and residents included |
+| Gray Swan AI, Hugging Face, LMArena, Princeton Holistic Agent Leaderboard | 4 | both roles, in separate documents; at LMArena and Princeton the person is a listed contributor |
+| OpenMined | 0 | four Anthropic staff signed a joint blog post with OpenMined on 12 December 2024 (rows WPE8756 to WPE8759); no role at OpenMined is stated |
+| SecureBio | 0 | one person from Anthropic is credited with work on the refusal policy of a SecureBio paper (row WPE7622); no role at SecureBio is stated |
+
+So 28 organizations carry that statement, 24 of them by figure 4's rule. For OpenMined and SecureBio this note replaces what the people page prints. Neither figure is redrawn.
+
+The same rows were looked for on the pages of the other five companies. One was found: on xAI's people page SecureBio stands only for a person from xAI who assembled the same policy (row WPE7621), so 7 organizations and not 8 share a person with xAI. None was found for Google, OpenAI, Meta or Nvidia. This second search went by the role column of `data/tables/people_edges.csv`, and the model read only the rows it found.
+
+The counts of all documented ties do not change. OpenMined is also tied to Anthropic by the joint pilot, and SecureBio to Anthropic by evaluations and reviews of its risk reports and to xAI by the work that xAI's risk framework names (rows WLB1844, WLB0046, WLB0067, WLB0408).
