@@ -1,0 +1,230 @@
+{
+ "card": {
+  "foot": [
+   "Macroscopic is a Swiss nonprofit. It was in Anthropic’s Series A and B, and one of",
+   "ten in Apollo’s round. Neither page gives a sum. Two more companies are on its list",
+   "(macroscopic.org/grants). The paper: “Regulatory Markets: The Future of AI",
+   "Governance”, arXiv 2304.04914."
+  ],
+  "high": 3750,
+  "kind": "arrow",
+  "papers": [
+   {
+    "after": [
+     "Anthropic in September 2025: “the independent nonprofit Apollo Research”.",
+     "In January 2026 it became a company, with ten investors."
+    ],
+    "cuts": [
+     {
+      "cut": "CUT_impact",
+      "marks": [],
+      "rows": [
+       [
+        0,
+        0,
+        3167,
+        374
+       ]
+      ],
+      "size": 0.29,
+      "words": "Impact Investments"
+     },
+     {
+      "cut": "CUT_names",
+      "marks": [
+       [
+        0,
+        121,
+        1208,
+        319
+       ],
+       [
+        1418,
+        60,
+        2388,
+        380
+       ],
+       [
+        2598,
+        0,
+        3416,
+        440
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        3416,
+        440
+       ]
+      ],
+      "size": 0.64,
+      "words": "Anthropic, Apollo Research, Gray Swan"
+     }
+    ],
+    "label": [
+     "Macroscopic Ventures, on its own page:"
+    ],
+    "label_size": 92,
+    "middle": false
+   },
+   {
+    "after": [],
+    "cuts": [
+     {
+      "cut": "CUT_figure",
+      "marks": [
+       [
+        3205,
+        1127,
+        3546,
+        1216
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        40,
+        3558,
+        2181
+       ],
+       [
+        0,
+        2283,
+        3558,
+        2546
+       ]
+      ],
+      "size": 0.64,
+      "words": "Figure 3. Red-Teaming Frontier Models for Bioweapon Risk in a Regulatory Market"
+     }
+    ],
+    "label": [
+     "Gillian Hadfield and Jack Clark, co-founder of Anthropic, Feb. 2026:"
+    ],
+    "label_size": 82,
+    "middle": true
+   }
+  ],
+  "title": [
+   "One investor, in Anthropic",
+   "and in two of its testers."
+  ],
+  "title_size": 172,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2172,
+    288
+   ],
+   "text": "One investor, in Anthropic"
+  },
+  {
+   "box": [
+    130,
+    322,
+    2025,
+    450
+   ],
+   "text": "and in two of its testers."
+  },
+  {
+   "box": [
+    130,
+    3572,
+    1135,
+    3635
+   ],
+   "text": "Governance”, arXiv 2304.04914."
+  },
+  {
+   "box": [
+    130,
+    3475,
+    2466,
+    3546
+   ],
+   "text": "(macroscopic.org/grants). The paper: “Regulatory Markets: The Future of AI"
+  },
+  {
+   "box": [
+    130,
+    3382,
+    2694,
+    3449
+   ],
+   "text": "ten in Apollo’s round. Neither page gives a sum. Two more companies are on its list"
+  },
+  {
+   "box": [
+    130,
+    3288,
+    2648,
+    3356
+   ],
+   "text": "Macroscopic is a Swiss nonprofit. It was in Anthropic’s Series A and B, and one of"
+  },
+  {
+   "box": [
+    130,
+    554,
+    1814,
+    643
+   ],
+   "text": "Macroscopic Ventures, on its own page:"
+  },
+  {
+   "box": [
+    130,
+    1217,
+    2283,
+    1280
+   ],
+   "text": "Anthropic in September 2025: “the independent nonprofit Apollo Research”."
+  },
+  {
+   "box": [
+    130,
+    1294,
+    1775,
+    1357
+   ],
+   "text": "In January 2026 it became a company, with ten investors."
+  },
+  {
+   "box": [
+    130,
+    1445,
+    2667,
+    1522
+   ],
+   "text": "Gillian Hadfield and Jack Clark, co-founder of Anthropic, Feb. 2026:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    679,
+    2870,
+    1187
+   ],
+   "name": "the print CUT_impact"
+  },
+  {
+   "box": [
+    130,
+    1558,
+    2870,
+    3196
+   ],
+   "name": "the print CUT_figure"
+  }
+ ],
+ "size": 1
+}

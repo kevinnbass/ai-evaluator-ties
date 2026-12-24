@@ -1,0 +1,28 @@
+{
+ "sha256": "5f943ee1654676ddd7c90a4ca1d7a73453740d426b9df2f114d9f8a39fe39211",
+ "document": "Macroscopic Ventures, macroscopic.org/grants, Impact Investments, seen December 24, 2026",
+ "box": [
+  241,
+  306,
+  3408,
+  680
+ ],
+ "words": "Impact Investments",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   3167,
+   374
+  ]
+ ],
+ "row_words": [
+  "Impact Investments"
+ ],
+ "address": "https://macroscopic.org/grants",
+ "page_sha256": "53c89785f59eac6d569baf8afa74ea6ad7685ee7babd902d79e1860b541779f2",
+ "how": "the heading as the page shows it in a window 1000 wide, nothing set anew",
+ "seen": "2026-12-24T08:44:27Z"
+}

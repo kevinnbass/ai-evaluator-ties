@@ -29,6 +29,7 @@ On 29 September 2026, Google, Anthropic, Meta, OpenAI, xAI and Nvidia signed the
 
 ## Single findings
 
+- [One of Anthropic's first investors has also put money into two companies that have tested Claude](figures/investors_in_anthropic_and_in_its_testers/) · Macroscopic Ventures, a Swiss nonprofit, lists Anthropic, Apollo Research and Gray Swan as its investments. Beside it the paper on "regulatory markets" by Gillian Hadfield and Jack Clark, a co-founder of Anthropic, with its drawing of testers, fees and investors, and the essay of June 2026 that links to it. Nothing on it shows that a test was influenced.
 - [The people who moved between Anthropic, OpenAI and the government office that tests their AI](figures/who_tests_the_ai_companies/) · Dario Amodei's sentence of November 2026 on an agency "such as CAISSI", and the posts of Elizabeth Kelly, Paul Christiano and Collin Burns at that office and at Anthropic, each with its dates and its page. Nothing on it shows that a test was influenced.
 
 ## Data
@@ -46,6 +47,10 @@ Rows were collected from public sources (organizations' own pages, tax returns, 
 ## Corrections
 
 Open an issue naming the `row_id` and the source.
+
+### One investor under two names (added 24 December 2026)
+
+Ten rows (WEN140 in `entities.csv`; WEQ343, WEQ450 and WEQ485 to WEQ491 in `equity_edges.csv`) had notes that kept the Center for Emerging Risk Research and Macroscopic Ventures apart. They are one association. The Swiss Official Gazette of Commerce prints both changes of its name under the number CHE-455.562.321: Polaris Ventures on 1 September 2022 (HR02-1005552303) and Macroscopic Ventures on 26 March 2025 (HR02-1006292007). The old words stay in the notes and the correction stands behind them. No figure and no count changes.
 
 ### Two entries on the people pages rest on a publication credit (added 22 December 2026)
 

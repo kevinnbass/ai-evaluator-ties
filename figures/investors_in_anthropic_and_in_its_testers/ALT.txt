@@ -1,0 +1,7 @@
+One investor, in Anthropic and in two of its testers.
+Macroscopic Ventures, on its own page: “Impact Investments” “Anthropic, Apollo Research, Gray Swan” Anthropic in September 2025: “the independent nonprofit Apollo Research”. In January 2026 it became a company, with ten investors.
+Gillian Hadfield and Jack Clark, co-founder of Anthropic, Feb. 2026: “Figure 3. Red-Teaming Frontier Models for Bioweapon Risk in a Regulatory Market”
+Macroscopic is a Swiss nonprofit. It was in Anthropic’s Series A and B, and one of
+ten in Apollo’s round. Neither page gives a sum. Two more companies are on its list
+(macroscopic.org/grants). The paper: “Regulatory Markets: The Future of AI
+Governance”, arXiv 2304.04914.

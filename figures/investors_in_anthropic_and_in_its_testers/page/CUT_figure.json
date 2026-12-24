@@ -1,0 +1,41 @@
+{
+ "sha256": "cc0e14ebd9eae9a7a4830def84e70cdefb11d2ab6e2ebe52aac812fce2e553db",
+ "document": "Gillian K. Hadfield and Jack Clark, Regulatory Markets: The Future of AI Governance, 65 Jurimetrics Journal (Winter 2026), page 230",
+ "box": [
+  1827,
+  3216,
+  5385,
+  5762
+ ],
+ "words": "Figure 3. Red-Teaming Frontier Models for Bioweapon Risk in a Regulatory Market",
+ "marked_words": "Investors",
+ "marks": [
+  [
+   3205,
+   1127,
+   3546,
+   1216
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   40,
+   3558,
+   2181
+  ],
+  [
+   0,
+   2283,
+   3558,
+   2546
+  ]
+ ],
+ "row_words": [
+  "Figure 3. Red-Teaming Frontier Models for Bioweapon Risk in a Regulatory Market"
+ ],
+ "address": "https://arxiv.org/pdf/2304.04914v5",
+ "page_sha256": "c2354e6aa405b9c7b4de3da5ad1e7a2f459b5f873091b850671e2dbbd44e4b40",
+ "how": "the figure with its own caption, page 36 of the PDF, rendered at 864 dots an inch, the blank between the two made smaller, nothing set anew",
+ "page": 36
+}

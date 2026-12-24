@@ -1,0 +1,224 @@
+# One of Anthropic's first investors, Macroscopic Ventures, has also put money into Apollo Research and Gray Swan, two companies that have tested Claude. By its own page, and by Anthropic's own papers.
+
+PICTURE_LINE_HERE
+
+Macroscopic Ventures is a Swiss nonprofit that gives grants and makes investments. In May 2021 it was in the first round of money that Anthropic announced. In January 2026 Apollo Research named it as one of its investors. Gray Swan is on the investor's own list of investments. Apollo Research and Gray Swan have both tested Claude, the AI of Anthropic. In June 2026 Dario Amodei, the head of Anthropic, asked in an essay for a law under which outsiders have to test the big AI models. One sentence in the essay links to a paper by Gillian Hadfield and Jack Clark. The paper has a drawing of such a market for tests, with investors in it. Jack Clark is a co-founder of Anthropic.
+
+Nothing here shows that a test was influenced, and Apollo Research advised against releasing an early version of Claude Opus 4 in 2025. Macroscopic Ventures is one of {#n_apollo} names in the round of Apollo Research, and 50Y led it. Neither its own page nor the one of Apollo Research gives a sum. Whether Macroscopic Ventures still holds its shares in Anthropic isn't said.
+
+| Investor | In Anthropic | Tester | In the tester | The tester and Claude |
+|---|---|---|---|---|
+{#finding}
+
+[A figure of October 2026 in this repository](S25) counts {#ev_i} investors in {#ev_o} organizations. It uses a wider rule and has Scale AI, Hugging Face and others, which do much more than test. This table is narrower. It has only firms that test AI models for the AI companies, and only where the investment and the test stand on a page of the investor, the tester or Anthropic.
+
+- **The tables:** [the finding](tables/investors_and_testers.tsv), [the {#n_list} names on the investor's list](tables/impact_investments.tsv), [the {#n_apollo} investors in Apollo Research](tables/investors_in_apollo.tsv), [the old names](tables/names_of_macroscopic.tsv), [the days](tables/days.tsv), [the drawing](tables/figure_3_from_top_to_bottom.tsv), [the versions of the paper](tables/versions_of_the_second_paper.tsv), [the word investor in three papers](tables/the_word_investor.tsv), [the rows in this repository](tables/rows_in_this_repository.tsv), [every quotation](tables/quotations.tsv).
+- **The papers:** the two notices of the Swiss gazette, [2022](data/gazette_2022.json) and [2025](data/gazette_2025.json).
+- **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256. Pages of companies and of the press, and the two papers, are not copied here. The addresses lead to them.
+- **What speaks against it, and what this page does not show:** [LIMITS.md](LIMITS.md).
+
+## What is not new here
+
+That Macroscopic Ventures is in Anthropic, in Apollo Research and in Gray Swan has been in [the October figure](S25) of this repository, and so have Sequoia and Redpoint with Irregular. The list on the investor's own page is public. New on this page are the passages side by side, and the paper with its drawing.
+
+## The investor's own list
+
+[The page of Macroscopic Ventures](S1) has a part with the title "Impact Investments". It begins: "{Q6}" Then come {#n_list} names, in this order:
+
+{#impact}
+
+The names Anthropic, Apollo Research and Gray Swan stand on one list. The list gives no day and no sum for any of them.
+
+[Its page on itself](S2) says:
+
+> {Q7}
+
+## The old name
+
+[Anthropic's release of May 28, 2021](S3) on its first round of $124 million doesn't have the name Macroscopic Ventures. It has the name Center for Emerging Risk Research:
+
+> {Q8}
+
+It is the same association. The Swiss Official Gazette of Commerce prints both changes of the name, under one number:
+
+| Day of the notice | Old name | New name | Number of the association | Notice |
+|---|---|---|---|---|
+{#names}
+
+The words are "Name neu", which is German for new name.
+
+## Apollo Research
+
+**May 2025.** [Anthropic's system card for Claude Opus 4](S7), pages 30 and 31, says: "{Q11}". The version was an early one. Apollo Research wrote, in words that Anthropic printed:
+
+> {Q12}
+
+Anthropic wrote after it:
+
+> {Q13}
+
+**September 2025.** [Anthropic's system card for Claude Sonnet 4.5](S30), page 62, says:
+
+> {Q57}
+
+The findings of Apollo Research are on page 64. The first one:
+
+> {Q58}
+
+**January 20, 2026.** [Apollo Research](S6) became a company. The first paragraph says: "{Q14}" On the reason:
+
+> {Q15}
+
+And, on the same page:
+
+> {Q16}
+
+On the investors:
+
+> {Q17}
+
+It also says: "{Q18}"
+
+**January 21, 2026.** One day later Marius Hobbhahn, the head of Apollo Research, published [an essay](S31) with the title "The case for AGI safety products". The page of the day before links to it: "{Q59}" At the end it says:
+
+> {Q60}
+
+**July 13, 2026.** [Apollo Research](S8) reported on a new test for Anthropic. It was a test of auto mode and not of a new model:
+
+> {Q21}
+>
+> {Q22}
+
+## Gray Swan
+
+[Anthropic's system card of September 1, 2026](S9), for Claude Fable 5.1 and Claude Mythos 5.1, page 58:
+
+> {Q23}
+
+[Anthropic's Transparency Hub](S10), on Claude Opus 4.8:
+
+> {Q24}
+
+## Irregular, with Sequoia and Redpoint
+
+[Irregular, September 17, 2025](S14):
+
+> {Q25}
+
+[Sequoia's page on Anthropic](S11) says "{Q27}", and Sequoia Capital is in Anthropic's list of investors of [February 12, 2026](S12). So Sequoia was in the tester first. [Redpoint's page on Anthropic](S13) says "{Q29}" and gives no year. [Redpoint's page on Irregular](S16) says: "{Q30}"
+
+[Anthropic, July 30, 2026](S15), on tests in which Claude got onto the open internet:
+
+> {Q26}
+
+## The essay of June 2026
+
+[Dario Amodei, "Policy on the AI Exponential"](S17). FAA is the Federal Aviation Administration, the American office for the safety of planes. Two of the points on its list:
+
+> {Q31}
+>
+> {Q32}
+
+In the second passage the words "regulatory markets" are a link. It goes to the page of the American Bar Association for the paper by Gillian Hadfield and Jack Clark, "Regulatory Markets: The Future of AI Governance". The names Hadfield and Clark are not in the essay. The essay doesn't say who pays the testers, and it has no word on investors.
+
+That Jack Clark is a co-founder stands on [a page of Anthropic of March 11, 2026](S23): "{Q33}"
+
+## The paper behind the link
+
+[Gillian K. Hadfield and Jack Clark, "Regulatory Markets: The Future of AI Governance"](S18), 65 Jurimetrics Journal, pages 195 to 240, Winter 2026. The first page gives Johns Hopkins University and Vector Institute for Gillian Hadfield and Anthropic for Jack Clark. The idea, page 195:
+
+> {Q34}
+
+Pages 228 and 229, on who tests today. We have left out the numbers of the footnotes here and below.
+
+> {Q35}
+
+Page 229:
+
+> {Q36}
+
+Page 230:
+
+> {Q37}
+
+Below that is the drawing. Its title:
+
+> {Q38}
+
+It is an example, for tests on biological weapons. From top to bottom it has {#n_fig} labels:
+
+{#fig}
+
+Under the drawing, on the same page:
+
+> {Q40}
+
+Pages 231 and 232:
+
+> {Q41}
+>
+> {Q42}
+
+Page 237, on what can go wrong:
+
+> {Q43}
+
+An older paper by Jack Clark and Gillian Hadfield, [of December 11, 2019](S19), has the idea already. Jack Clark was at OpenAI then. Section 6:
+
+> {Q45}
+
+## What Anthropic itself asks for
+
+[Anthropic's Advanced AI Framework, June 2026](S22), pages 7 and 8. This is the plan of the company, and on the money it is not the plan of the paper:
+
+> {Q48}
+>
+> {Q49}
+>
+> {Q50}
+>
+> {Q51}
+
+Anthropic also wrote a draft bill and gave it to some offices in Congress. It did not publish the draft. A copy has been public since October 2026. It has 37 pages and says "{Q62}" on each. [Our page on the bill](S32) has the place of the copy and many more passages. Section 8(a), pages 12 and 13, on who may test:
+
+> {Q63}
+>
+> {Q64}
+>
+> {Q65}
+>
+> {Q66}
+
+[Politico](S24) reported on October 16, 2026: "{Q52}"
+
+### An investor who is in both
+
+We searched three papers for the word investor: the framework, the draft bill, and the [FRONTIER Act](S33) (H.R. 9925), a bill in Congress that is not from Anthropic. It is in none of them ([the table](tables/the_word_investor.tsv)). What comes closest is this. The framework names "equity-ownership disclosures". The draft bill has the tester disclose "any other fact that could reasonably be expected to bear on its independence". The FRONTIER Act has a rule on auditors, section 4(c):
+
+> {Q67}
+
+And it lets the government write rules for the licensed testers, section 3(c)(1). The bill calls them independent verification organizations, in short IVOs:
+
+> {Q68}
+
+So nothing in the three papers forbids one investor in the AI company and in its tester. It may have to be disclosed.
+
+## The days in order
+
+| Day | What |
+|---|---|
+{#days}
+
+This is an order in time. That one of these things led to another is not shown.
+
+## Check it
+
+```sh
+python3 -IB build/count.py --check
+```
+
+It writes this page again from the tables and the quotations and compares every line. The last line is `PASS`. With your own copies of the papers in a folder, `python3 -IB build/count.py --papers FOLDER` looks for every quotation in them. It knows the files by their SHA-256. It needs the program pdftotext. A web page changes now and then, and then its SHA-256 is another one.
+
+## Who read it
+
+The papers were read by Claude, an AI model made by Anthropic, one of the companies on this page. So please open the investor's list and the paper yourself.

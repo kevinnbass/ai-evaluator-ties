@@ -1,0 +1,62 @@
+{
+ "sha256": "fcc9c0082dc967b3890bcf97649786820a952ea86a867566a102a7bfec04dd29",
+ "document": "Macroscopic Ventures, macroscopic.org/grants, Impact Investments, seen December 24, 2026",
+ "box": null,
+ "words": "Anthropic, Apollo Research, Gray Swan",
+ "marked_words": "Anthropic ... Apollo Research ... Gray Swan",
+ "marks": [
+  [
+   0,
+   121,
+   1208,
+   319
+  ],
+  [
+   1418,
+   60,
+   2388,
+   380
+  ],
+  [
+   2598,
+   0,
+   3416,
+   440
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3416,
+   440
+  ]
+ ],
+ "row_words": [
+  "Anthropic, Apollo Research, Gray Swan"
+ ],
+ "address": "https://macroscopic.org/grants",
+ "page_sha256": "53c89785f59eac6d569baf8afa74ea6ad7685ee7babd902d79e1860b541779f2",
+ "how": "the marks of three of the five companies in that list, each as the page shows it and set side by side, Differential Labs and Halcyon Futures left out",
+ "seen": "2026-12-24T08:44:27Z",
+ "places": [
+  [
+   608,
+   1351,
+   1816,
+   1549
+  ],
+  [
+   3691,
+   1290,
+   4661,
+   1610
+  ],
+  [
+   9695,
+   1182,
+   10513,
+   1622
+  ]
+ ]
+}
