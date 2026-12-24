@@ -1,0 +1,9 @@
+He wants a government office to have the power to block AI models. He named one. Dario Amodei, head of Anthropic, November 2026
+“To implement (b), legislation could direct a qualified agency (such as CAISSI) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don’t meet these requirements.”
+CAISSI is the government office that tests AI models.
+Two directors and a head of AI safety.
+All three have Anthropic on their resume.
+Elizabeth Kelly: The office its first director, then Anthropic since March 2025.
+Paul Christiano: Anthropic trustee, then The office its head of AI safety, now an adviser one day a week.
+Collin Burns: Anthropic from December 2024, then The office its director for four days.
+Sources: Amodei’s essay, NIST, Anthropic, Reuters, The Hill and others, read Dec. 22 and 23, 2026.

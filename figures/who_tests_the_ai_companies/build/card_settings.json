@@ -1,0 +1,117 @@
+{
+ "card": {
+  "title": [
+   "He wants a government office",
+   "to have the power to block",
+   "AI models. He named one."
+  ],
+  "under": "Dario Amodei, head of Anthropic, November 2026",
+  "foot_size": 60,
+  "foot": [
+   "Sources: Amodei's essay, NIST, Anthropic, Reuters, The Hill and others, read Dec. 22 and 23, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "whotests",
+  "table": "posts",
+  "tables": [
+   "posts",
+   "the_office"
+  ],
+  "high": 3680,
+  "title_size": 236,
+  "from": "2023-07-01",
+  "to": "2026-12-22",
+  "sentence": {
+   "date": "2026-11",
+   "source_id": "S20",
+   "has": "such as CAISSI",
+   "cut": "CUT_essay"
+  },
+  "between": "CAISSI is the government office that tests AI models.",
+  "large": [
+   "Two directors and a head of AI safety.",
+   "All three have Anthropic on their resume."
+  ],
+  "people": [
+   {
+    "name": "Elizabeth Kelly",
+    "posts": [
+     {
+      "at": "the government office",
+      "rows": [
+       "first director"
+      ],
+      "words": [
+       "The office",
+       "its first director"
+      ]
+     },
+     {
+      "at": "Anthropic",
+      "rows": [
+       "head of Beneficial Deployments"
+      ],
+      "words": [
+       "Anthropic",
+       "since March 2025"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Paul Christiano",
+    "posts": [
+     {
+      "at": "Anthropic",
+      "rows": [
+       "trustee of the Long-Term Benefit Trust, one of the first five"
+      ],
+      "words": [
+       "Anthropic",
+       "trustee"
+      ]
+     },
+     {
+      "at": "the government office",
+      "rows": [
+       "head of AI safety",
+       "adviser, one day a week as a special government employee"
+      ],
+      "words": [
+       "The office",
+       "its head of AI safety, now an adviser one day a week"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Collin Burns",
+    "posts": [
+     {
+      "at": "Anthropic",
+      "rows": [
+       "member of technical staff"
+      ],
+      "words": [
+       "Anthropic",
+       "from December 2024"
+      ]
+     },
+     {
+      "at": "the government office",
+      "rows": [
+       "director for four days"
+      ],
+      "days": 4,
+      "words": [
+       "The office",
+       "its director",
+       "for four days"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

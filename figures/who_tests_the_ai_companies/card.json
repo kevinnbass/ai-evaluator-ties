@@ -1,0 +1,488 @@
+{
+ "card": {
+  "between": "CAISSI is the government office that tests AI models.",
+  "cut_marks": [
+   [
+    1141,
+    250,
+    2111,
+    393
+   ],
+   [
+    7,
+    746,
+    2755,
+    881
+   ]
+  ],
+  "cut_name": "CUT_essay",
+  "cut_rows": [
+   [
+    747,
+    0,
+    3517,
+    147
+   ],
+   [
+    0,
+    248,
+    3561,
+    396
+   ],
+   [
+    0,
+    488,
+    3819,
+    636
+   ],
+   [
+    0,
+    744,
+    3920,
+    884
+   ],
+   [
+    0,
+    984,
+    1290,
+    1122
+   ]
+  ],
+  "cut_words": "To implement (b), legislation could direct a qualified agency (such as CAISSI) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don’t meet these requirements.",
+  "first": 738702,
+  "foot": [
+   "Sources: Amodei’s essay, NIST, Anthropic, Reuters, The Hill and others, read Dec. 22 and 23, 2026."
+  ],
+  "foot_size": 60,
+  "high": 3680,
+  "kind": "whotests",
+  "large": [
+   "Two directors and a head of AI safety.",
+   "All three have Anthropic on their resume."
+  ],
+  "last": 739972,
+  "people": [
+   {
+    "name": "Elizabeth Kelly",
+    "parts": [
+     {
+      "a": 738917,
+      "at": "the government office",
+      "days": 0,
+      "until": "2025-02-05",
+      "words": [
+       "The office",
+       "its first director"
+      ],
+      "z": 739287
+     },
+     {
+      "a": 739311,
+      "at": "Anthropic",
+      "days": 0,
+      "until": "2026-12-22, still",
+      "words": [
+       "Anthropic",
+       "since March 2025"
+      ],
+      "z": 739972
+     }
+    ]
+   },
+   {
+    "name": "Paul Christiano",
+    "parts": [
+     {
+      "a": 738764,
+      "at": "Anthropic",
+      "days": 0,
+      "until": "2024-04",
+      "words": [
+       "Anthropic",
+       "trustee"
+      ],
+      "z": 738992
+     },
+     {
+      "a": 738992,
+      "at": "the government office",
+      "days": 0,
+      "until": "2026-12-22, still",
+      "words": [
+       "The office",
+       "its head of AI safety, now an adviser one day a week"
+      ],
+      "z": 739972
+     }
+    ]
+   },
+   {
+    "name": "Collin Burns",
+    "parts": [
+     {
+      "a": 739221,
+      "at": "Anthropic",
+      "days": 0,
+      "until": "2026",
+      "words": [
+       "Anthropic",
+       "from December 2024"
+      ],
+      "z": 739707
+     },
+     {
+      "a": 739707,
+      "at": "the government office",
+      "days": 4,
+      "until": "2026-04",
+      "words": [
+       "The office",
+       "its director",
+       "for four days"
+      ],
+      "z": 739737
+     }
+    ]
+   }
+  ],
+  "title": [
+   "He wants a government office",
+   "to have the power to block",
+   "AI models. He named one."
+  ],
+  "title_size": 236,
+  "under": "Dario Amodei, head of Anthropic, November 2026"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2857,
+    313
+   ],
+   "text": "He wants a government office"
+  },
+  {
+   "box": [
+    130,
+    347,
+    2532,
+    533
+   ],
+   "text": "to have the power to block"
+  },
+  {
+   "box": [
+    130,
+    567,
+    2479,
+    716
+   ],
+   "text": "AI models. He named one."
+  },
+  {
+   "box": [
+    130,
+    764,
+    2383,
+    862
+   ],
+   "text": "Dario Amodei, head of Anthropic, November 2026"
+  },
+  {
+   "box": [
+    130,
+    3508,
+    2684,
+    3565
+   ],
+   "text": "Sources: Amodei’s essay, NIST, Anthropic, Reuters, The Hill and others, read Dec. 22 and 23, 2026."
+  },
+  {
+   "box": [
+    130,
+    1702,
+    1955,
+    1778
+   ],
+   "text": "CAISSI is the government office that tests AI models."
+  },
+  {
+   "box": [
+    130,
+    1874,
+    2370,
+    1998
+   ],
+   "text": "Two directors and a head of AI safety."
+  },
+  {
+   "box": [
+    130,
+    2034,
+    2571,
+    2157
+   ],
+   "text": "All three have Anthropic on their resume."
+  },
+  {
+   "box": [
+    543,
+    3279,
+    729,
+    3333
+   ],
+   "text": "2024"
+  },
+  {
+   "box": [
+    1333,
+    3279,
+    1519,
+    3333
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    2120,
+    3279,
+    2306,
+    3333
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    130,
+    2227,
+    671,
+    2302
+   ],
+   "text": "Elizabeth Kelly"
+  },
+  {
+   "box": [
+    624,
+    2359,
+    966,
+    2414
+   ],
+   "text": "The office"
+  },
+  {
+   "box": [
+    624,
+    2450,
+    1064,
+    2498
+   ],
+   "text": "its first director"
+  },
+  {
+   "box": [
+    1474,
+    2359,
+    1814,
+    2428
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    1474,
+    2450,
+    1996,
+    2498
+   ],
+   "text": "since March 2025"
+  },
+  {
+   "box": [
+    130,
+    2583,
+    691,
+    2644
+   ],
+   "text": "Paul Christiano"
+  },
+  {
+   "box": [
+    294,
+    2715,
+    634,
+    2784
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    294,
+    2810,
+    501,
+    2854
+   ],
+   "text": "trustee"
+  },
+  {
+   "box": [
+    786,
+    2715,
+    1128,
+    2770
+   ],
+   "text": "The office"
+  },
+  {
+   "box": [
+    786,
+    2806,
+    2282,
+    2866
+   ],
+   "text": "its head of AI safety, now an adviser one day a week"
+  },
+  {
+   "box": [
+    130,
+    2939,
+    575,
+    3000
+   ],
+   "text": "Collin Burns"
+  },
+  {
+   "box": [
+    1280,
+    3071,
+    1620,
+    3140
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    1280,
+    3162,
+    1903,
+    3210
+   ],
+   "text": "from December 2024"
+  },
+  {
+   "box": [
+    2359,
+    3043,
+    2701,
+    3098
+   ],
+   "text": "The office"
+  },
+  {
+   "box": [
+    2359,
+    3120,
+    2669,
+    3168
+   ],
+   "text": "its director"
+  },
+  {
+   "box": [
+    2359,
+    3190,
+    2724,
+    3250
+   ],
+   "text": "for four days"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    928,
+    2870,
+    1658
+   ],
+   "name": "the print CUT_essay"
+  },
+  {
+   "box": [
+    594,
+    2331,
+    1392,
+    2531
+   ],
+   "holds": [
+    "The office",
+    "its first director"
+   ],
+   "name": "Elizabeth Kelly at the government office"
+  },
+  {
+   "box": [
+    1444,
+    2331,
+    2870,
+    2531
+   ],
+   "holds": [
+    "Anthropic",
+    "since March 2025"
+   ],
+   "name": "Elizabeth Kelly at Anthropic"
+  },
+  {
+   "box": [
+    264,
+    2687,
+    756,
+    2887
+   ],
+   "holds": [
+    "Anthropic",
+    "trustee"
+   ],
+   "name": "Paul Christiano at Anthropic"
+  },
+  {
+   "box": [
+    756,
+    2687,
+    2870,
+    2887
+   ],
+   "holds": [
+    "The office",
+    "its head of AI safety, now an adviser one day a week"
+   ],
+   "name": "Paul Christiano at the government office"
+  },
+  {
+   "box": [
+    1250,
+    3043,
+    2298,
+    3243
+   ],
+   "holds": [
+    "Anthropic",
+    "from December 2024"
+   ],
+   "name": "Collin Burns at Anthropic"
+  },
+  {
+   "box": [
+    2323,
+    3043,
+    2333,
+    3243
+   ],
+   "holds": [],
+   "name": "Collin Burns at the government office"
+  }
+ ],
+ "size": 1
+}

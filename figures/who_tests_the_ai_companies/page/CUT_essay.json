@@ -1,0 +1,69 @@
+{
+ "sha256": "149833c6f07d4486dad0ba7beb25a0a36f19e78baad87c01e49c6fa45f8c589e",
+ "document": "Dario Amodei, We Must Pace the Frontier, Part 2, November 2026",
+ "box": [
+  63,
+  2788,
+  3983,
+  3910
+ ],
+ "words": "To implement (b), legislation could direct a qualified agency (such as CAISSI ) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don’t meet these requirements.",
+ "marked_words": "such as CAISSI | block the training or deployment of models",
+ "marks": [
+  [
+   1141,
+   250,
+   2111,
+   393
+  ],
+  [
+   7,
+   746,
+   2755,
+   881
+  ]
+ ],
+ "rows": [
+  [
+   747,
+   0,
+   3517,
+   147
+  ],
+  [
+   0,
+   248,
+   3561,
+   396
+  ],
+  [
+   0,
+   488,
+   3819,
+   636
+  ],
+  [
+   0,
+   744,
+   3920,
+   884
+  ],
+  [
+   0,
+   984,
+   1290,
+   1122
+  ]
+ ],
+ "row_words": [
+  "To implement (b), legislation could direct a",
+  "qualified agency (such as CAISSI ) to implement a set of",
+  "capability thresholds and safety/security requirements, and",
+  "block the training or deployment of models which don’t meet",
+  "these requirements."
+ ],
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "page_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "seen": "2026-12-24T05:11:52Z",
+ "how": "the saved page, 680 wide, the sentence whole in the page's own five lines, the words before and after it on the first and the last line left away"
+}

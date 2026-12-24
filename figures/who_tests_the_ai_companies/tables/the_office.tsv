@@ -1,0 +1,16 @@
+date	what	words	source_id
+2023-12-04	METR, a group that tests AI models, leaves the nonprofit of Paul Christiano, where it began	ARC Evals is wrapping up our incubation period at ARC (the Alignment Research Center) and spinning off into our own standalone nonprofit	S21
+2024-08-29	The office signs agreements with Anthropic and with OpenAI on the same day	agreements that enable formal collaboration on AI safety research, testing and evaluation with both Anthropic and OpenAI	S5
+2024-11-19	The office publishes its test of a model of Anthropic, made with the British institute	conducted a joint pre-deployment evaluation of Anthropic’s latest model	S6
+2024-12	The office publishes its test of a model of OpenAI, made with the British institute	Pre-Deployment Evaluation of OpenAI's o1 Model	S7
+2025-03	Elizabeth Kelly joins Anthropic, by a press report of June 4, 2025	who joined in March after two years in the White House	S13
+2025-06	The office is renamed Center for AI Standards and Innovation	which Commerce renamed the Center for AI Standards and Innovation (CAISI) in June 2025	S17
+2026	80,000 Hours on the end of his main post at the office	From 2024 to 2026, he was head of safety at the US government’s primary AI agency, which recently rebranded as CAISI, and where he’s still an advisor today.	S11
+2026-04	The White House pushes out the director Collin Burns, by press reports	was pushed out after four days over his ties to Anthropic	S19
+2026-05-05	The office signs with Microsoft, Google and xAI as well	The move builds on previous agreements with OpenAI and Anthropic	S18
+2026-09-09	OpenAI on what he may not do in the government post	As a Senior Technical Advisor, Paul will recuse himself from all OpenAI-related matters as well as all model evaluations.	S1
+2026-09-09	The committee on which Paul Christiano sits at OpenAI, by TechCrunch	The committee has the final say on whether OpenAI releases new models	S16
+2026-11	Dario Amodei on what the government should be able to do	The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process	S20
+2026-11	Dario Amodei, the head of Anthropic, names the office as one that a law could give the power to block AI models	legislation could direct a qualified agency (such as CAISSI) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don’t meet these requirements.	S20
+2026-12-22	His own website on the government post	I am also a technical advisor at the Center for AI Standards and Innovation within NIST.	S10
+2026-12-22	The board of the OpenAI Foundation	Bret Taylor (Chair), Adam D’Angelo, Paul Christiano	S2
