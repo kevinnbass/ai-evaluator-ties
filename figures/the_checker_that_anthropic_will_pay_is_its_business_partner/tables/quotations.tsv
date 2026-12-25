@@ -1,0 +1,33 @@
+id	source_id	who	page	words
+Q1	S2	Anthropic	-	We're partnering with Accenture on independent evaluation of frontier AI.
+Q2	S2	Anthropic	-	Given the importance and urgency of this work, Anthropic will fund Accenture's work directly.
+Q3	S2	Anthropic	-	The partnership will be led by Faculty, Accenture’s specialist AI business, and will include evaluating and red-teaming models, conducting alignment assessments, and testing model safeguards.
+Q4	S2	Anthropic	-	Accenture helps businesses and governments deploy AI across many industries.
+Q5	S2	Anthropic	-	Anthropic and Accenture each expect to invest at least $1 billion in building capacity in this area over the next five years.
+Q6	S2	Anthropic	-	There is also no settled system for funding independent evaluation. Long-term, we think funding should come from pooled or government sources, as we called for in our Advanced AI Framework in June. As neither exists today, we plan to work with different evaluators under different funding arrangements.
+Q7	S2	Anthropic	-	We are also in dialogue with METR and other nonprofit evaluators to pilot elements of embedded evaluation using their own funding.
+Q8	S2	Anthropic	-	Our partnership is non-exclusive; Anthropic will work with other evaluators to be announced in the coming weeks, and Accenture will work with other AI developers in similar capacities.
+Q9	S3	Anthropic	-	Accenture and Anthropic are forming the Accenture Anthropic Business Group, making Anthropic one of Accenture's select strategic partners with a dedicated practice built around Claude
+Q10	S3	Anthropic	-	Approximately 30,000 Accenture professionals will receive training on Claude
+Q11	S3	Anthropic	-	Accenture and Anthropic are launching a new joint offering designed for CIOs to measure value and drive large-scale AI adoption across their engineering organizations.
+Q12	S3	Anthropic	-	This is the first product from the partnership
+Q13	S3	Anthropic	-	The offering puts Claude Code, which now holds over half* of the AI coding market, at the center of the enterprise software development lifecycle
+Q14	S3	Dario Amodei	-	making this our largest ever deployment
+Q15	S6	Anthropic	11	Ecosystem partnerships also expand our reach, allowing customers to adopt Claude through systems integrators, such as Accenture, Deloitte, KPMG, and PwC; consultants; and data platforms, such as Salesforce and Snowflake.
+Q16	S6	Anthropic	241	As part of this program, we and Accenture each currently anticipate investing at least $1 billion over the next five years to build external reviewer capacity. The terms of this arrangement have not been finalized and are subject to change.
+Q17	S6	Anthropic	348	On October 30, 2025, we engaged Ernst & Young LLP as our independent registered public accounting firm to audit our consolidated financial statements as of and for the year ended December 31, 2025
+Q18	S6	Anthropic	118	We have been approved to list our Class A common stock on the Nasdaq Global Select Market
+Q19	S4	Anthropic	-	Independence: they shouldn’t hold equity in the company they’re evaluating, or be financially or operationally dependent on it.
+Q20	S4	Anthropic	-	We’re also working with SecureBio and Accenture as evaluators, and are in early discussions with several other organizations, including Hugging Face.
+Q21	S4	Anthropic	-	With Accenture and Faculty, we're working toward an ambitious partnership that includes evaluating and red-teaming models, conducting alignment assessments, testing model safeguards, and building capabilities across our organizations.
+Q22	S5	Anthropic	-	If developers choose and pay their own IVOs, they may shop for lenient ones, and IVOs may be incentivized to soften their findings to win future work. Ideally, IVOs should be funded and selected independently of the developers they assess, for instance, through a pooled fund and a neutral process for assigning them. However, this may not be possible everywhere in the short run, and it may be necessary for developers to choose and pay their IVOs directly so that evaluations are not delayed. If so, there should be strong conflict-of-interest rules. An IVO’s pay and access should never depend on its findings, and both sides should disclose any financial ties, including support like free model credits. Evaluators should also not have a financial stake in the developer and should be kept separate from any other work the IVO does for it.
+Q23	S5	Anthropic	-	We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.
+Q24	S5	Anthropic	-	though the terms of that work don’t exactly match everything we recommend below
+Q25	S7	SEC	-	An accountant is not independent if, at any point during the audit and professional engagement period, the accounting firm or any covered person in the firm has any direct or material indirect business relationship with an audit client
+Q26	S7	SEC	-	The relationships described in this paragraph (c)(3) do not include a relationship in which the accounting firm or covered person in the firm provides professional services to an audit client or is a consumer in the ordinary course of business.
+Q27	S1	SEC	36	joint business ventures or prime/subcontractor arrangements in which audit clients and auditors jointly provide ‘‘professional services’’ would continue to impair the auditor’s independence
+Q28	S1	SEC	36	we do not believe that auditors should be allowed to have any direct business relationships with their audit clients other than as a consumer in the ordinary course of business.
+Q29	S8	METR	73	METR did not request or receive compensation for this assessment.
+Q30	S10	Illinois	8	A large frontier developer shall not retain a third party if either the large frontier developer or the third party has a financial interest in the other party. A large frontier developer may compensate a third party for its services but shall not condition any payment or the amount of any payment on the results of the third party's audit.
+Q31	S9	METR	-	METR did not request or receive compensation for this assessment.
+Q32	S5	Anthropic	-	If developers choose and pay their own IVOs, they may shop for lenient ones, and IVOs may be incentivized to soften their findings to win future work.

@@ -1,0 +1,298 @@
+{
+ "card": {
+  "foot": [
+   "Anthropic announced both in public, the business and the check. It says that there’s no",
+   "common pot yet that could pay for such checks, and that there should be strong rules",
+   "on conflicts. The rule for auditors is 17 CFR 210.2-01(c)(3). Sources: 65 FR 76043;",
+   "anthropic.com."
+  ],
+  "high": 2223,
+  "kind": "sides",
+  "sides": [
+   {
+    "answer": "No.",
+    "color": "#3b4a5e",
+    "prints": [
+     {
+      "cut": "CUT_sec",
+      "end": null,
+      "hole": 66,
+      "marks": [
+       [
+        5,
+        108,
+        1323,
+        190
+       ],
+       [
+        5,
+        216,
+        916,
+        298
+       ],
+       [
+        5,
+        324,
+        1231,
+        406
+       ]
+      ],
+      "over": "The SEC on auditors, in 2000:",
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "wide": 1276,
+      "words": "[...] we do not believe that auditors should be allowed to have any direct business relationships with their audit clients other than as a consumer in the ordinary course of business.341"
+     }
+    ],
+    "what": "Its books?"
+   },
+   {
+    "answer": "Accenture will.",
+    "color": "#c96442",
+    "prints": [
+     {
+      "cut": "CUT_joint",
+      "end": [
+       1088,
+       158
+      ],
+      "hole": 0,
+      "marks": [
+       [
+        5,
+        170,
+        1804,
+        314
+       ]
+      ],
+      "over": "Anthropic in December 2025:",
+      "paper": [
+       250,
+       249,
+       245
+      ],
+      "wide": 1067,
+      "words": "Accenture and Anthropic are launching a new joint offering [...]"
+     },
+     {
+      "cut": "CUT_fund",
+      "end": null,
+      "hole": 0,
+      "marks": [
+       [
+        1285,
+        169,
+        1917,
+        312
+       ],
+       [
+        5,
+        338,
+        1621,
+        481
+       ],
+       [
+        5,
+        507,
+        505,
+        650
+       ]
+      ],
+      "over": "Anthropic in September 2026:",
+      "paper": [
+       250,
+       249,
+       245
+      ],
+      "wide": 1134,
+      "words": "Given the importance and urgency of this work, Anthropic will fund Accenture’s work directly."
+     }
+    ],
+    "what": "Its AI?"
+   }
+  ],
+  "title": [
+   "If you’re in business with Anthropic,",
+   "can you check it?"
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1768,
+    220
+   ],
+   "text": "If you’re in business with Anthropic,"
+  },
+  {
+   "box": [
+    130,
+    254,
+    934,
+    349
+   ],
+   "text": "can you check it?"
+  },
+  {
+   "box": [
+    130,
+    2041,
+    593,
+    2108
+   ],
+   "text": "anthropic.com."
+  },
+  {
+   "box": [
+    130,
+    1949,
+    2658,
+    2015
+   ],
+   "text": "on conflicts. The rule for auditors is 17 CFR 210.2-01(c)(3). Sources: 65 FR 76043;"
+  },
+  {
+   "box": [
+    130,
+    1856,
+    2795,
+    1923
+   ],
+   "text": "common pot yet that could pay for such checks, and that there should be strong rules"
+  },
+  {
+   "box": [
+    130,
+    1763,
+    2818,
+    1830
+   ],
+   "text": "Anthropic announced both in public, the business and the check. It says that there’s no"
+  },
+  {
+   "box": [
+    130,
+    476,
+    491,
+    533
+   ],
+   "text": "Its books?"
+  },
+  {
+   "box": [
+    130,
+    592,
+    403,
+    715
+   ],
+   "text": "No."
+  },
+  {
+   "box": [
+    130,
+    776,
+    923,
+    828
+   ],
+   "text": "The SEC on auditors, in 2000:"
+  },
+  {
+   "box": [
+    168,
+    895,
+    241,
+    949
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    1530,
+    476,
+    1750,
+    533
+   ],
+   "text": "Its AI?"
+  },
+  {
+   "box": [
+    1528,
+    586,
+    2749,
+    717
+   ],
+   "text": "Accenture will."
+  },
+  {
+   "box": [
+    1530,
+    776,
+    2317,
+    831
+   ],
+   "text": "Anthropic in December 2025:"
+  },
+  {
+   "box": [
+    2650,
+    987,
+    2723,
+    1041
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    1530,
+    1133,
+    2338,
+    1188
+   ],
+   "text": "Anthropic in September 2026:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    845,
+    1470,
+    1485
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_sec"
+  },
+  {
+   "box": [
+    1530,
+    845,
+    2870,
+    1090
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_joint"
+  },
+  {
+   "box": [
+    1530,
+    1202,
+    2870,
+    1646
+   ],
+   "holds": [],
+   "name": "the print CUT_fund"
+  }
+ ],
+ "size": 1
+}

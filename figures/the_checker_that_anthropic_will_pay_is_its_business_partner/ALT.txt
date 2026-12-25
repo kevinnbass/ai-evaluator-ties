@@ -1,0 +1,10 @@
+If you’re in business with Anthropic, can you check it?
+Its books? No.
+The SEC on auditors, in 2000: [...] we do not believe that auditors should be allowed to have any direct business relationships with their audit clients other than as a consumer in the ordinary course of business.341
+Its AI? Accenture will.
+Anthropic in December 2025: Accenture and Anthropic are launching a new joint offering [...]
+Anthropic in September 2026: Given the importance and urgency of this work, Anthropic will fund Accenture’s work directly.
+Anthropic announced both in public, the business and the check. It says that there’s no
+common pot yet that could pay for such checks, and that there should be strong rules
+on conflicts. The rule for auditors is 17 CFR 210.2-01(c)(3). Sources: 65 FR 76043;
+anthropic.com.

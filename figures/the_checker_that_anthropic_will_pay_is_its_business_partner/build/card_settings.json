@@ -1,0 +1,57 @@
+{
+ "card": {
+  "title": [
+   "If you're in business with Anthropic,",
+   "can you check it?"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Anthropic announced both in public, the business and the check. It says that there's no",
+   "common pot yet that could pay for such checks, and that there should be strong rules",
+   "on conflicts. The rule for auditors is 17 CFR 210.2-01(c)(3). Sources: 65 FR 76043;",
+   "anthropic.com."
+  ]
+ },
+ "picture": {
+  "kind": "sides",
+  "table": "who_can_check_what",
+  "tables": [
+   "who_can_check_what"
+  ],
+  "high": 2223,
+  "title_size": 100,
+  "sides": [
+   {
+    "color": "#3b4a5e",
+    "prints": [
+     {
+      "over": "The SEC on auditors, in 2000:",
+      "cut": "CUT_sec",
+      "wide": 1276,
+      "hole": 66
+     }
+    ]
+   },
+   {
+    "color": "#c96442",
+    "prints": [
+     {
+      "over": "Anthropic in December 2025:",
+      "cut": "CUT_joint",
+      "wide": 1067,
+      "end": [
+       1088,
+       158
+      ]
+     },
+     {
+      "over": "Anthropic in September 2026:",
+      "cut": "CUT_fund",
+      "wide": 1134
+     }
+    ]
+   }
+  ]
+ }
+}

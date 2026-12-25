@@ -1,0 +1,120 @@
+{
+ "sha256": "a6a06d2158f6c4a953a36cbc06d2f418a5affc4cbbb6e5d1d528536c170fdcd9",
+ "box": null,
+ "document": "Securities and Exchange Commission, Revision of the Commission's Auditor Independence Requirements, 65 FR 76008, December 5, 2000, page 76043",
+ "words": "we do not believe that auditors should be allowed to have any direct business relationships with their audit clients other than as a consumer in the ordinary course of business.341",
+ "marked_words": "believe that auditors should be allowed to have any direct business relationships with their audit clients",
+ "marks": [
+  [
+   5,
+   108,
+   1323,
+   190
+  ],
+  [
+   5,
+   216,
+   916,
+   298
+  ],
+  [
+   5,
+   324,
+   1231,
+   406
+  ]
+ ],
+ "rows": [
+  [
+   130,
+   0,
+   484,
+   82
+  ],
+  [
+   0,
+   108,
+   1328,
+   190
+  ],
+  [
+   0,
+   216,
+   921,
+   298
+  ],
+  [
+   0,
+   324,
+   1236,
+   406
+  ],
+  [
+   0,
+   432,
+   1368,
+   514
+  ],
+  [
+   0,
+   540,
+   743,
+   622
+  ]
+ ],
+ "row_words": [
+  "we do not",
+  "believe that auditors should be allowed",
+  "to have any direct business",
+  "relationships with their audit clients",
+  "other than as a consumer in the ordinary",
+  "course of business.341"
+ ],
+ "places": [
+  [
+   833,
+   34,
+   1187,
+   116
+  ],
+  [
+   66,
+   114,
+   1394,
+   196
+  ],
+  [
+   66,
+   194,
+   987,
+   276
+  ],
+  [
+   66,
+   274,
+   1302,
+   356
+  ],
+  [
+   66,
+   354,
+   1434,
+   436
+  ],
+  [
+   66,
+   434,
+   809,
+   516
+  ]
+ ],
+ "address": "https://www.govinfo.gov/link/fr/65/76008",
+ "page_sha256": "b98cf184edeee51683687251ad512ff67e04eed2ed87fd5b892bddb95f59a155",
+ "how": "as pdftoppm draws page 36 of the saved PDF, one sentence out of the middle column, what stands before it in its line is left out",
+ "seen": "2026-12-25T07:47:26Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

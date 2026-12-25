@@ -1,0 +1,56 @@
+{
+ "sha256": "9086d2887afec8bf1db601df0bf05f49eebecd7dcd5d75558b1acdb4d96962a0",
+ "box": null,
+ "document": "Anthropic, Accenture and Anthropic launch partnership, December 9, 2025",
+ "words": "Accenture and Anthropic are launching a new joint offering",
+ "marked_words": "launching a new joint offering",
+ "marks": [
+  [
+   5,
+   170,
+   1804,
+   314
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1757,
+   144
+  ],
+  [
+   0,
+   170,
+   1809,
+   314
+  ]
+ ],
+ "row_words": [
+  "Accenture and Anthropic are",
+  "launching a new joint offering"
+ ],
+ "places": [
+  [
+   66,
+   64,
+   1823,
+   208
+  ],
+  [
+   66,
+   260,
+   1875,
+   404
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/anthropic-accenture-partnership",
+ "page_sha256": "0f27db45f02d2cb9c6011632fdf1d2d872ca27742090fa694a0275c23b059d04",
+ "how": "as a browser shows the saved page, the beginning of a sentence, what stands behind it is left out",
+ "seen": "2026-12-25T07:49:40Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}

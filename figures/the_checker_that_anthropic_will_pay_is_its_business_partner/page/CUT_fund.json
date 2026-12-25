@@ -1,0 +1,94 @@
+{
+ "sha256": "fd8e7d914a0be5055259081f115de94157dd840871af1c2df565077717501fc4",
+ "box": null,
+ "document": "Anthropic, Partnering with Accenture on embedded evaluation, September 18, 2026",
+ "words": "Given the importance and urgency of this work, Anthropic will fund Accenture's work directly.",
+ "marked_words": "Anthropic will fund Accenture's work directly.",
+ "marks": [
+  [
+   1285,
+   169,
+   1917,
+   312
+  ],
+  [
+   5,
+   338,
+   1621,
+   481
+  ],
+  [
+   5,
+   507,
+   505,
+   650
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1585,
+   143
+  ],
+  [
+   0,
+   169,
+   1922,
+   312
+  ],
+  [
+   0,
+   338,
+   1626,
+   481
+  ],
+  [
+   0,
+   507,
+   510,
+   650
+  ]
+ ],
+ "row_words": [
+  "Given the importance and",
+  "urgency of this work, Anthropic",
+  "will fund Accenture's work",
+  "directly."
+ ],
+ "places": [
+  [
+   66,
+   62,
+   1651,
+   205
+  ],
+  [
+   66,
+   258,
+   1988,
+   401
+  ],
+  [
+   66,
+   454,
+   1692,
+   597
+  ],
+  [
+   66,
+   650,
+   576,
+   793
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/accenture-embedded-evaluation",
+ "page_sha256": "9102c542d9517b030a2747d91a486262b7b9d62f232541d0fe4a439e848ab70d",
+ "how": "as a browser shows the saved page, one whole sentence",
+ "seen": "2026-12-25T07:49:33Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}
