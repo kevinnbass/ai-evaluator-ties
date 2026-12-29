@@ -1,0 +1,21 @@
+paper	address	file	day	sha256
+Table, the law and the four bills	tables/one_law_and_four_bills.tsv	one_law_and_four_bills.tsv	2026-12-29	8901c093ace47fbe0a733386a5bd17520d54def2e39f39a0a75295a0c67cbdd3
+Table, the ties of the 43	tables/the_43.tsv	the_43.tsv	2026-12-29	b937414a3cda49d370ca24a3ba476c2da954174cf684179561475ce00ddf0385
+Illinois, Public Act 104-0538 (SB 315), signed July 6, 2026	https://ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0538.pdf	il_act.txt	2026-07-06	f89abb880b01c919da6dae3c5980626da00000cb71a4766cd8c699beab01ebae
+Anthropic, Public Benefit Report, 2026	https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf	anthropic_2026_report.pdf	2026	1b3f5b38489a2f4245a584b62f3be8b05c04545acda0e23a87f73c611ac1ab8c
+Anthropic, Public Benefit Report, the words of that file	https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf	anthropic_2026_report.txt	2026	01dc01fc9a4d5aec65c47121c38a8cad261ccad4624159df08b77baa6a488140
+Capitol News Illinois on the signing of SB 315	https://capitolnewsillinois.com/news/pritzker-signs-landmark-ai-regulation-bill-that-aims-to-mitigate-risks/	cni.html	2026-07-06	50c55904025b71bc36c25f1a0902f1c0e6c44433921ccb6d2b27c468b9c040b9
+New Jersey, Assembly bill 5864, as introduced	https://pub.njleg.state.nj.us/Bills/2026/A6000/5864_I1.HTM	newjersey_a5864.txt	2026-12-03	acec3e5a92b7cbe6839ba9a11aa11fef718de8be6a06538e4097571298b79083
+California, SB 13, as introduced, member BILL_VERSION_TBL_254.lob of the Legislature’s bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip	california_sb13.xml	2026-12-07	7934450be1e049db3941cf6c4b8916106d29ff17070d0f3608e231d92fdd35d6
+Senator McNerney on SB 11 and SB 13	https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development	mcnerney_1207.txt	2026-12-07	aebe33d0df6b7549f95d6813c6456ea4d1de2f5e145f7cffb95bfd565d5d8815
+California, SB 813, as approved, member BILL_VERSION_TBL_18606.lob of the Legislature’s bulk file	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	california_sb813.xml	2026-09-09	9f21c75fbb1438bd5f74cf71a32c4cd2fe4bd247f6b2eacdba1ca1651132dd5c
+H.R. 11453, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm	119hr11453ih.htm	2026-12-15	538387d070e2a553a933a652e95372bd9eeab65a7437af6d3c2b0a8941677a07
+S. 6004, the text on Senator Kelly’s site	https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf	s6004_kelly.pdf	2026-12-16	4fbe4d453818d0bd94320cf3205f222d5fb7d235865892cf6fdadd12520248bc
+S. 6004, the words of that file	https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf	s6004_kelly.txt	2026-12-16	39745e057d9a2a96211f0f9ed6127274207af72d50df36fa16697ca019cff64d
+H.R. 9925, the FRONTIER Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm	hr9925.htm	2026-07-23	1cb2203f39667e6d323d270503b49a17d49af9a5ab245a4c90646a7a29b3c9d1
+S. 5953, the Frontier Model Visibility Act, as introduced	https://www.govinfo.gov/content/pkg/BILLS-119s5953is/html/BILLS-119s5953is.htm	119s5953is.htm	2026-12-14	279c12d3796b9c6961fcc348dda7ac0ff0d0d0617ff96fb73d632193441c6e75
+New York, S 8828, signed March 27, 2026, the words	https://legislation.nysenate.gov/pdf/bills/2025/S8828	ny_s8828.txt	2026-03-27	43b188e8999c7f87041ddbd139b5297a1b55b0cc17ca6a89d6e9bf2117e61e71
+Secure AI Project, Bills We Support	https://secureaiproject.org/bills-we-support	secureaiproject_bills.html	2026-12-23	63fe1386560dd04da42866ec5329a313b2703e3dfd54f8d4b81722cee25bdb09
+S. 6004, the record of the bill	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6004.xml	s6004_status.xml	2026-12-16	86a81cbe597900e98466ebc68f695a1a661e24c70f1a778b0be63bf200880ff6
+AI evaluator ties, figure 9, the 43 and the six companies	https://github.com/kevinnbass/ai-evaluator-ties/blob/main/ev9-who-could-audit.html	ev9-who-could-audit.html	2026-10-09	e8ae7e5f85ef255bf93a8b4de4e7dda7aa996d8a2fb2a649270225b845bfaa45
+AI evaluator ties, money from Anthropic and from funders tied to it	https://github.com/kevinnbass/ai-evaluator-ties/blob/main/social/ev9-auditor-anthropic-money.html	ev9-auditor-anthropic-money.html	2026-10-09	c6b1ca28e207ce4238028de7e35d34cb4223f7fab3f66bdcab48bdecaeaab7e4

@@ -1,0 +1,44 @@
+name	type	Anthropic	Google	OpenAI	Meta	Nvidia	xAI	how_many_of_the_six
+Epoch AI	evaluator	3	4	10	1	1	2	6
+LMArena	adjacent	2	13	4	3	3	4	6
+MLCommons	evaluator	5	139	10	109	118	1	6
+Princeton Holistic Agent Leaderboard	evaluator	2	22	7	4	2	2	6
+RAND (Canary)	evaluator	13	8	4	1	3	1	6
+Scale AI / SEAL	evaluator	2	22	10	39	4	5	6
+Stanford NLP	evaluator	10	33	15	29	11	2	6
+US CAISI	government	18	4	11	1	2	1	6
+Accenture	evaluator	18	6	2	9	2	not public	5
+Center for AI Safety	evaluator	3	5	6	3	not reached	5	5
+Collective Intelligence Project	evaluator	12	10	7	5	1	searched	5
+Deloitte	evaluator	1	4	1	4	5	searched	5
+FAR.AI	evaluator	13	23	13	9	1	searched	5
+Gray Swan AI	evaluator	3	3	11	5	searched	2	5
+Haize Labs	evaluator	4	1	2	2	1	not public	5
+Hugging Face Open Alignment	evaluator	5	15	5	14	17	searched	5
+Irregular (ex-Pattern Labs)	evaluator	3	6	11	3	1	not public	5
+METR	evaluator	29	12	34	4	searched	2	5
+SecureBio	evaluator	7	2	7	3	not public	2	5
+Transluce	evaluator	2	12	8	10	1	searched	5
+AIUC	adjacent	1	2	searched	1	1	searched	4
+Apollo Research	evaluator	4	5	21	1	not public	not public	4
+EU AI Office	government	3	6	10	3	not reached	not reached	4
+Faculty	evaluator	8	6	2	2	searched	searched	4
+GovAI	evaluator	5	18	17	1	searched	searched	4
+Palisade Research	evaluator	2	2	2	1	searched	searched	4
+UK AI Security Institute	government	11	17	18	4	searched	searched	4
+ARC	evaluator	20	1	8	searched	searched	searched	3
+AVERI	evaluator	4	6	10	searched	searched	searched	3
+OpenMined	adjacent	7	15	searched	7	searched	searched	3
+Redwood Research	evaluator	26	4	7	not reached	searched	searched	3
+SaferAI	evaluator	1	3	1	searched	not public	searched	3
+CeSIA	evaluator	1	1	searched	searched	searched	searched	2
+Meridian Labs	evaluator	4	not reached	not reached	1	not reached	not reached	2
+Signature Science	evaluator	1	searched	4	searched	not public	searched	2
+Wavestone	evaluator	1	1	searched	searched	searched	searched	2
+WIK-Consult	evaluator	searched	1	searched	2	not public	not public	2
+EquiStamp	evaluator	searched	1	searched	searched	searched	searched	1
+LNE	evaluator	searched	searched	searched	1	searched	searched	1
+Capgemini Consulting	evaluator	searched	searched	searched	searched	searched	searched	0
+Nemesys Insights	evaluator	searched	searched	not public	searched	not public	not public	0
+Technopolis	evaluator	searched	searched	searched	searched	not public	not public	0
+TNO	evaluator	searched	searched	searched	searched	not public	searched	0
