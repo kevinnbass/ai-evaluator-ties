@@ -1,0 +1,17 @@
+file	address	sha256
+comptroller_audit_of_the_hiring_law.txt	https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-24n6.pdf	378d408a920ad3a29c36134919664f592a2e1c75e9ab876b00b38dacadacc470
+comptroller_doing_business_in_nyc.txt	https://www.osc.ny.gov/files/reports/osdc/pdf/dbnyc-report-2026-08-04-final-approved.pdf	2160dc665c1aab64fec51720da436599d4386a0d2fed332729680f297e740f2c
+council_release_20260925.txt	https://council.nyc.gov/press/2026/09/25/3252/	6e4271904b37a0b29a1b1e54832b7b4f7112e06d7a715a050199cf0de11a0505
+int_1100_2026.json	https://raw.githubusercontent.com/jehiah/nyc_legislation/master/introduction/2026/1100.json	bcbb865c26521957d2bf9179d838a812e24c75c04f50e1894f9a577786fa3a45
+int_1100_2026.txt	https://raw.githubusercontent.com/jehiah/nyc_legislation/master/introduction/2026/1100.json	546b635b202952fa41677a85e1bd60239b1bd1847f95ac6be55967ae2e400d23
+marshalls_site_about.txt	https://auraengine.io/about	c240e52ff43705a5bbd3120dd869e49b24ab1999ddff3bbb8d3cacbce7e82dff
+testimony_a_lign.txt	https://legistar.council.nyc.gov/View.ashx?M=F&ID=16060643&GUID=50D0911B-D340-41B2-AD92-7B97A712D570	fdc60a73c892bd10a166fefce0076cace0df6ec7e6a9154c0aa4f1408a81e25d
+testimony_babl_ai.txt	https://legistar.council.nyc.gov/View.ashx?M=F&ID=16060643&GUID=50D0911B-D340-41B2-AD92-7B97A712D570	f1389a8919ab20eadd7ac707265139df549cbce0bf04b0c99247f8b4b8b23d39
+testimony_city_technology_office.txt	https://legistar.council.nyc.gov/View.ashx?M=F&ID=16060643&GUID=50D0911B-D340-41B2-AD92-7B97A712D570	e69f6ccce2987cd3164f3491ef7a8e0842d64ff9279a2621d64ee2c42adb1419
+testimony_sean_marshall.txt	https://legistar.council.nyc.gov/View.ashx?M=F&ID=16060643&GUID=50D0911B-D340-41B2-AD92-7B97A712D570	c6d8409a4b700779d1fffeff90c67fa24818cd83d70e0f624388c75f25df3b12
+transcript_more_pages.txt	https://legistar.council.nyc.gov/View.ashx?M=F&ID=16072068&GUID=9B847001-F259-4249-A1F5-164513F6E207	3e8599045c0da4f6afcee76ee0a193a69931f1eb479f80116ca5292940d9a0bb
+transcript_pages.txt	https://legistar.council.nyc.gov/View.ashx?M=F&ID=16072068&GUID=9B847001-F259-4249-A1F5-164513F6E207	76bac2e8cbc5c1eff49cbad54ab5bf2d85a65eb6b25dcead5be3f02cafec8a28
+the_bill_step_by_step.tsv	tables/the_bill_step_by_step.tsv	06b32cc72a07d9576306697bcee78c578fde0d047fcad66f244b01c8c1b7ca1a
+the_hiring_law_two_counts.tsv	tables/the_hiring_law_two_counts.tsv	1a1ec7a03bf457c416e9c720bfa2294fcaa5b5660cd1136a0d733409f966ecdf
+who_said_what.tsv	tables/who_said_what.tsv	93ee7d731d9feab7afd381318d03a267632b1afc69037d2898fa762031c1c64e
+words_looked_for_in_the_bill.tsv	tables/words_looked_for_in_the_bill.tsv	2a005d88f1d8f1f21fe8f6bee974a35042bcc94459f87bc92aaffcb5ddf9de28
