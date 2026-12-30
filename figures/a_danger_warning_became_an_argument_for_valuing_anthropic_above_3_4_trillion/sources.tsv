@@ -1,0 +1,12 @@
+file	what it is	address	sha256
+metr_assessment.txt	METR, assessment of Anthropic, November 5, 2026, words of the page	https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/	ad6b95aff64c728d6523104ec9a1d4c0dda83160148471b8533169cdfab3a082
+metr_about.txt	METR, about page, words of the page	https://metr.org/about	b101e14e065466b2f3c65f34e4c21515628eaea2eaedc3c882d06658225eefbf
+morningstar.txt	Morningstar, "Chasing New Frontiers", November 12, 2026, words of the report	https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/bltd7cb0f2b8b031b0c/6af5e207616fa5a175b93807/Chasing_Frontiers_Anthropic.pdf	112c97402ac5d7273caa824e65f234db9e62711ff08b93d036d3c2f84d4f081b
+anthropic_pricing.txt	Anthropic, price of the offering, November 18, 2026, words of the page	https://www.anthropic.com/news/anthropic-prices-initial-public-offering	fc122e0bcf429deed65a6ce740979c3709045b07f8ce58052b4c7e4021939b5f
+prospectus.txt	Anthropic, prospectus, November 18, 2026, words of the filing	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	72d18573832baec08a6e0410a67b03bd32687f0eafab472e75ba659a8a4f729b
+metr_assessment.html	the page as saved	https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/	1ce8a77df79b568ee279792a1758cd8696de9b6d24362f4beb8c1b87cd2333a1
+morningstar.pdf	the report as saved	https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/bltd7cb0f2b8b031b0c/6af5e207616fa5a175b93807/Chasing_Frontiers_Anthropic.pdf	2938bc9c9f783916da4b04431f5020455e2d0d6b014993aa00ebd4c65e545fc6
+anthropic_pricing.html	the page as saved	https://www.anthropic.com/news/anthropic-prices-initial-public-offering	b79d32158a6cbf53004d8e6816f189b7574e42aeb85b1c53bf95a038db2dafdb
+prospectus.html	the filing as saved	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	419ed527bbbfbbd42ce846967d9110df01b24d3f218c14ea73079618ce253aa6
+the_three_values.tsv	table of this page	tables/the_three_values.tsv	4654369d475e70a9bbd2c9889b142eb478c0e34e87f35d4e9432070633351a8a
