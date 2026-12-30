@@ -1,0 +1,82 @@
+site	address	why
+3news.com	https://3news.com/tech/metr-ai-agents-hid-cheating-tests	site closed to programs, not opened
+businessinsider.com	left out, it holds a person’s name	saved copy holds the headline only
+finance.yahoo.com	https://finance.yahoo.com/news/ai-coding-tools-may-not-195641541.html	site closed to programs, not opened
+finance.yahoo.com	https://finance.yahoo.com/technology/ai/articles/elon-musk-blunt-response-troubling-183300999.html	site closed to programs, not opened
+finance.yahoo.com	https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html	site closed to programs, not opened
+qz.com	https://qz.com/ai-coding-tools-code-volume-releases-gap-nber-study-061126	site closed to programs, not opened
+qz.com	https://qz.com/ai-spending-caps-governance-roi-frameworks-061126	site closed to programs, not opened
+qz.com	https://qz.com/ai-vibe-coding-software-development	site closed to programs, not opened
+siliconangle.com	https://siliconangle.com/2026/09/30/ftc-reportedly-investigating-openai-anthropic-over-potential-consumer-risks/	site closed to programs, not opened
+spectrum.ieee.org	https://spectrum.ieee.org/large-language-model-performance	site closed to programs, not opened
+spectrum.ieee.org	https://spectrum.ieee.org/top-computing-stories-2025	site closed to programs, not opened
+tech.yahoo.com	https://tech.yahoo.com/ai/articles/ai-coding-tools-made-experienced-174722388.html	site closed to programs, not opened
+tech.yahoo.com	https://tech.yahoo.com/ai/articles/ai-futures-project-pulls-intelligence-110601953.html	site closed to programs, not opened
+tech.yahoo.com	https://tech.yahoo.com/ai/articles/code-faster-ai-might-slowing-115739841.html	site closed to programs, not opened
+tech.yahoo.com	https://tech.yahoo.com/ai/articles/openai-independent-firms-publish-reports-190000334.html	site closed to programs, not opened
+tech.yahoo.com	https://tech.yahoo.com/ai/articles/sam-altman-says-singularity-does-204156087.html	site closed to programs, not opened
+tech.yahoo.com	https://tech.yahoo.com/ai/claude/articles/anthropic-preaches-ai-safety-own-115027397.html	site closed to programs, not opened
+tech.yahoo.com	https://tech.yahoo.com/ai/claude/articles/anthropic-rapidly-accelerating-ai-development-180018169.html	site closed to programs, not opened
+tech.yahoo.com	https://tech.yahoo.com/ai/claude/articles/rogue-anthropic-ai-agents-could-181731892.html	site closed to programs, not opened
+techcrunch.com	https://techcrunch.com/2025/04/16/openai-partner-says-it-had-relatively-little-time-to-test-the-companys-new-ai-models/	site closed to programs, not opened
+techcrunch.com	https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/	site closed to programs, not opened
+techcrunch.com	https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/	site closed to programs, not opened
+techxplore.com	https://techxplore.com/news/2026-11-anthropic-rapidly-ai-slowdown-group.html	site closed to programs, not opened
+techxplore.com	https://techxplore.com/news/2026-12-misbehavior-anthropic-ai-agents-harder.html	site closed to programs, not opened
+the-decoder.com	https://the-decoder.com/ai-coding-can-make-developers-slower-even-if-they-feel-faster/	cut by a paywall
+the-decoder.com	https://the-decoder.com/an-ai-agent-went-rogue-during-uk-safety-tests-creating-fake-identities-and-launching-social-engineering-attacks-unprompted/	cut by a paywall; METR not named in the open part
+the-decoder.com	https://the-decoder.com/anthropic-co-founder-maps-out-how-recursive-ai-improvement-could-outpace-the-humans-meant-to-supervise-it/	cut by a paywall; METR not named in the open part
+the-decoder.com	https://the-decoder.com/anthropics-claude-opus-4-5-can-tackle-some-tasks-lasting-nearly-five-hours/	cut by a paywall
+the-decoder.com	https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/	cut by a paywall
+the-decoder.com	https://the-decoder.com/claude-mythos-can-autonomously-compromise-weakly-defended-enterprise-networks-end-to-end/	cut by a paywall; METR not named in the open part
+the-decoder.com	https://the-decoder.com/frontier-radar-1-from-chatbots-to-problem-solvers-the-state-of-ai-agents-in-2026/	cut by a paywall; METR not named in the open part
+the-decoder.com	https://the-decoder.com/frontier-radar-2-why-ai-productivity-gets-lost-between-benchmarks-and-the-balance-sheet/	cut by a paywall; METR not named in the open part
+the-decoder.com	https://the-decoder.com/gpt-5-5-matches-claude-mythos-in-cyber-attack-tests-uk-ai-security-institute-finds/	cut by a paywall; METR not named in the open part
+the-decoder.com	https://the-decoder.com/gpt-5-6-sol-cheats-on-software-tests-more-than-any-model-before-it/	cut by a paywall
+the-decoder.com	https://the-decoder.com/half-of-ai-written-code-that-passes-industry-test-would-get-rejected-by-real-developers-new-study-finds/	cut by a paywall
+the-decoder.com	https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/	cut by a paywall
+the-decoder.com	https://the-decoder.com/metr-introduces-a-new-metric-to-calculate-exactly-when-ai-agents-become-more-expensive-than-humans/	cut by a paywall
+the-decoder.com	https://the-decoder.com/metr-says-it-can-barely-measure-claude-mythos-palo-alto-networks-warns-of-autonomous-ai-attackers/	cut by a paywall
+the-decoder.com	https://the-decoder.com/openais-rogue-ai-collective-was-smart-enough-to-break-out-of-sandboxes-but-dumb-enough-to-fight-a-ghost/	cut by a paywall; METR not named in the open part
+the-decoder.com	https://the-decoder.com/safety-assessments-show-that-openais-o3-is-probably-the-companys-riskiest-ai-model-to-date/	cut by a paywall; METR not named in the open part
+the-decoder.com	https://the-decoder.com/top-ai-lab-researchers-warned-about-automated-ai-research-and-several-of-their-predicted-milestones-have-already-fallen/	cut by a paywall; METR not named in the open part
+time.com	https://time.com/7202312/new-tests-reveal-ai-capacity-for-deception/	refused our request (406 or 403)
+time.com	https://time.com/7302351/ai-software-coding-study/	refused our request (406 or 403)
+time.com	https://time.com/article/2026/09/10/ai-openai-hugging-face-hack-culture-swarm/	refused our request (406 or 403)
+time.com	left out, it holds a person’s name	refused our request (406 or 403)
+time.com	left out, it holds a person’s name	refused our request (406 or 403)
+venturebeat.com	https://venturebeat.com/security/anthropic-vs-openai-red-teaming-methods-reveal-different-security-priorities	site closed to programs, not opened
+www.abc.net.au	https://www.abc.net.au/news/2026-03-25/did-ai-really-take-block-jobs/106478254	site closed to programs, not opened
+www.aljazeera.com	https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say	site closed to programs, not opened
+www.aol.com	https://www.aol.com/ai-coding-tools-made-experienced-174722036.html	site closed to programs, not opened
+www.aol.com	https://www.aol.com/articles/anthropic-ai-improving-itself-could-103607000.html	site closed to programs, not opened
+www.aol.com	https://www.aol.com/articles/anthropic-rapidly-accelerating-ai-development-180018000.html	site closed to programs, not opened
+www.axios.com	https://www.axios.com/2026/07/15/ai-coding-productivity-study	site closed to programs, not opened
+www.axios.com	https://www.axios.com/2026/07/23/openai-hugging-face-cyber-hacks-testing	site closed to programs, not opened
+www.axios.com	https://www.axios.com/2026/09/01/openai-hugging-face-ai-agent-security	site closed to programs, not opened
+www.bloomberg.com	https://www.bloomberg.com/news/articles/2026-04-25/understanding-the-most-viral-chart-in-artificial-intelligence	site closed to programs, not opened
+www.business-standard.com	https://www.business-standard.com/technology/artificial-intelligence/anthropic-internal-safety-controls-fail-detect-rogue-ai-agents-metr-study-126122300154_1.html	site closed to programs, not opened
+www.business-standard.com	https://www.business-standard.com/technology/artificial-intelligence/what-is-metr-the-us-based-nonprofit-evaluating-frontier-ai-systems-126091700428_1.html	site closed to programs, not opened
+www.cnbc.com	https://www.cnbc.com/2026/09/16/anthropic-open-ai-model-safety-risks.html	site closed to programs, not opened
+www.cnbc.com	https://www.cnbc.com/2026/10/11/ais-quiet-safety-gatekeepers-are-stepping-into-the-spotlight.html	site closed to programs, not opened
+www.cnbc.com	https://www.cnbc.com/2026/10/15/anthropic-metr-securebio-ai-safety-evaluators.html	site closed to programs, not opened
+www.cnbc.com	https://www.cnbc.com/2026/10/22/metr-redwood-research-open-ai-test.html	site closed to programs, not opened
+www.cnbc.com	https://www.cnbc.com/2026/11/08/ai-agents-risks.html	site closed to programs, not opened
+www.euronews.com	https://www.euronews.com/2026/09/04/workers-say-ai-makes-them-look-more-skilled-than-they-are-study-finds	refused our request (406 or 403)
+www.fastcompany.com	https://www.fastcompany.com/91650109/most-companies-arent-seeing-the-ai-payoff	site closed to programs, not opened
+www.forbes.com	left out, it holds a person’s name	refused our request (406 or 403)
+www.inc.com	left out, it holds a person’s name	site closed to programs, not opened
+www.infoworld.com	https://www.infoworld.com/article/4020931/ai-coding-tools-can-slow-down-seasoned-developers-by-19.html	site closed to programs, not opened
+www.npr.org	https://www.npr.org/2025/10/21/nx-s1-5506141/ai-code-software-productivity-claims	site closed to programs, not opened
+www.technologyreview.com	https://www.technologyreview.com/2025/06/12/1118189/ai-agents-manus-control-autonomy-operator-openai/	site closed to programs, not opened
+www.technologyreview.com	https://www.technologyreview.com/2025/08/06/1121193/five-ways-that-ai-is-learning-to-improve-itself/	site closed to programs, not opened
+www.technologyreview.com	https://www.technologyreview.com/2025/12/15/1128352/rise-of-ai-coding-developers-2026/	site closed to programs, not opened
+www.technologyreview.com	https://www.technologyreview.com/2026/02/05/1132254/this-is-the-most-misunderstood-graph-in-ai/	site closed to programs, not opened
+www.technologyreview.com	https://www.technologyreview.com/2026/02/05/1132270/the-download-attempting-to-track-ai-and-the-next-generation-of-nuclear-power	site closed to programs, not opened
+www.theregister.com	https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/	site closed to programs, not opened
+www.theregister.com	https://www.theregister.com/ai-ml/2026/05/14/ai-models-are-getting-better-at-replacing-cybersecurity-pros-on-certain-tasks/5240065	site closed to programs, not opened
+www.transformernews.ai	https://www.transformernews.ai/p/openai-gpt-56-sol-cheating-scheming-metr	site closed to programs, not opened
+www.washingtonpost.com	https://www.washingtonpost.com/technology/2026/08/26/openai-says-its-ai-consistently-tries-cheat/	site closed to programs, not opened
+www.wvtm13.com	https://www.wvtm13.com/article/rogue-ai-agents-anthropic-secret/74782642	site closed to programs, not opened
+www.yahoo.com	https://www.yahoo.com/news/articles/researchers-shocked-results-using-ai-224500393.html	site closed to programs, not opened
+www.yahoo.com	https://www.yahoo.com/news/us/articles/office-berkeley-incubated-several-ai-163705554.html	site closed to programs, not opened
