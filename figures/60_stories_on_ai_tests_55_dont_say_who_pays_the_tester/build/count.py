@@ -75,7 +75,7 @@ def check(args):
         need((len(s), sum(r[KEY] != 'says more' for r in s)) == (int(o['stories']), int(o['do not say'])), 'outlet '+o['outlet'])
     need([r['number'] for r in V] == [r['number'] for r in R if r[KEY] == 'says more'] and sum(r['names a funder of METR'] == 'yes' for r in V) == 1, 'the five')
     page, limits = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md')]
-    need(page.startswith('# 60 stories on AI tests. 55 don’t say who pays the tester.\n') and draw_card.SENTENCE in page and len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000, 'headline, sentence or ALT')
+    need(page.startswith('# 60 stories cite this AI tester. 55 don’t say who pays it.\n') and draw_card.SENTENCE in page and len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000, 'headline, sentence or ALT')
     need(all(r['address'] in page for r in R if r['address'].startswith('https://')), 'an address is missing on the page')
     need(all(s in page for s in ('45 of the 60', '19 say "independent"', '8 say both', '18 say "nonprofit"', '15 neither', '51 of 56', '11 of 69')), 'a number on the page')
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:

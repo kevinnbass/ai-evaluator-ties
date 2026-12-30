@@ -1,4 +1,4 @@
-# 60 stories on AI tests. 55 don’t say who pays the tester.
+# 60 stories cite this AI tester. 55 don’t say who pays it.
 
 ![A chart of 60 news stories and columns, one square each, by outlet and month. 51 squares are red: the story doesn’t say who pays METR, or that the AI is free. Four are pale: it says that METR takes no pay or no lab money, not who pays. Five are green: it says more. To the right, what the stories call METR, the $100 million of free AI with METR’s own sentence on free tokens and a cordial relationship, and the five that say more. Below, the words that would have told the reader.](CARD.png)
 
@@ -6,7 +6,7 @@ Or that the companies give it free AI.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
-METR is a nonprofit in Berkeley, California, that tests the big AI models. We found and read 60 stories and columns, from 21 outlets, that report a finding of METR between January 2025 and December 29, 2026.
+METR is a nonprofit in Berkeley, California, that tests the big AI models. We found and read 60 stories and columns, from 21 outlets, that report a finding of METR between January 2025 and December 29, 2026. 53 are on its work on AI models, seven on its study of programmers.
 
 **None of 55 names a funder of METR, says what its funders own, or says that it gets free AI.** Four of the 55 say that METR takes no pay or no money from AI companies, not who does pay. 45 of the 60 call METR or its work "independent" or "nonprofit": 19 say "independent", 8 say both, 18 say "nonprofit", 15 neither.
 
@@ -59,7 +59,7 @@ One of them names a funder of METR, the New York Post. Fortune, on December 19, 
 | The Next Web | [2026-12-23](https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks) | METR says it took no payment. |
 | The Next Web | 2026-12-25 (address left out) | METR says it took no payment for the Anthropic project. |
 
-Two of them, the Financial Times and The Next Web of December 25, add a critic’s charge that METR is intertwined with Anthropic’s investors.
+Two of them, the Financial Times and The Next Web of December 25, add a critic’s charge. The Financial Times quotes David Sacks, White House AI adviser: "Stop pretending METR is independent when it is intertwined with Anthropic's investors and staff".
 
 ## All 60
 
