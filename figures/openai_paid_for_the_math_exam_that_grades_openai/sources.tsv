@@ -1,0 +1,37 @@
+file	what it is	address	sha256
+ep_clarify.txt	words of the page or report	https://epoch.ai/latest/openai-and-frontiermath	29fb2b42adda9cceef9d2990f5acff687f7038d75090ab766fe2468ca9886c34
+lw_post.txt	words of the page or report	https://www.lesswrong.com/posts/cu2E8wgmbdZbqeWqb	9ee90daa93881367c9d6b7acfeba9ddf68aed83ed1eb3dc6a3868987d04ef999
+ax_v1.txt	words of the page or report	https://arxiv.org/abs/2411.04872v1	090678a906e39fa0342932636a826421bd8904ed6d0869a243ce18dde6a0afcd
+ep_about14.txt	words of the page or report	https://epoch.ai/frontiermath/tiers-1-4/about	3f3c3f2f5b49665bbeabe522056533967e52c2120a84eae34322b445b1cd3014
+ep_brief_20260515.txt	words of the page or report	https://epochai.substack.com/p/the-epoch-brief-may-15-2026	f2019879923bbed1ae5133f549a351e799dc9d5a4947c36fdc95d5806e30f1fd
+ep_tier4v2.txt	words of the page or report	https://epoch.ai/benchmarks/frontiermath-tier-4-v2	eb52646458a5b17f8fc20b4f81c0989d997c5eb6dd3e16e2d1478ca1139607c6
+ep_tier13v1.txt	words of the page or report	https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v1	05577e2f5ace94861072ffb401eed40eb94d4aeaefc0571c5ce720add9625b8f
+ep_brief_20260612.txt	words of the page or report	https://epochai.substack.com/p/the-epoch-brief-june-12-2026	1dfa67f6e4579c2b83f66fc89f7c4ebdaeb9da2d06b39b5bf32b03ee76a8af4e
+live_transparency.txt	words of the page or report	https://epoch.ai/about/transparency	c524accdacb972b8a96c5d3e5f92133f4937fd65a02611a59a11aeb999c3f694
+allfacts_audit.txt	words of the page or report	https://allfacts.ai/facts/epoch-frontiermath-v2-audit-2026	60c85e9a0e7af55caca25d01ab25b605e8a49910cbf141ce7155611ce74f1671
+nerdlevel_v2.txt	words of the page or report	https://nerdleveltech.com/frontiermath-v2-benchmark-errors-explained	1385bb7049fe89b94885af5043495a0a98724580287ea0464c8529e097568f59
+frontiermath_tiers_1_3_v2.csv	words of the page or report	https://epoch.ai/data/benchmark_data.zip	dc3c878a5ea27d8423ed870698ed6bf930b10ab1cc09c088c851ca284bd081c1
+decoder_202501.txt	words of the page or report	https://the-decoder.com/openai-quietly-funded-independent-math-benchmark-before-setting-record-with-o3/	92480830fcd980de4a525c092e61d2ade987092bcb0971f2c403e2022a0e4963
+ax_v2.txt	words of the page or report	https://arxiv.org/abs/2411.04872v2	bcbead316d247ff71ed10489f7f9ba4f434692fdbbb57604094e4c3c27e94e26
+ax_v3.txt	words of the page or report	https://arxiv.org/abs/2411.04872v3	3af1e698ca5936edc45a3bd25ba4af762be64d668875bac07710eefa303b1cd3
+ax_v4.txt	words of the page or report	https://arxiv.org/abs/2411.04872v4	60872af0e309bda32b84d2b5eedd55bfb18abbd1f176d0d9ed848b52a5b5bd70
+ax_v5.txt	words of the page or report	https://arxiv.org/abs/2411.04872v5	78256dd51be8efd6e553c2e56add7c3d555073671d2bd7aa2e6cb8ab0dae9a0d
+ep_clarify.html	as saved	https://epoch.ai/latest/openai-and-frontiermath	46d92607e4ca35461b34e1144ce8df42010ecf66be9af2edbe70ec6502527036
+lw_post.html	as saved	https://www.lesswrong.com/posts/cu2E8wgmbdZbqeWqb	cf4225fac8637f92458b7700d893d5d2388ba9a191ee8800c47b8a0a86ed275e
+ax_v1.pdf	as saved	https://arxiv.org/abs/2411.04872v1	7628b59f066ed5f82d7d5aee17bc5fc0cd036effdf55e6386d06258e48656932
+ep_about14.html	as saved	https://epoch.ai/frontiermath/tiers-1-4/about	ba77e0725ddd7534a0ebbfd15cd65a33978aa2fcaa7493ad45bb5dd92582467d
+ep_brief_20260515.html	as saved	https://epochai.substack.com/p/the-epoch-brief-may-15-2026	06df5f60d0251bc1376a85b2158d4d3b6b2580b4d972a5d8f4909a490ba2f014
+ep_tier4v2.html	as saved	https://epoch.ai/benchmarks/frontiermath-tier-4-v2	5aaec906e6cda41ac550fbcb1f2aa504dfc60f8f806a28f0000614652884d8fd
+ep_tier13v1.html	as saved	https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v1	85ca16983f41f938bd57f96ed5777f8cd3c0bc470987022bb8e5d67f8c1e1d22
+ep_brief_20260612.html	as saved	https://epochai.substack.com/p/the-epoch-brief-june-12-2026	dc763eeabb03e342c0ac3041ffc9e87e516e88ac5bc4c7e97478ca32219c200f
+live_transparency.html	as saved	https://epoch.ai/about/transparency	f27100a3ba82241a3b8802d5388cfd755a87b511a473b58e47efd938a10db6fa
+allfacts_audit.html	as saved	https://allfacts.ai/facts/epoch-frontiermath-v2-audit-2026	2f898163547d7bc3338a9e9056172a2198d562d2431f7bfc748bcd86109f4d0d
+nerdlevel_v2.html	as saved	https://nerdleveltech.com/frontiermath-v2-benchmark-errors-explained	0599bbcec45adef01284283943cc6719e31eeeb528d8ceee2d4176b3ed0e2695
+decoder_202501.html	as saved	https://the-decoder.com/openai-quietly-funded-independent-math-benchmark-before-setting-record-with-o3/	bf58fd2ef9e0128e00dea8825993eb18fdd9a645d69a3201b2c2b9891c2be88a
+ax_v2.pdf	as saved	https://arxiv.org/abs/2411.04872v2	c97a7651ec3fbe622e060e218a062a2f39b0ad3a2cea358da325fe0a4bd9d57d
+ax_v3.pdf	as saved	https://arxiv.org/abs/2411.04872v3	1d10f0cd41ce0c3c99e0e7027d658bde6d057384c2179367b98a85b570ab1fd9
+ax_v4.pdf	as saved	https://arxiv.org/abs/2411.04872v4	6af095f85ddc3af73ce34c1a07a3c7fb70427d1e7b34149139f95e5ac2c8fd26
+ax_v5.pdf	as saved	https://arxiv.org/abs/2411.04872v5	71c5a5803bf0d68cf75a5320a4277bc435b61566bf2201a707495c8484bbca12
+the_errors.tsv	table of this page	tables/the_errors.tsv	5e3b880533e2e7fd11bba040ff09360b3440bb560c856328b33a8a04bcb6f21e
+the_five_versions.tsv	table of this page	tables/the_five_versions.tsv	8a8a30cf8e1c6a070b178da16af98f2c7d817d413a71fb07bc928aaab66a653d
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	e8ddeab86035f303cfecaeab54bba3f9d393762534410b0ca09cc1c94ab45575
