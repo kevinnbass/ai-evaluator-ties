@@ -6,7 +6,7 @@ Or that the companies give it free AI.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
-METR is a nonprofit in Berkeley, California, that tests the big AI models. We found and read 60 stories and columns, from 21 outlets, that report a finding of METR between January 2025 and December 29, 2026. 53 are on its work on AI models, seven on its study of programmers.
+METR is a nonprofit in Berkeley, California, that tests the big AI models. We found and read 60 stories and columns, from 21 outlets, that report on METR’s work between January 2025 and December 29, 2026. Most give a finding of METR; a few tell only of the work itself. Five are online editions of Fortune’s newsletter Eye on AI. 53 are on its work on AI models, seven on its study of programmers.
 
 **None of 55 names a funder of METR, says what its funders own, or says that it gets free AI.** Four of the 55 say that METR takes no pay or no money from AI companies, not who does pay. 45 of the 60 call METR or its work "independent" or "nonprofit": 19 say "independent", 8 say both, 18 say "nonprofit", 15 neither.
 
@@ -128,7 +128,7 @@ Two of them, the Financial Times and The Next Web of December 25, add a critic�
 
 ## Nine more stories, about METR itself
 
-They report no finding of METR, so they aren’t among the 60. Most of them do talk about its money. By the rule for the 60, six of the nine would count as saying more. With them it would be 11 of 69 that say more, and 58 that don’t.
+They tell of METR as a group: its money, its people, its access to the companies. None of them is about a test that METR had made, so they aren’t among the 60. One of them, TIME, says in half a sentence that METR reviewed OpenAI’s Hugging Face incident; with it, it would be 56 of 61. Most of them do talk about its money. By the rule for the 60, six of the nine would count as saying more. With them it would be 11 of 69 that say more, and 58 that don’t.
 
 | Outlet | Day | On METR’s money | Would count as saying more |
 | --- | --- | --- | --- |

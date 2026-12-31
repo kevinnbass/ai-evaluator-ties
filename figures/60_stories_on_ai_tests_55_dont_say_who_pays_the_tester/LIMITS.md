@@ -12,7 +12,7 @@
 
 **What METR’s whole website says.** We read its About page, its funding update, its reports of November 5 and December 22, 2026 and its policy on conflicts of interest, the reports by word search.
 
-**Newsletters, podcasts and blogs** aren’t counted. 2025 is thin, with six stories.
+**Podcasts and blogs** aren’t counted. Of newsletters only the ones that a news outlet also puts on its site: five online editions of Fortune’s Eye on AI (July 15, 2025; September 1, October 22, November 11 and 24, 2026). None of the five says who pays METR. Without them it is 50 of 55. 2025 is thin, with six stories.
 
 **How we read "doesn’t say".** A story is among the 55 when it doesn’t name a funder of METR or say what kind of people fund it, doesn’t say that a funder of METR has a stake in a tested company, and doesn’t say that METR uses the companies’ AI for free. Six of the 55 come near. The Financial Times quotes a White House adviser, and The Next Web of December 25 retells the words, that METR is intertwined with Anthropic’s investors and staff. The Next Web of December 23 says that METR and other evaluators "have ties to the effective altruism movement, which has raised questions about their objectivity". The Next Web of September 4 is all about who funds Redwood Research, METR’s partner in one investigation. The Wall Street Journal says of AI safety nonprofits that "Some of these groups’ funders are connected to effective altruism". The San Francisco Standard says that labs and nonprofits "even share funders" and names none.
 

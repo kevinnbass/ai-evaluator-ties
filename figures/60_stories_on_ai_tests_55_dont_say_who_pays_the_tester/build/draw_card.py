@@ -1,4 +1,4 @@
-"""Draws CARD.png and two previews: 60 stories and columns on findings of METR, by outlet and month, and what each one tells about who pays METR."""
+"""Draws CARD.png and two previews: 60 stories and columns on the work of METR, by outlet and month, and what each one tells about who pays METR."""
 import collections
 import csv
 import sys
@@ -74,7 +74,7 @@ def draw():
     t(L, 190, '60 stories cite this AI tester.', 196, 600, serif=True, width=RR-L)
     t(L, 384, '55 don’t say who pays it.', 196, 600, RUST, serif=True, width=RR-L)
     t(L, 530, 'Or that the companies give it free AI.', 104, 560, RUST, serif=True, width=RR-L)
-    t(L, 634, 'The tester is METR, a nonprofit that checks the big AI models. These are the 60 stories and columns on its findings that we found and read, 2025 and 2026.', 56, 450, SEC, width=RR-L)
+    t(L, 634, 'The tester is METR, a nonprofit that checks the big AI models. These are the 60 stories and columns on its work that we found and read, 2025 and 2026.', 56, 450, SEC, width=RR-L)
     d.line((L, 680, RR, 680), fill=INK, width=4)
     Y0 = 768
 
